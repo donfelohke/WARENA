@@ -61,6 +61,14 @@ C, C++, Objective-C, Python, Haskell, Ada and shell may be used where a document
 8. Preserve upstream authorship and licence obligations; fork and configure rather than misrepresenting upstream work.
 9. Research proposals, installed packages, tested prototypes and deployed systems must remain separately labelled.
 
+### 2.5 Binding software-freedom and GPL policy
+
+GPL is the binding copyleft baseline for original software authored and controlled within the ecosystem, subject to the exact licence and upstream notices governing each component. Newly authored software defaults to GPL-3.0-only unless a dated decision explicitly approves another compatible free-software licence or a later-version grant.
+
+This policy does not permit relicensing upstream work, replacing mixed licence files, or assuming that a repository-level LICENSE covers every file. Review component boundaries, source headers, dependency compatibility, notices and corresponding-source obligations before distribution. Documentation, datasets, photographs, music, video, trademarks, hardware designs, participant contributions and personal information require separate rights analysis; the GPL decision does not automatically relicense them.
+
+The shared binding policy and preliminary ten-repository licence inventory are maintained in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). WARENA must preserve all upstream licences and component-level provenance.
+
 ## 3. Philosophical reference
 
 Richard Stallman, **“The JavaScript Trap”** (GNU Project, 2009):  
