@@ -14,6 +14,7 @@ WARENA is not a separate checkout brand or parent company. It provides technical
 ## Start here
 
 - [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) — binding native-first, libre-first, local-first and human-control policy.
+- **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study (2026-11-29)](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — comprehensive technical, economic, regulatory and constitutional research baseline for a federated libre-first cooperative model.
 - [Architecture](docs/architecture.md) · [Capability map](docs/CAPABILITY-MAP.md) · [Stack register](docs/STACK-REGISTER.md).
 - [Desktop architecture](docs/DESKTOP-ARCHITECTURE.md) — current research decisions and compatibility boundaries.
 - [Reproducible systems and real-time I/O validation](docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md) — proposed evidence and test methods.
@@ -43,6 +44,11 @@ See the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) fo
 | Real-time I/O | Camera, display, input, audio, buffers, clocks and bidirectional pipelines | Proposed measurements are not measured performance |
 | Storage and networking | Local persistence, backup, federation and cooperative networking | Research is not a deployed service |
 | Human-controlled agents | Explicit authority, capability boundaries and local execution | No autonomous authority is implied |
+| Sovereign infrastructure | Federated libre-first cooperative model; institutional separation of technical authority from ownership and governance | Research and architecture proposal only |
+
+## Current research additions · 29 November 2026
+
+- **[Sovereign Computing & Community Infrastructure feasibility study](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — deep research on technical architecture, enterprise Linux commercial models, Debian-style constitutional governance, Kenyan community-network licensing and cooperative structures, economic scenarios, phased roadmap and foundational charter draft.
 
 ## Current research additions · 27 November 2026
 
