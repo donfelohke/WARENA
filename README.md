@@ -13,7 +13,8 @@ WARENA is not a separate checkout brand or parent company. It provides technical
 
 ## Start here
 
-- [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) — binding native-first, libre-first, local-first and human-control policy.
+- [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) — binding native-first, libre-first, local-first, GPL software-freedom and human-control policy.
+- [Kenya Telecommunications Licensing and Community Network Research (2026-11-29)](docs/KENYA-TELECOMMUNICATIONS-LICENSING-AND-COMMUNITY-NETWORK-RESEARCH-2026-11-29.md) — current CA ULF categories, community-network and data-centre boundaries, application process and open legal questions.
 - **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study (2026-11-29)](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — comprehensive technical, economic, regulatory and constitutional research baseline for a federated libre-first cooperative model.
 - [Architecture](docs/architecture.md) · [Capability map](docs/CAPABILITY-MAP.md) · [Stack register](docs/STACK-REGISTER.md).
 - [Desktop architecture](docs/DESKTOP-ARCHITECTURE.md) — current research decisions and compatibility boundaries.

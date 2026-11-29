@@ -3,7 +3,8 @@
 This index is the navigation layer for WARENA's engineering architecture, research, validation and operational runbooks. It does not imply that a research proposal has been implemented or tested.
 
 ## Core architecture and policy
-- [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) — native-first, libre-first, local-first and human-controlled policy.
+- [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) — native-first, libre-first, local-first, GPL software-freedom and human-control policy.
+- [Kenya Telecommunications Licensing and Community Network Research (2026-11-29)](KENYA-TELECOMMUNICATIONS-LICENSING-AND-COMMUNITY-NETWORK-RESEARCH-2026-11-29.md) — current CA ULF categories, infrastructure tiers, MNSP/CNSP boundaries, application process and open legal questions.
 - [Architecture](architecture.md) — system architecture and boundaries.
 - [Capability map](CAPABILITY-MAP.md) — capability areas and evidence routing.
 - [Foundations](FOUNDATIONS.md) — engineering foundations.
