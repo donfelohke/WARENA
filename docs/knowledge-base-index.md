@@ -14,6 +14,7 @@
 ## Current research additions · 29 November 2026
 
 - **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — primary research document covering technical architecture, enterprise Linux commercial lessons, Debian-style constitutional governance, Kenyan community-network and cooperative regulatory context, economic models, phased roadmap and foundational charter draft. Research and architecture proposal only; no production systems or legal entities established.
+- **[Kenyan Institutional and Regulatory Architecture — Cooperative-law assessment](KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md)** — dedicated legal and institutional design input. Statutory findings with corrections, design constraints preserving WARENA capability boundary and NAKEBUSEN commercial exclusivity, evidence register. No cooperative formation initiated.
 
 ## Current research additions · 27 November 2026
 
@@ -52,6 +53,7 @@
 | Identity and Sheng context | [WARENA-NAME-NOTE.md](WARENA-NAME-NOTE.md) | Owner-confirmed technical expansion, Kenyan Sheng resonance and source qualifications |
 | IKAI wearable integration | [IKAI-WEARABLE-PLATFORM-INTEGRATION-2026-11-18.md](IKAI-WEARABLE-PLATFORM-INTEGRATION-2026-11-18.md) | WARENA infrastructure boundary, Guix/Scheme services, media, IPC, OpenXR and operational qualification |
 | Sovereign Computing institutional design | [WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md) | Technical, economic, regulatory and constitutional feasibility of a federated libre-first cooperative infrastructure model |
+| Kenyan cooperative-law assessment | [KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md](KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md) | Statutory findings, design constraints and evidence register for any prospective independent community institution |
 
 | Sovereign Movement Systems | [research/SOVEREIGN-MOVEMENT-SYSTEMS-RESEARCH-2026-11-21.md](research/SOVEREIGN-MOVEMENT-SYSTEMS-RESEARCH-2026-11-21.md) | EV software, embedded systems, CAN, charging, nduthi/matatu use cases, off-grid energy, portable storage and Kenyan policy; research only |
 
