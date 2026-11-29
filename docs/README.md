@@ -9,6 +9,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Foundations](FOUNDATIONS.md) — engineering foundations.
 - [Stack register](STACK-REGISTER.md) — technology selection and status.
 - [Evidence status](EVIDENCE-STATUS.md) — maturity and evidence labels.
+- **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study (2026-11-29)](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — comprehensive research baseline covering technical architecture, Red Hat/Debian institutional lessons, Kenyan regulatory and cooperative context, constitutional governance model, economic scenarios, phased implementation roadmap and foundational charter draft. Research and architecture proposal only.
 
 ## Desktop and workstation
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
@@ -30,6 +31,9 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Engagement method](ENGAGEMENT.md).
 - [Validation](VALIDATION.md).
 - [Knowledge base index](knowledge-base-index.md).
+
+## Current research additions · 29 November 2026
+- **[Sovereign Computing & Community Infrastructure feasibility study](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — primary institutional, economic and systems-architecture research document for the federated libre-first cooperative model.
 
 ## Current research additions · 27 November 2026
 - [Freedom in machine-learning applications](research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — evaluates freedom across application, model, weights, data, training, runtime, service and governance layers. The FSF announcement is a research lead, not a completed WARENA assessment.
