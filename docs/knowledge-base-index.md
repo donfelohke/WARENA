@@ -11,6 +11,10 @@
 5. Record exact commands, revisions, observed results, and limitations.
 6. Change status only when evidence supports it.
 
+## Current research additions · 29 November 2026
+
+- **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — primary research document covering technical architecture, enterprise Linux commercial lessons, Debian-style constitutional governance, Kenyan community-network and cooperative regulatory context, economic models, phased roadmap and foundational charter draft. Research and architecture proposal only; no production systems or legal entities established.
+
 ## Current research additions · 27 November 2026
 
 - [Freedom in machine-learning applications](research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — full-stack user-freedom evaluation, prompted by the FSF announcement.
@@ -47,6 +51,7 @@
 | GNUstep–Guile / GOOPS compatibility | [GNUstep Guile GOOPS compatibility audit](GNUSTEP-GUILE-GOOPS-COMPATIBILITY-AUDIT-2026-11-18.md) | Historical bridge limits, GOOPS distinction and modern compatibility gates |
 | Identity and Sheng context | [WARENA-NAME-NOTE.md](WARENA-NAME-NOTE.md) | Owner-confirmed technical expansion, Kenyan Sheng resonance and source qualifications |
 | IKAI wearable integration | [IKAI-WEARABLE-PLATFORM-INTEGRATION-2026-11-18.md](IKAI-WEARABLE-PLATFORM-INTEGRATION-2026-11-18.md) | WARENA infrastructure boundary, Guix/Scheme services, media, IPC, OpenXR and operational qualification |
+| Sovereign Computing institutional design | [WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md) | Technical, economic, regulatory and constitutional feasibility of a federated libre-first cooperative infrastructure model |
 
 | Sovereign Movement Systems | [research/SOVEREIGN-MOVEMENT-SYSTEMS-RESEARCH-2026-11-21.md](research/SOVEREIGN-MOVEMENT-SYSTEMS-RESEARCH-2026-11-21.md) | EV software, embedded systems, CAN, charging, nduthi/matatu use cases, off-grid energy, portable storage and Kenyan policy; research only |
 
