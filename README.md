@@ -47,6 +47,10 @@ See the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) fo
 | Human-controlled agents | Explicit authority, capability boundaries and local execution | No autonomous authority is implied |
 | Sovereign infrastructure | Federated libre-first cooperative model; institutional separation of technical authority from ownership and governance | Research and architecture proposal only |
 
+## Current research additions · 30 November 2026
+
+- [GENJE Creative-Technology Reference Architecture](docs/GENJE-CREATIVE-TECHNOLOGY-REFERENCE-ARCHITECTURE-2026-11-30.md) — proposed libre-first audio/livecoding stack, one-workstation pilot, reproducibility requirements and acceptance tests. No installation or integration is claimed.
+
 ## Current research additions · 29 November 2026
 
 - **[Sovereign Computing & Community Infrastructure feasibility study](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — deep research on technical architecture, enterprise Linux commercial models, Debian-style constitutional governance, Kenyan community-network licensing and cooperative structures, economic scenarios, phased roadmap and foundational charter draft.
