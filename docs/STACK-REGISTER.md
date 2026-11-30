@@ -87,20 +87,43 @@ Verified as *version exists upstream* on 2026-10-26 unless noted. Deployment rem
 
 ---
 
-## Profile stack (desktop — architecture only; current direction 2026-11-17)
+## Profile stack (desktop — architecture only; reconciled 2026-11-30)
 
-| Component | Role | Maturity (docs) |
-|-----------|------|-----------------|
-| X.Org | Initial X11 compatibility baseline | RESEARCH |
-| Guile-WM | Default WARENA Scheme-native window-manager session | RESEARCH / architecture direction |
-| Gershwin | Default WARENA GNUstep/OpenStep-inspired desktop session | RESEARCH / architecture direction |
-| XLibre | X.Org-compatible alternative under evaluation | RESEARCH |
-| dwl-guile + RDE | Secondary / experimental Wayland research session | RESEARCH |
-| Sway | Wayland recovery and comparison baseline | RESEARCH |
+| Component | Role | Current maturity / decision |
+|---|---|---|
+| X.Org | X11 control and compatibility baseline | RESEARCH / BASELINE |
+| XLibre | Separate X11 server candidate | RESEARCH / RELEASE-CANDIDATE EVALUATION |
+| Gershwin | GNUstep / Objective-C desktop environment | RESEARCH / FIRST-CLASS PACKAGING PROTOTYPE; not default |
+| Gershwin WM | Window manager within the Gershwin desktop track | RESEARCH / QUALIFICATION REQUIRED |
+| Guile-WM | Upstream Scheme window-manager toolkit | EXPERIMENTAL / RESEARCH ONLY; not default |
+| WM-NG | Separate WARENA native C/XCB core with Guile policy research | CONCEPT / RESEARCH; do not conflate with upstream Guile-WM |
+| Window Maker | Mature X11 comparator / fallback candidate | RESEARCH |
+| Sway | Wayland comparison and recovery baseline | RESEARCH |
+| dwl-guile + RDE | Secondary programmable Wayland experiment | RESEARCH / EXPERIMENTAL |
 
-The intended default selectable sessions are Guile-WM and Gershwin under one WARENA identity. This is not a claim that either session is installed or deployed. Niri + Noctalia v5 is retained as historical candidate research, not the current default direction.
+**Current policy:** WARENA is X11-first. X.Org is the control baseline; XLibre is evaluated separately. Gershwin is the leading integrated GNUstep desktop packaging target, not a production default. Guile-WM is experimental and is not a default session. WM-NG is a distinct WARENA research architecture. No desktop session is promoted to LIVE or production default without build, login/logout, application, graphics/input, accessibility, stability and recovery evidence.
 
-See [DESKTOP-ARCHITECTURE.md](./DESKTOP-ARCHITECTURE.md) and [desktop-stack-decision-2026-11.md](./desktop-stack-decision-2026-11.md). Not LIVE unless qualification gate is completed.
+The older 2026-11-17 description of Guile-WM and Gershwin as intended default selectable sessions is superseded by the 2026-11-30 WARENA COMPUTE decision reconciliation. Historical recommendations remain historical.
+
+See [DESKTOP-ARCHITECTURE.md](./DESKTOP-ARCHITECTURE.md), [Guile-WM / WM-NG audit](./GUILE-WM-WMNG-GUIX-SESSION-AUDIT-2026-11.md), [Malleable Computer research](./WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md) and [research update](./WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md).
+
+---
+
+## WARENA COMPUTE decision reconciliation — 2026-11-30
+
+| ID | Decision | Maturity / evidence boundary |
+|---|---|---|
+| G1 — GNU Guix | Adopt as reference foundation; keep compatibility environments | Architecture decision; host install and rollback unverified |
+| G2 — Gershwin / GNUstep | First-class Guix packaging target | Prototype target; no WARENA Guix build evidenced |
+| G3 — Guile-WM | Experimental research only | No formal releases returned; last upstream push metadata 2019-07-08 |
+| G4 — X.Org / XLibre | X.Org baseline; XLibre parallel evaluation | XLibre 25.2.4-rc1 upstream; no WARENA benchmark |
+| G5 — Agent control plane | Develop human-authorized, capability-scoped workflow | Proposal; adversarial tests pending |
+| H1 — EliteBook 835 G8 | Reference hardware | Exact SKU and host inventory UNKNOWN |
+| M1 — PipeWire | Preferred multimedia infrastructure candidate | Integration and latency tests pending |
+| R1 — Btrfs / Restic | Recovery architecture candidates | Restore not demonstrated |
+
+These entries record WARENA decisions and evidence boundaries. They do not imply installation, build, runtime, benchmark, production or deployment status.
+
 
 ---
 
