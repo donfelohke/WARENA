@@ -12,6 +12,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Evidence status](EVIDENCE-STATUS.md) — maturity and evidence labels.
 - **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study (2026-11-29)](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — comprehensive research baseline covering technical architecture, Red Hat/Debian institutional lessons, Kenyan regulatory and cooperative context, constitutional governance model, economic scenarios, phased implementation roadmap and foundational charter draft. Research and architecture proposal only.
 - **[Kenyan Institutional and Regulatory Architecture — Cooperative-law assessment (2026-11-29)](KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md)** — dedicated legal and institutional design input for the Master Specification. Statutory findings, corrections, design constraints preserving WARENA capability boundary and NAKEBUSEN commercial exclusivity, and evidence register. No cooperative formation initiated.
+- **[WARENA COMPUTE — The Malleable Computer Technical Research & Implementation Plan (2026-11-30)](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — Guix foundation recommendation, Gershwin packaging strategy, Guile-WM maturity audit, XLibre evaluation, human-governed AI agent control plane, 12-week implementation programme and decision register (G1–G5). Research and architecture proposal only.
 
 ## Desktop and workstation
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
@@ -34,6 +35,9 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Engagement method](ENGAGEMENT.md).
 - [Validation](VALIDATION.md).
 - [Knowledge base index](knowledge-base-index.md).
+
+## Current research additions · 30 November 2026
+- **[WARENA COMPUTE — The Malleable Computer](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — technical research and implementation plan for a reproducible, programmable, human-governed computing environment.
 
 ## Current research additions · 29 November 2026
 - **[Sovereign Computing & Community Infrastructure feasibility study](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — primary institutional, economic and systems-architecture research document for the federated libre-first cooperative model.
