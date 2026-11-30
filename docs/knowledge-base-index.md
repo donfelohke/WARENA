@@ -11,6 +11,10 @@
 5. Record exact commands, revisions, observed results, and limitations.
 6. Change status only when evidence supports it.
 
+## Current research additions · 30 November 2026
+
+- **[WARENA COMPUTE — The Malleable Computer Technical Research & Implementation Plan](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — Guix foundation recommendation, Gershwin packaging strategy, Guile-WM maturity audit, XLibre evaluation, human-governed AI agent control plane, 12-week implementation programme and decision register (G1–G5). Research and architecture proposal only.
+
 ## Current research additions · 29 November 2026
 
 - **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — primary research document covering technical architecture, enterprise Linux commercial lessons, Debian-style constitutional governance, Kenyan community-network and cooperative regulatory context, economic models, phased roadmap and foundational charter draft. Research and architecture proposal only; no production systems or legal entities established.
@@ -54,6 +58,7 @@
 | IKAI wearable integration | [IKAI-WEARABLE-PLATFORM-INTEGRATION-2026-11-18.md](IKAI-WEARABLE-PLATFORM-INTEGRATION-2026-11-18.md) | WARENA infrastructure boundary, Guix/Scheme services, media, IPC, OpenXR and operational qualification |
 | Sovereign Computing institutional design | [WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md) | Technical, economic, regulatory and constitutional feasibility of a federated libre-first cooperative infrastructure model |
 | Kenyan cooperative-law assessment | [KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md](KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md) | Statutory findings, design constraints and evidence register for any prospective independent community institution |
+| Malleable Computer architecture | [WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md) | Guix foundation, Gershwin packaging, Guile-WM audit, XLibre evaluation, human-governed agent control plane and implementation programme |
 
 | Sovereign Movement Systems | [research/SOVEREIGN-MOVEMENT-SYSTEMS-RESEARCH-2026-11-21.md](research/SOVEREIGN-MOVEMENT-SYSTEMS-RESEARCH-2026-11-21.md) | EV software, embedded systems, CAN, charging, nduthi/matatu use cases, off-grid energy, portable storage and Kenyan policy; research only |
 
