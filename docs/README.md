@@ -3,6 +3,7 @@
 This index is the navigation layer for WARENA's engineering architecture, research, validation and operational runbooks. It does not imply that a research proposal has been implemented or tested.
 
 ## Core architecture and policy
+- [Knowledge, Meaning & Systems crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — WARENA's bounded application of logic, formal semantics, ontology engineering and knowledge representation; no new runtime or graph platform is mandated.
 - [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) — native-first, libre-first, local-first, GPL software-freedom and human-control policy.
 - [Kenya Telecommunications Licensing and Community Network Research (2026-11-29)](KENYA-TELECOMMUNICATIONS-LICENSING-AND-COMMUNITY-NETWORK-RESEARCH-2026-11-29.md) — current CA ULF categories, infrastructure tiers, MNSP/CNSP boundaries, application process and open legal questions.
 - [Architecture](architecture.md) — system architecture and boundaries.
