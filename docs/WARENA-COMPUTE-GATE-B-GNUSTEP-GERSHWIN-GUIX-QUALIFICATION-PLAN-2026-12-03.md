@@ -337,7 +337,7 @@ No package or desktop change should be applied to the reference host without an 
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md)
 - [Stack register](STACK-REGISTER.md)
 - [Gate A — Guix Foundation Qualification Plan](WARENA-COMPUTE-GATE-A-GUIX-FOUNDATION-QUALIFICATION-PLAN-2026-12-02.md)
-- [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing research](research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md)
+- [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing research dossier](https://github.com/donfelohke/WARENA/pull/77)
 
 ---
 
