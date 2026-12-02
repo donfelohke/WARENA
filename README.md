@@ -116,3 +116,16 @@ See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md)
 ## Beauty × Movement ecosystem architecture · 2 December 2026
 
 - [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
+
+
+## WARENA MOVEMENT
+
+WARENA MOVEMENT is a developing science-and-technology programme for movement and performance systems. Its technical remit can include movement data, biomechanics interfaces, motion capture, sensing, timing and synchronization, interactive systems, creative computing and production infrastructure.
+
+It does **not** absorb dance culture, choreography, entertainment or creative authorship. **GENJE ZA WARENA** owns the cultural, artistic, choreographic and expressive practice. WARENA builds and enables systems; GENJE creates and embodies.
+
+## IKAI integration
+
+The current founder-directed proposition is **IKAI = NAKEBUSEN + WARENA**. NAKEBUSEN contributes Beauty and embodied-care context; WARENA contributes systems engineering and infrastructure. IKAI investigates the intersection through reflective-computing R&D / WIP. This is not a merger, WARENA product, released system or separate commercial checkout.
+
+See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
