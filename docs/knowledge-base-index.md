@@ -91,10 +91,14 @@ A document is not implementation evidence. A syntax check is not a deployment te
 
 Record repository commit, target hardware/software, configuration inputs, commands, expected and observed results, test date, operator, limitations, and recovery path. Redact secrets and personal data. If evidence is missing, use `UNKNOWN` or `NOT VERIFIED`.
 
+## WARENA COMPUTE reconciliation — 2026-11-30
+
+- [The Malleable Computer research update](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md) — reconciles Guix, Gershwin, Guile-WM, WM-NG, X.Org/XLibre, EliteBook qualification, multimedia, storage recovery and human-governed agent decisions. Research only; no installation, benchmark or deployment claimed.
+
 ## Canonical policy — 2026-11-17
 
 - [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) — WARENA identity, native-first / libre-first / local-first policy, JavaScript prohibition, Stallman reference and IKAI boundary.
-- Current desktop direction: X11-first; X.Org baseline; XLibre compatibility experiment; Guile-WM and Gershwin as intended default selectable sessions. Wayland/dwl-guile is secondary/experimental; Sway is recovery/comparison baseline.
+- Current desktop direction (reconciled 2026-11-30): X11-first; X.Org baseline; XLibre parallel evaluation; Gershwin is a first-class packaging prototype, not a default; upstream Guile-WM is experimental, not a default; WM-NG is a separate WARENA native C/XCB + Guile-policy research track. Wayland/dwl-guile remains secondary/experimental; Sway is a comparison/recovery baseline. See [WARENA COMPUTE research update](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md).
 
 ## African histories and sovereign technological futures
 

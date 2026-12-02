@@ -4,6 +4,8 @@
 
 **RESEARCH DOSSIER · 30 NOVEMBER 2026 · ARCHITECTURE / FEASIBILITY / ENGINEERING**
 
+> **Current decision status:** See [WARENA COMPUTE — Research Update and Architecture Reconciliation](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md). That update reconciles this baseline with the current X11-first policy and records the latest G1–G5 decisions and upstream evidence. The original dossier is retained as the baseline research record; neither document claims completed laboratory qualification or deployment.
+
 ### WE CAN FIX EVERYTHING.
 ### WITHOUT RECREATING EVERYTHING.
 

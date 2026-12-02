@@ -18,6 +18,8 @@ WARENA is not a separate checkout brand or parent company. It provides technical
 - **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study (2026-11-29)](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — comprehensive technical, economic, regulatory and constitutional research baseline for a federated libre-first cooperative model.
 - [Architecture](docs/architecture.md) · [Capability map](docs/CAPABILITY-MAP.md) · [Stack register](docs/STACK-REGISTER.md).
 - [Desktop architecture](docs/DESKTOP-ARCHITECTURE.md) — current research decisions and compatibility boundaries.
+- **[WARENA COMPUTE — The Malleable Computer](docs/WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — reference-computer thesis and original G1–G5 engineering plan.
+- [WARENA COMPUTE research update](docs/WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md) — reconciled technology decisions, upstream status, hardware qualification and agent security gates.
 - [Reproducible systems and real-time I/O validation](docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md) — proposed evidence and test methods.
 - [Camera, display and real-time I/O at scale](docs/CAMERA-DISPLAY-REALTIME-IO-SCALE-RESEARCH-2026-11-24.md) — native media, display, buffer and clock-domain research.
 - [Documentation index](docs/README.md) — research, runbooks, decisions and source routing.
@@ -54,6 +56,8 @@ See the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) fo
 ## Current research additions · 30 November 2026
 
 - [GENJE Creative-Technology Reference Architecture](docs/GENJE-CREATIVE-TECHNOLOGY-REFERENCE-ARCHITECTURE-2026-11-30.md) — proposed libre-first audio/livecoding stack, one-workstation pilot, reproducibility requirements and acceptance tests. No installation or integration is claimed.
+- [WARENA COMPUTE — The Malleable Computer](docs/WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md) — research baseline for the reproducible, programmable workstation.
+- [WARENA COMPUTE research update and architecture reconciliation](docs/WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md) — current decisions and evidence boundaries. No host qualification, benchmark or deployment is claimed.
 
 ## Current research additions · 29 November 2026
 
