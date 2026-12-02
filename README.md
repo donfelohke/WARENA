@@ -133,3 +133,7 @@ See the [canonical Beauty × Movement architecture](https://github.com/donfelohk
 ## Portfolio-wide quality and navigation
 
 Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) for shared requirements covering navigation, design, copy, accessibility, working interactions, links, engagement, security and evidence-based release claims. This standard complements this repository's specialist README and documentation; it does not override the owning project's technical or commercial authority.
+
+## Project-specific quality and assurance
+
+- [Quality, documentation and release assurance review](docs/QUALITY-AND-ASSURANCE-2026-12-03.md) — current project-specific standards, priorities and evidence required for trustworthy publication or release.
