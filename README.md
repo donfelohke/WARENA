@@ -20,6 +20,8 @@ WARENA is not a separate checkout brand or parent company. It provides technical
 - [Desktop architecture](docs/DESKTOP-ARCHITECTURE.md) — current research decisions and compatibility boundaries.
 - **[WARENA COMPUTE — The Malleable Computer](docs/WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — reference-computer thesis and original G1–G5 engineering plan.
 - [WARENA COMPUTE research update](docs/WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md) — reconciled technology decisions, upstream status, hardware qualification and agent security gates.
+- **[Gate A — Guix Foundation Qualification Plan (2026-12-02)](docs/WARENA-COMPUTE-GATE-A-GUIX-FOUNDATION-QUALIFICATION-PLAN-2026-12-02.md)** — read-only inventory, backup/recovery prerequisites, installation review, hardware acceptance and generation rollback. Plan only; not executed.
+- [Software-Defined Vehicles & Software-Defined Everything](docs/research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md) — source-checked automotive Linux, RTOS, middleware, OTA and safety boundaries.
 - [Reproducible systems and real-time I/O validation](docs/REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md) — proposed evidence and test methods.
 - [Camera, display and real-time I/O at scale](docs/CAMERA-DISPLAY-REALTIME-IO-SCALE-RESEARCH-2026-11-24.md) — native media, display, buffer and clock-domain research.
 - [Documentation index](docs/README.md) — research, runbooks, decisions and source routing.
@@ -52,6 +54,11 @@ See the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) fo
 | Storage and networking | Local persistence, backup, federation and cooperative networking | Research is not a deployed service |
 | Human-controlled agents | Explicit authority, capability boundaries and local execution | No autonomous authority is implied |
 | Sovereign infrastructure | Federated libre-first cooperative model; institutional separation of technical authority from ownership and governance | Research and architecture proposal only |
+
+## Current research additions · 2 December 2026
+
+- [Gate A — Guix Foundation Qualification Plan](docs/WARENA-COMPUTE-GATE-A-GUIX-FOUNDATION-QUALIFICATION-PLAN-2026-12-02.md) — concrete qualification sequence for the EliteBook reference platform; explicitly NOT EXECUTED.
+- [Software-Defined Vehicles & Software-Defined Everything](docs/research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md) — primary-source review and automotive safety/assurance boundaries.
 
 ## Current research additions · 30 November 2026
 
