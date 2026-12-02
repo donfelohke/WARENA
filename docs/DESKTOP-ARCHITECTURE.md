@@ -191,3 +191,18 @@ This is a policy and research decision. It does not establish a Guix package, su
 ## Comparative desktop product and portability study — 2026-11-22
 
 See [Omarchy, Omaxian and the Reproducible Desktop](OMARCHY-OMAXIAN-GUIX-DESKTOP-ARCHITECTURE-RESEARCH-2026-11-22.md) for a current comparative case study of desktop-shell integration, X11 portability, Guix reproducibility and native extensibility. This study does not supersede the X11-first policy or select a new WARENA session. All proposed WARENA integration architecture remains RESEARCH / PROPOSAL; no build, host installation or deployment is claimed.
+
+
+## NeXTSTEP / GNUstep qualification update — 2026-12-03
+
+This section clarifies the current WARENA desktop research direction; it does not approve a production session or host migration.
+
+- **GNUstep is an application framework**, not a desktop environment or window manager. Keep framework packaging, application compatibility and desktop/session composition as separately testable concerns.
+- **Gershwin is the integrated X11 desktop candidate** for the NeXT/OpenStep-inspired track. Qualify it component-by-component; do not treat its upstream installer as a Guix package recipe or run a root-oriented installer on the reference workstation.
+- **Window Maker remains the minimal X11 comparator and recovery baseline** while Gershwin packaging and session integration are unqualified.
+- **X.Org remains the compatibility baseline.** Evaluate the GNUstep Cairo backend first for the X11 path; treat the bare Xlib backend as deprecated/compatibility evidence, and Wayland backend support as experimental. Keep XLibre on its own compatibility qualification path.
+- **Objective-C ABI coherence is a hard dependency gate.** Pin and validate Clang, libobjc2, GNUstep Make, Base, GUI, Backend and dependent applications as one compatible runtime/toolchain set. Do not mix incompatible runtime ABIs.
+- **Guix package availability is unverified until checked against the selected channel revisions.** Upstream source release versions are not evidence that corresponding Guix package definitions exist or build.
+- **No implementation claim:** no Guix package search against the selected WARENA channels, derivation build, benchmark, hardware test, session launch or deployment is recorded by this research update.
+
+The source review, alternatives and staged qualification questions are documented in [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md). The separate Gate B plan is maintained in the companion qualification change; keep its pass/fail status distinct from this architecture policy.
