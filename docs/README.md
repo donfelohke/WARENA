@@ -16,6 +16,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - **[WARENA COMPUTE — The Malleable Computer Technical Research & Implementation Plan (2026-11-30)](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — baseline dossier for Guix, Gershwin, Guile-WM, XLibre and human-governed agents. Research and architecture proposal only.
 - **[WARENA COMPUTE — Research Update and Architecture Reconciliation (2026-11-30)](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md)** — current G1–G5 decisions, upstream status snapshot, X11-first desktop reconciliation, EliteBook qualification, multimedia/storage layers, agent threat boundaries and revised acceptance gates. Research only; no host qualification or deployment claimed.
 - **[Software-Defined Vehicle and Software-Defined Everything research dossier (2026-12-02)](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md)** — SDV technology stack, AGL SoDeV, Red Hat In-Vehicle OS, Eclipse S-CORE, Zephyr RTOS, zonal compute, real-time systems, OTA, cybersecurity and WARENA/IKAI/GENJE connections. Research baseline only.
+- **[Kenya Electric Mobility & Sovereign Computing (2026-12-02)](research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md)** — Kenyan market and policy evidence, registration-data discrepancies, charging and battery swapping, tariff and grid context, embedded platforms, standards and digital-sovereignty work packages.
 
 ## Desktop and workstation
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
@@ -41,6 +42,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 
 ## Current research additions · 2 December 2026
 - **[Software-Defined Vehicle and Software-Defined Everything](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md)** — SDV as case study in SDx; open platforms, real-time systems, long-term software ownership and sovereignty implications.
+- **[Kenya Electric Mobility & Sovereign Computing](research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md)** — national EV landscape, dated market figures, policy and tariff status, battery swapping, local manufacturing and WARENA research priorities.
 
 ## Current research additions · 30 November 2026
 - **[WARENA COMPUTE — The Malleable Computer](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — baseline technical research and implementation plan for a reproducible, programmable, human-governed computing environment.
