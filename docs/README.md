@@ -85,3 +85,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Kenya electric mobility and sovereign computing · 2 December 2026
 
 - [Kenya Electric Mobility & Sovereign Computing](research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md) — Kenyan market and policy evidence, EV infrastructure, battery swapping, embedded systems and sovereign-computing work packages.
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.

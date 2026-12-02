@@ -129,3 +129,7 @@ It does **not** absorb dance culture, choreography, entertainment or creative au
 The current founder-directed proposition is **IKAI = NAKEBUSEN + WARENA**. NAKEBUSEN contributes Beauty and embodied-care context; WARENA contributes systems engineering and infrastructure. IKAI investigates the intersection through reflective-computing R&D / WIP. This is not a merger, WARENA product, released system or separate commercial checkout.
 
 See the [canonical Beauty × Movement architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md).
+
+## Portfolio-wide quality and navigation
+
+Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) for shared requirements covering navigation, design, copy, accessibility, working interactions, links, engagement, security and evidence-based release claims. This standard complements this repository's specialist README and documentation; it does not override the owning project's technical or commercial authority.
