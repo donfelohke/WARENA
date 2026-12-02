@@ -106,3 +106,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), [SECURIT
 ## Canonical alignment · 27 November 2026
 
 See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md) for the dated cross-project definitions, evidence boundaries and repository-specific responsibilities.
+
+
+## Kenya electric mobility and sovereign computing · 2 December 2026
+
+- [Kenya Electric Mobility & Sovereign Computing](docs/research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md) — source-backed market, policy, charging, battery, embedded/edge and digital-sovereignty research; no deployment is claimed.
