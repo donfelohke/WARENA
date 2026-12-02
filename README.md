@@ -18,6 +18,7 @@ WARENA is not a separate checkout brand or parent company. It provides technical
 - **[Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study (2026-11-29)](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — comprehensive technical, economic, regulatory and constitutional research baseline for a federated libre-first cooperative model.
 - [Architecture](docs/architecture.md) · [Capability map](docs/CAPABILITY-MAP.md) · [Stack register](docs/STACK-REGISTER.md).
 - [Desktop architecture](docs/DESKTOP-ARCHITECTURE.md) — current research decisions and compatibility boundaries.
+- [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](docs/research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md) — source-backed historical and current architecture research, scene-graph alternatives, Nu-Gap/Gershwin repository findings and qualification gates.
 - **[WARENA COMPUTE — The Malleable Computer](docs/WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — reference-computer thesis and original G1–G5 engineering plan.
 - [WARENA COMPUTE research update](docs/WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md) — reconciled technology decisions, upstream status, hardware qualification and agent security gates.
 - **[Gate A — Guix Foundation Qualification Plan (2026-12-02)](docs/WARENA-COMPUTE-GATE-A-GUIX-FOUNDATION-QUALIFICATION-PLAN-2026-12-02.md)** — read-only inventory, backup/recovery prerequisites, installation review, hardware acceptance and generation rollback. Plan only; not executed.
@@ -54,6 +55,10 @@ See the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) fo
 | Storage and networking | Local persistence, backup, federation and cooperative networking | Research is not a deployed service |
 | Human-controlled agents | Explicit authority, capability boundaries and local execution | No autonomous authority is implied |
 | Sovereign infrastructure | Federated libre-first cooperative model; institutional separation of technical authority from ownership and governance | Research and architecture proposal only |
+
+## Current research additions · 3 December 2026
+
+- [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](docs/research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md) — source-backed historical and current architecture research, scene-graph alternatives, Gershwin/Nu-Gap repository findings and qualification gates. Research only; no build or deployment is claimed.
 
 ## Current research additions · 2 December 2026
 
