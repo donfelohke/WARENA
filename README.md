@@ -35,6 +35,10 @@ WARENA is not a separate checkout brand or parent company. It provides technical
 
 See the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) for the full policy and its exceptions.
 
+## African technology histories — comparative context
+
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — historical case studies of metallurgy, materials production, engineering, infrastructure, trade and knowledge transmission. This is comparative historical research, not a claim that WARENA's contemporary architecture is directly derived from any historical technology.
+
 ## Current research directions
 
 | Area | Current direction | Evidence boundary |
