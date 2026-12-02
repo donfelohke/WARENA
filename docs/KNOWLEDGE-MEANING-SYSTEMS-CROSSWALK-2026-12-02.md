@@ -3,7 +3,7 @@
 **Status:** RESEARCH ROUTING NOTE  
 **Canonical shared framework:** [FELOH Corpus — Knowledge, Meaning & Systems Atlas](https://github.com/donfelohke/feloh-corpus/blob/main/docs/KNOWLEDGE-MEANING-SYSTEMS-ATLAS-2026-12-02.md)
 
-WARENA owns systems engineering, technical architecture and implementation evidence. The Corpus owns shared philosophical definitions and cross-project terminology.
+WARENA owns systems engineering, technical architecture and implementation evidence. The Corpus owns shared philosophical definitions and cross-project terminology. See its [Core Glossary](https://github.com/donfelohke/feloh-corpus/blob/main/docs/glossary.md) and [Terminology, Naming & Translation Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/TERMINOLOGY-AND-TRANSLATION-REGISTER.md) for canonical terms and evidence rules.
 
 ## Relevant disciplines
 
