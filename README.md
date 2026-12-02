@@ -111,3 +111,8 @@ See [Canonical identity alignment](docs/FELOH-CANONICAL-ALIGNMENT-2026-11-27.md)
 ## Kenya electric mobility and sovereign computing · 2 December 2026
 
 - [Kenya Electric Mobility & Sovereign Computing](docs/research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md) — source-backed market, policy, charging, battery, embedded/edge and digital-sovereignty research; no deployment is claimed.
+
+
+## Beauty × Movement ecosystem architecture · 2 December 2026
+
+- [Canonical Beauty × Movement — Ecosystem Architecture](https://github.com/donfelohke/feloh-corpus/blob/main/docs/BEAUTY-MOVEMENT-ECOSYSTEM-ARCHITECTURE-2026-12-02.md) — shared domain matrix, practice responsibilities, research and business boundaries, content/events, governance and R&D roadmap.
