@@ -133,7 +133,7 @@ The repositories inspected include:
 - [Resound](https://github.com/nu-gap/apps-resound) — audio application preservation/porting.
 - [Nu-Gap organization](https://github.com/nu-gap)
 
-### 4.1 Useful source-level observations
+### 4.1 Repository and README observations
 
 **StepDown**
 - Uses GNUstep/AppKit and Objective-C.
