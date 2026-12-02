@@ -15,6 +15,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - **[Kenyan Institutional and Regulatory Architecture — Cooperative-law assessment (2026-11-29)](KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md)** — dedicated legal and institutional design input for the Master Specification. Statutory findings, corrections, design constraints preserving WARENA capability boundary and NAKEBUSEN commercial exclusivity, and evidence register. No cooperative formation initiated.
 - **[WARENA COMPUTE — The Malleable Computer Technical Research & Implementation Plan (2026-11-30)](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — baseline dossier for Guix, Gershwin, Guile-WM, XLibre and human-governed agents. Research and architecture proposal only.
 - **[WARENA COMPUTE — Research Update and Architecture Reconciliation (2026-11-30)](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md)** — current G1–G5 decisions, upstream status snapshot, X11-first desktop reconciliation, EliteBook qualification, multimedia/storage layers, agent threat boundaries and revised acceptance gates. Research only; no host qualification or deployment claimed.
+- **[Software-Defined Vehicle and Software-Defined Everything research dossier (2026-12-02)](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md)** — SDV technology stack, AGL SoDeV, Red Hat In-Vehicle OS, Eclipse S-CORE, Zephyr RTOS, zonal compute, real-time systems, OTA, cybersecurity and WARENA/IKAI/GENJE connections. Research baseline only.
 
 ## Desktop and workstation
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
@@ -37,6 +38,9 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Engagement method](ENGAGEMENT.md).
 - [Validation](VALIDATION.md).
 - [Knowledge base index](knowledge-base-index.md).
+
+## Current research additions · 2 December 2026
+- **[Software-Defined Vehicle and Software-Defined Everything](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md)** — SDV as case study in SDx; open platforms, real-time systems, long-term software ownership and sovereignty implications.
 
 ## Current research additions · 30 November 2026
 - **[WARENA COMPUTE — The Malleable Computer](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — baseline technical research and implementation plan for a reproducible, programmable, human-governed computing environment.
