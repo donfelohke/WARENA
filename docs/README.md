@@ -80,3 +80,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Cross-domain systems synthesis — 2026-11-27
 
 - [Cooperative, Federated Computing and Embodied Interaction](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — shared Cathedral/Bazaar/Cooperative framing; GNU/Hurd service composition; human-governed agents; federation vs ownership; spatial I/O and GENJE/IKAI interfaces. The Corpus note routes readers to specialist records; WARENA remains authoritative for systems engineering.
+
+
+## Kenya electric mobility and sovereign computing · 2 December 2026
+
+- [Kenya Electric Mobility & Sovereign Computing](research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md) — Kenyan market and policy evidence, EV infrastructure, battery swapping, embedded systems and sovereign-computing work packages.
