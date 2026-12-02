@@ -56,6 +56,10 @@ See the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) fo
 | Human-controlled agents | Explicit authority, capability boundaries and local execution | No autonomous authority is implied |
 | Sovereign infrastructure | Federated libre-first cooperative model; institutional separation of technical authority from ownership and governance | Research and architecture proposal only |
 
+## Current research additions · 3 December 2026
+
+- [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](docs/research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md) — source-backed historical and current architecture research, scene-graph alternatives, Gershwin/Nu-Gap repository findings and qualification gates. Research only; no build or deployment is claimed.
+
 ## Current research additions · 2 December 2026
 
 - [Gate A — Guix Foundation Qualification Plan](docs/WARENA-COMPUTE-GATE-A-GUIX-FOUNDATION-QUALIFICATION-PLAN-2026-12-02.md) — concrete qualification sequence for the EliteBook reference platform; explicitly NOT EXECUTED.
