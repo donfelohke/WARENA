@@ -27,6 +27,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Desktop profiles](DESKTOP-PROFILES.md).
 - [Desktop stack decision](desktop-stack-decision-2026-11.md).
 - [HP EliteBook 835 G8 sovereign workstation](ELITEBOOK-835-G8-SOVEREIGN-WORKSTATION.md).
+- [Host Inventory Record template](host-inventory-template.md) — read-only, privacy-aware exact-host inventory for Gate A, with Linux and Windows collection examples and an A-01–A-10 evidence crosswalk.
 - [RDE preinstall and postinstall runbook](RDE-PREINSTALL-POSTINSTALL-RUNBOOK.md).
 - [Reproducible environment runbook](reproducible-environment-runbook.md).
 
