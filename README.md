@@ -142,3 +142,7 @@ Use the [FELOH GitHub Portfolio — Experience, Documentation and Assurance Stan
 
 - **[WARENA Capability & Technology Audit — Reference Workstation and GNU/Linux Foundation](docs/WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md)** — Stage A–B capability inventory and hardware-to-operations traceability for the HP EliteBook 835 G8 / Ryzen 5 PRO 5650U reference family. Exact unit inventory and Gate A remain NOT EXECUTED; no installation or host change is claimed.
 - The audit is subordinate to the [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md), [30 November architecture reconciliation](docs/WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md) and [Gate A qualification plan](docs/WARENA-COMPUTE-GATE-A-GUIX-FOUNDATION-QUALIFICATION-PLAN-2026-12-02.md).
+
+## Portfolio technology and tooling · 6 December 2026
+
+See the [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) for the cross-pursuit capability map, technology candidates, repository ownership, adoption gates and evidence requirements. This register does not override this repository's domain-specific source of truth.
