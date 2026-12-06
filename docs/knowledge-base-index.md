@@ -120,3 +120,6 @@ See [WARENA systems and infrastructure update](ECOSYSTEM-UPDATE-2026-11-22.md) f
 ## Cooperative and federated infrastructure — 2026-11-27
 
 - [Cooperative, Federated Computing and Embodied Interaction — cross-domain synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — navigation across Hurd service architecture, agent permissions, federation, cooperative ownership, real-time I/O, IKAI and GENJE. Detailed WARENA network/federation research remains in [Cooperative networking and self-hosted services](research/cooperative-networking-and-self-hosted-services-2026-11-23.md).
+
+## Capability and foundation audit — 6 December 2026
+- **[WARENA Capability & Technology Audit — Reference Workstation and GNU/Linux Foundation](WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md)** — reference hardware inventory, freedom/compatibility profiles, kernel/graphics, storage/recovery, Guix/RDE, networking/security, desktop and toolchain requirements; includes stable IDs, experiments and risks. NOT EXECUTED.
