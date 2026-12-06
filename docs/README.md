@@ -95,4 +95,4 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
 
 ## Capability audit — 6 December 2026
-- **[WARENA Capability & Technology Audit — Reference Workstation and GNU/Linux Foundation](WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md)** — pursuit-to-capability traceability; EliteBook hardware, firmware, Linux/Linus-Libre profiles, Guix/RDE, graphics, storage, networking, security, desktop and operational requirements; adoption, experiment and risk registers. RESEARCH / NOT EXECUTED.
+- **[WARENA Capability & Technology Audit — Reference Workstation and GNU/Linux Foundation](WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md)** — pursuit-to-capability traceability; EliteBook hardware, firmware, Linux/Linux-Libre profiles, Guix/RDE, graphics, storage, networking, security, desktop and operational requirements; adoption, experiment and risk registers. RESEARCH / NOT EXECUTED.
