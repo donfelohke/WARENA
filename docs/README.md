@@ -88,7 +88,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 
 ## Portfolio-wide quality standard
 
-- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, links, engagement, security, verification and release evidence.
 
 ## Quality and assurance
 
@@ -100,3 +100,4 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capabilities, tools, ownership, adoption gates and evidence rules.
 - [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia dispositions.
+- **[WARENA Technology Qualification Matrix](WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md)** — pursuit-to-workload mapping, candidate and alternative dispositions, policy-fit rubric, qualification evidence, cross-practice ownership and dependency-ordered execution gates. RESEARCH / NOT AN ADOPTION OR DEPLOYMENT RECORD.
