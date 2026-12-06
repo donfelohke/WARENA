@@ -34,7 +34,7 @@ A missing result is **NOT TESTED**, not PASS. A failed result remains visible; d
 
 ## 3. Phase 0 — Read-only hardware inventory
 
-Run these commands from the currently working operating system. They are inventory commands; do not publish serial numbers, UUIDs, MAC addresses, asset tags or other private identifiers.
+Run read-only inventory commands from the currently working operating system; do not assume that the host currently runs Linux. Use the [Host Inventory Record template](host-inventory-template.md) for the structured record and Windows PowerShell equivalents. Keep the complete record private; do not publish serial numbers, UUIDs, MAC addresses, asset tags or other private identifiers.
 
 ### 3.1 Platform and operating system
 
@@ -52,10 +52,14 @@ Record:
 - Secure Boot state and TPM availability;
 - current OS, kernel and boot mode.
 
-Where available, these commands can assist; redact serials before storing output:
+Where available, query only the non-unique SMBIOS fields required for qualification. Avoid a full DMI dump because it can expose serial numbers and asset identifiers:
 
 ```sh
-sudo dmidecode -t system -t bios -t memory
+sudo dmidecode -s system-manufacturer
+sudo dmidecode -s system-product-name
+sudo dmidecode -s system-sku-number
+sudo dmidecode -s bios-version
+sudo dmidecode -s bios-release-date
 mokutil --sb-state
 ```
 
@@ -86,7 +90,7 @@ Do not run firmware updates as part of inventory. Firmware updates are a separat
 
 ### 3.4 Hardware inventory result
 
-Create a private record with:
+Complete one copy of the [Host Inventory Record template](host-inventory-template.md). Keep the full record private and create a separately redacted shareable extract if needed. Record:
 - machine identity (redacted in public reports);
 - exact component IDs;
 - driver/module currently in use;
