@@ -3,9 +3,12 @@
 **Freedom Is a System.**  
 **Authored English interpretation:** THE POWERFUL.
 
+**ONE CORPUS → MANY VIEWS → ONE PRACTICE.**  
+**Commercial interface: NAKEBUSEN.** WARENA is not a separate commercial checkout.
+
 WARENA is the systems-engineering and infrastructure practice authored by Don Feloh. It researches, builds and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable.
 
-**WARENA is capability, not a separate checkout. ONLY NAKEBUSEN TRANSACTS.**
+**WARENA is capability, not a separate commercial checkout. ONLY NAKEBUSEN TRANSACTS.**
 
 ## Engineering focus
 
