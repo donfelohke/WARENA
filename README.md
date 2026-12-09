@@ -38,7 +38,7 @@ These are areas of work, not blanket claims of release or validation. Each proje
 5. **Reproducibility:** record revisions, inputs, toolchains, outputs and validation.
 6. **Honest maturity:** distinguish research, proposal, prototype, implementation, validation and deployment.
 
-GNU is foundational, not an exclusive boundary. JavaScript is not an approved WARENA or IKAI application runtime or architectural dependency; static documentation and publication are separate.
+GNU is foundational, not an exclusive boundary. Choose application runtimes per system boundary and documented need; do not add JavaScript as an architectural dependency without a fit-for-purpose decision. Static documentation and publication are separate from application-runtime policy.
 
 ## Relationship to the wider practice
 
