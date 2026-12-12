@@ -32,7 +32,88 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 
 - [WARENA Technology Qualification Matrix](WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — pursuit-based technology choices, alternatives, qualification rubric and dependency-ordered execution gates. RESEARCH / NOT AN ADOPTION OR DEPLOYMENT RECORD.
 
-## Desktop and workstation
+## GNUstep and Gershwin qualification
+
+- [Gate B — GNUstep and Gershwin Guix Qualification Plan](WARENA-COMPUTE-GATE-B-GNUSTEP-GERSHWIN-GUIX-QUALIFICATION-PLAN-2026-12-03.md) — package discovery, Objective-C ABI coherence, GNUstep Base/GUI/backend build order, X.Org/Cairo backend tests and Gershwin component qualification. Plan/source review only; not built or deployed.
+
+- [Desktop architecture](DESKTOP-ARCHITECTURE.md).
+- [Desktop profiles](DESKTOP-PROFILES.md).
+- [Desktop stack decision](desktop-stack-decision-2026-11.md).
+- [HP EliteBook 835 G8 sovereign workstation](ELITEBOOK-835-G8-SOVEREIGN-WORKSTATION.md).
+- [Host Inventory Record template](host-inventory-template.md) — read-only, privacy-aware exact-host inventory for Gate A, with Linux and Windows collection examples and an A-01–A-10 evidence crosswalk.
+- [RDE preinstall and postinstall runbook](RDE-PREINSTALL-POSTINSTALL-RUNBOOK.md).
+- [Reproducible environment runbook](reproducible-environment-runbook.md).
+
+## Real-time I/O and media systems
+- [GENJE creative-technology reference architecture (2026-11-30)](GENJE-CREATIVE-TECHNOLOGY-REFERENCE-ARCHITECTURE-2026-11-30.md) — proposed libre-first audio/livecoding stack, one-workstation acceptance tests and reproducibility requirements; not installed or validated.
+- [Real-time bidirectional I/O — standards and interface update (2026-11-27)](research/REALTIME-BIDIRECTIONAL-IO-REFERENCE-UPDATE-2026-11-27.md) — V4L2, DMA-BUF, DRM/KMS, PipeWire, OpenXR and measurable validation contracts.
+- [Camera, display and real-time I/O at scale](CAMERA-DISPLAY-REALTIME-IO-SCALE-RESEARCH-2026-11-24.md).
+- [Real-time bidirectional I/O and display pipelines](REALTIME-BIDIRECTIONAL-IO-AND-DISPLAY-PIPELINES-2026-11-22.md).
+- [Reproducible systems and real-time I/O validation](REPRODUCIBLE-SYSTEMS-AND-REALTIME-IO-VALIDATION-2026-11-24.md).
+
+## Operational runbooks
+- [Backup and restore](backup-restore-runbook.md).
+- [Network services](network-services-runbook.md).
+- [Engagement method](ENGAGEMENT.md).
+- [Validation](VALIDATION.md).
+- [Knowledge base index](knowledge-base-index.md).
+
+## Current research additions · 2 December 2026
+- **[Software-Defined Vehicle and Software-Defined Everything](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md)** — SDV as case study in SDx; open platforms, real-time systems, long-term software ownership and sovereignty implications.
+- **[African Terrain](research/AFRICAN-TERRAIN-RESEARCH-BASELINE-2026-12-02.md)** — multi-layer analysis of physical geography, infrastructure corridors, energy/mobility systems, computational placement and institutional governance for sovereign design.
+
+## Current research additions · 30 November 2026
+- **[WARENA COMPUTE — The Malleable Computer](WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md)** — baseline technical research and implementation plan for a reproducible, programmable, human-governed computing environment.
+- **[WARENA COMPUTE research update](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md)** — reconciled decision register, current upstream evidence and qualification programme.
+
+## Current research additions · 29 November 2026
+- **[Sovereign Computing & Community Infrastructure feasibility study](WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md)** — primary institutional, economic and systems-architecture research document for the federated libre-first cooperative model.
+- **[Kenyan Institutional and Regulatory Architecture assessment](KENYAN-INSTITUTIONAL-AND-REGULATORY-ARCHITECTURE-COOPERATIVE-LAW-ASSESSMENT-2026-11-29.md)** — cooperative-law findings, design constraints and evidence register for the Master Specification.
+
+## Current research additions · 27 November 2026
+- [Freedom in machine-learning applications](research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — evaluates freedom across application, model, weights, data, training, runtime, service and governance layers. The FSF announcement is a research lead, not a completed WARENA assessment.
+- [Utility Shell, Kernel Boundaries and Composable Systems](research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — distinguishes shell, kernel, IPC, services and I/O; evaluates mature projects before proposing new components.
+
+## African technology histories — comparative context
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — historical research on African metallurgy, engineering, materials, infrastructure and knowledge networks. No contemporary technical derivation is implied.
+
+## Research and comparative studies
+- [Agentic operating environment and GNU Hurd](AGENTIC-OPERATING-ENVIRONMENT-GNU-HURD-RESEARCH-2026-11-20.md).
+- [Distributed storage and AFS comparison](DISTRIBUTED-STORAGE-AFS-COMPARISON-2026-11-20.md).
+- [Spatial computing, XR and opt-in AI architecture](SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md).
+- [Omarchy, Omaxian and Guix desktop architecture](OMARCHY-OMAXIAN-GUIX-DESKTOP-ARCHITECTURE-RESEARCH-2026-11-22.md).
+
+## Ecosystem
+- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, governance and evidence.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT enterprise and sole transaction interface.
+- [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
+- [GENJE](https://github.com/donfelohke/Genje) — creative and embodied practice.
+
+**Freedom Is a System.** WARENA is capability, not a separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.**
+
+## Cross-domain systems synthesis — 2026-11-27
+
+- [Cooperative, Federated Computing and Embodied Interaction](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — shared Cathedral/Bazaar/Cooperative framing; GNU/Hurd service composition; human-governed agents; federation vs ownership; spatial I/O and GENJE/IKAI interfaces. The Corpus note routes readers to specialist records; WARENA remains authoritative for systems engineering.
+
+
+## Kenya electric mobility and sovereign computing · 2 December 2026
+
+- [Kenya Electric Mobility & Sovereign Computing](research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md) — Kenyan market and policy evidence, EV infrastructure, battery swapping, embedded systems and sovereign-computing work packages.
+
+## Portfolio-wide quality standard
+
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+
+## Quality and assurance
+
+- [Project-specific quality and assurance review](QUALITY-AND-ASSURANCE-2026-12-03.md) — validation, publication, maintenance and evidence requirements for this repository.
+
+## Capability audit — 6 December 2026
+- **[WARENA Capability & Technology Audit — Reference Workstation and GNU/Linux Foundation](WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md)** — pursuit-to-capability traceability; EliteBook hardware, firmware, Linux/Linux-Libre profiles, Guix/RDE, graphics, storage, networking, security, desktop and operational requirements; adoption, experiment and risk registers. RESEARCH / NOT EXECUTED.
+
+## Portfolio technology programme · 6 December 2026
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capabilities, tools, ownership, adoption gates and evidence rules.
+- [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia dispositions.
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
 - [Desktop profiles](DESKTOP-PROFILES.md).
 - [Desktop stack decision](desktop-stack-decision-2026-11.md).
