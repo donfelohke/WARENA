@@ -33,6 +33,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [WARENA Technology Qualification Matrix](WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — pursuit-based technology choices, alternatives, qualification rubric and dependency-ordered execution gates. RESEARCH / NOT AN ADOPTION OR DEPLOYMENT RECORD.
 
 ## Desktop and workstation
+- **[NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md)** — NeXT/GNUstep architecture, Gershwin and Nu-Gap source findings, DEVA3/MAVERIK historical research, 3D scene-graph alternatives and Guix qualification gates. Research only; no current maintenance, compatibility or deployment is inferred.
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
 - [Desktop profiles](DESKTOP-PROFILES.md).
 - [Desktop stack decision](desktop-stack-decision-2026-11.md).
