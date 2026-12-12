@@ -28,6 +28,10 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Software-defined and embedded systems
 - [Software-Defined Vehicles & Software-Defined Everything research dossier (2026-12-02)](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md) — source-backed comparison of AGL SoDeV, Red Hat In-Vehicle OS, Eclipse S-CORE and Zephyr, with explicit functional-safety and WARENA reuse boundaries.
 
+## GNUstep and Gershwin qualification
+
+- [Gate B — GNUstep and Gershwin Guix Qualification Plan](WARENA-COMPUTE-GATE-B-GNUSTEP-GERSHWIN-GUIX-QUALIFICATION-PLAN-2026-12-03.md) — package discovery, Objective-C ABI coherence, GNUstep Base/GUI/backend build order, X.Org/Cairo backend tests and Gershwin component qualification. Plan/source review only; not built or deployed.
+
 ## Desktop and workstation
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
 - [Desktop profiles](DESKTOP-PROFILES.md).
