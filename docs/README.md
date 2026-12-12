@@ -29,6 +29,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Software-Defined Vehicles & Software-Defined Everything research dossier (2026-12-02)](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md) — source-backed comparison of AGL SoDeV, Red Hat In-Vehicle OS, Eclipse S-CORE and Zephyr, with explicit functional-safety and WARENA reuse boundaries.
 
 ## Desktop and workstation
+- **[NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md)** — NeXT/GNUstep architecture, Gershwin and Nu-Gap source findings, DEVA3/MAVERIK historical research, 3D scene-graph alternatives and Guix qualification gates. Research only; no current maintenance, compatibility or deployment is inferred.
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
 - [Desktop profiles](DESKTOP-PROFILES.md).
 - [Desktop stack decision](desktop-stack-decision-2026-11.md).
