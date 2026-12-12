@@ -2,6 +2,12 @@
 
 This index is the navigation layer for WARENA's engineering architecture, research, validation and operational runbooks. It does not imply that a research proposal has been implemented or tested.
 
+## Cross-repository research routing · 12 December 2026
+
+- [FELOH Expanded Cross-Disciplinary Subject Atlas](https://github.com/donfelohke/feloh-corpus/blob/main/docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — shared discovery and coverage map for AI/ML, networks, manufacturing, energy, beauty, aesthetics, education and creative industries. Its headings are navigation labels, not claims of completed research.
+- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current comparative research on Guix architecture, substitute trust, configuration, extensibility, Nix/NixOS and conventional alternatives. Research only; no host installation or deployment is claimed.
+- [Freedom in Machine-Learning Applications](research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — WARENA's existing specialist track for application, model, weights, data, training, runtime, service and governance freedoms. The FELOH atlas routes discovery; this WARENA dossier remains the specialist research record.
+
 ## Core architecture and policy
 - [Knowledge, Meaning & Systems crosswalk (2026-12-02)](KNOWLEDGE-MEANING-SYSTEMS-CROSSWALK-2026-12-02.md) — WARENA's bounded application of logic, formal semantics, ontology engineering and knowledge representation; no new runtime or graph platform is mandated.
 - [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) — native-first, libre-first, local-first, GPL software-freedom and human-control policy.
