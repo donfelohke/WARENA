@@ -47,6 +47,10 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 - [Expanded FELOH subject atlas — AI/ML and related domains](https://github.com/donfelohke/feloh-corpus/blob/main/docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — shared discovery map; domain presence is not proof of completed research.
 - [GNU Guix foundation, security and extensibility research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current WARENA systems research; qualification remains separate from installation or deployment.
 
+### Desktop and native spatial architecture
+
+- [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](docs/research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md) — historical and current architecture research; no implementation, current maintenance or compatibility claim.
+
 ### Software-defined and embedded systems
 
 - [Software-Defined Vehicles & Software-Defined Everything](docs/research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md) — source-led research into open platforms, embedded and real-time systems, long-term software ownership and safety boundaries.
