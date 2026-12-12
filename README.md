@@ -44,6 +44,8 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 ### Freedom in machine learning
 
 - [Freedom in Machine-Learning Applications](docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — examines freedom across the application, model, weights, data, training, runtime, service and governance layers. It does not announce a selected model or deployed platform.
+- [Expanded FELOH subject atlas — AI/ML and related domains](https://github.com/donfelohke/feloh-corpus/blob/main/docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — shared discovery map; domain presence is not proof of completed research.
+- [GNU Guix foundation, security and extensibility research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current WARENA systems research; qualification remains separate from installation or deployment.
 
 ### Software-defined and embedded systems
 
