@@ -3,9 +3,11 @@
 **GRIT · CAPABILITY**  
 **Freedom Is a System.**
 
+**ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
+
 WARENA is the FELOH systems-engineering and infrastructure practice. It researches, builds and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable.
 
-**WARENA is capability, not a separate commercial checkout. ONLY NAKEBUSEN TRANSACTS.** Where customer-facing work is offered, its commercial scope and transactions belong to [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN).
+**Commercial interface: NAKEBUSEN.** WARENA is not a separate commercial checkout. **ONLY NAKEBUSEN TRANSACTS.** Where customer-facing work is offered, its commercial scope and transactions belong to [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN).
 
 ## Start here
 
