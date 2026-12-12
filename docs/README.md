@@ -1,5 +1,8 @@
 # WARENA Documentation Index
 
+## Open AI, networking and payment systems · 12 December 2026
+- [Open AI, Decentralised Networking and Digital Payment Systems Research](research/WARENA-OPEN-AI-NETWORK-AND-PAYMENT-SYSTEMS-RESEARCH-2026-12-12.md) — full-system AI freedom, component-level licensing, local-first qualification, GNUnet and adjacent network categories, and GNU Taler/payment-model comparisons. RESEARCH / NOT ADOPTED.
+
 This index is the navigation layer for WARENA's engineering architecture, research, validation and operational runbooks. It does not imply that a research proposal has been implemented or tested.
 
 ## Cross-repository research routing · 12 December 2026
