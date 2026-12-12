@@ -1,3 +1,7 @@
+> **Evidence maintenance review · 6 December 2026:** This register contains dated upstream snapshots from October and November 2026. Those dates are part of the evidence, not a claim that every version, release, Guix package, dependency or project status has been re-checked on 6 December. Treat time-sensitive rows as **HISTORICAL SNAPSHOT / REVALIDATION REQUIRED** until the exact upstream source, revision, licence, Guix channel/package result and relevant host/build evidence are refreshed for the implementation being considered. A row marked “exists upstream” establishes only that the referenced version was found at its recorded verification date. It does not establish currentness, compatibility, installation, support or deployment. Do not silently update version strings without retaining the source, check date and supersession trail. See [Validation Discipline](VALIDATION.md) and [Evidence Status](EVIDENCE-STATUS.md).
+
+---
+
 # WARENA stack register
 
 **Status:** RESEARCH / REGISTER CONTRACT · 2026-10-26 · reviewed 2026-11-18  
