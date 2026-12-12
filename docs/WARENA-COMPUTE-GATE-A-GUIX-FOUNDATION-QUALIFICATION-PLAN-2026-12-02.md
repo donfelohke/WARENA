@@ -242,6 +242,8 @@ Gate A may be marked PASS only when every mandatory criterion has evidence and a
 
 A Gate A pass authorizes planning for Gate B; it does not automatically authorize desktop installation.
 
+The detailed follow-on plan is [Gate B — GNUstep and Gershwin Guix Qualification Plan (2026-12-03)](WARENA-COMPUTE-GATE-B-GNUSTEP-GERSHWIN-GUIX-QUALIFICATION-PLAN-2026-12-03.md). It is a separate package/build qualification and does not authorize host installation.
+
 Gate B will separately qualify:
 - Guix package recipes for GNUstep Make, libobjc2 and GNUstep Base/GUI/Back;
 - Gershwin upstream component pins and offline/reproducible builds;
