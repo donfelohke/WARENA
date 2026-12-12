@@ -1,6 +1,7 @@
 # WARENA
 
 **GRIT · CAPABILITY**  
+**Authored English interpretation: THE POWERFUL.**  
 **Freedom Is a System.**
 
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
