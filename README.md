@@ -36,6 +36,7 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 - [The Malleable Computer — Technical Research and Implementation Plan](docs/WARENA-COMPUTE-MALLEABLE-COMPUTER-TECHNICAL-RESEARCH-AND-IMPLEMENTATION-PLAN-2026-11-30.md) — research baseline for a reproducible, programmable reference-computing platform.
 - [Research Update and Architecture Reconciliation](docs/WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md) — reconciled technology decisions, upstream status and qualification gates.
 - [Gate A — Guix Foundation Qualification Plan](docs/WARENA-COMPUTE-GATE-A-GUIX-FOUNDATION-QUALIFICATION-PLAN-2026-12-02.md) — staged inventory, backup/recovery and rollback plan. **NOT EXECUTED** unless a later evidence record says otherwise.
+- [Gate B — GNUstep and Gershwin Guix Qualification Plan](docs/WARENA-COMPUTE-GATE-B-GNUSTEP-GERSHWIN-GUIX-QUALIFICATION-PLAN-2026-12-03.md) — package/build qualification only; not built, installed or deployed.
 
 ### Sovereign and community infrastructure
 
