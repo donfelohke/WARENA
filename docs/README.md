@@ -28,6 +28,10 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Software-defined and embedded systems
 - [Software-Defined Vehicles & Software-Defined Everything research dossier (2026-12-02)](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md) — source-backed comparison of AGL SoDeV, Red Hat In-Vehicle OS, Eclipse S-CORE and Zephyr, with explicit functional-safety and WARENA reuse boundaries.
 
+## Technology qualification and decision support
+
+- [WARENA Technology Qualification Matrix](WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — pursuit-based technology choices, alternatives, qualification rubric and dependency-ordered execution gates. RESEARCH / NOT AN ADOPTION OR DEPLOYMENT RECORD.
+
 ## Desktop and workstation
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
 - [Desktop profiles](DESKTOP-PROFILES.md).
