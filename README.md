@@ -12,6 +12,8 @@ WARENA is the FELOH systems-engineering and infrastructure practice. It research
 
 ## Start here
 
+- [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
+
 - [Documentation index](docs/README.md) — the complete navigation layer for architecture, research, decisions, validation and runbooks.
 - [Technology Constitution](docs/TECHNOLOGY-CONSTITUTION-2026-11-17.md) — governing engineering and software-freedom policy.
 - [Architecture](docs/architecture.md) · [Capability map](docs/CAPABILITY-MAP.md) · [Stack register](docs/STACK-REGISTER.md) · [Evidence status](docs/EVIDENCE-STATUS.md).
