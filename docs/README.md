@@ -2,6 +2,11 @@
 
 ## XR and reflective spatial computing · 14 December 2026
 
+## Portfolio ownership and authority · 21 December 2026
+
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+
+
 - [XR, Spatial Computing and Reflective Spatial Interface Research Update](research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — reconciles current OpenXR, Monado, WebXR, Godot, Bevy, Blender, Vulkan, glTF, OpenUSD and GNU/MAVERIK evidence; defines RSI as a proposed device abstraction and records GNU/Linux/Guix qualification gaps. RESEARCH / NO BUILD, DEVICE QUALIFICATION OR DEPLOYMENT CLAIM.
 
 ## Open AI, networking and payment systems · 12 December 2026
