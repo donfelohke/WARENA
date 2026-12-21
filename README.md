@@ -62,12 +62,12 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 
 Other research, including desktop architecture, real-time I/O, media pipelines, Kenyan regulatory context, African terrain and comparative technology histories, is indexed in [docs/README.md](docs/README.md). The index is the route to the full record; this front page is not a second research catalogue.
 
-## Supporting engineering repositories
+## External engineering references (not FELOH-owned)
 
-- [dwl-guile](https://github.com/donfelohke/dwl-guile) — Guile-configurable dwl compositor work.
-- [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) — GNU Guix Home integration for dwl-guile.
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — externally maintained Guile-configurable dwl compositor work.
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external GNU Guix Home integration for dwl-guile.
 
-These repositories retain their own histories, upstream relationships and licences. A fork or configuration layer does not transfer upstream ownership.
+These repositories are owned by `engstrand-config`, not `donfelohke`. They are external references, not owned portfolio repositories. A fork, contribution or configuration layer does not transfer upstream ownership; attribute only the work evidenced by a specific commit or contribution record.
 
 ## Relationship to the FELOH practice
 
@@ -89,3 +89,10 @@ Preserve upstream licences and attribution. Prefer focused, reviewable changes a
 
 **WARENA · CAPABILITY · GRIT**  
 **Freedom Is a System.**
+
+
+## Portfolio system
+
+The GRIT engineering and infrastructure practice. Distinguish research, qualification plans, implementation, validation and deployment.
+
+The canonical cross-repository presentation, ownership map, audience journeys, maturity labels and evidence rules are maintained in the [FELOH Portfolio System & Public Presentation](https://github.com/donfelohke/donfelohke/blob/main/docs/PORTFOLIO-SYSTEM-AND-PUBLIC-PRESENTATION-2026-12-21.md). This repository remains authoritative for its specialist subject; the shared guide does not replace its governance or detailed records.
