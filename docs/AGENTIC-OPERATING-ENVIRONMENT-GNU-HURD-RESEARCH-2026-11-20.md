@@ -554,7 +554,7 @@ This is an architecture research baseline, not a claim that every item is implem
 - [GNU Hurd documentation](https://www.gnu.org/software/hurd/doc/).
 - [GNU Mach documentation](https://www.gnu.org/software/hurd/microkernel/mach/).
 - [GNU Guix](https://guix.gnu.org/).
-- [WARENA GNU Hurd + Nix compatibility and cross-build research](gnu-hurd-nix-compatibility-and-cross-build-2026-11.md).
+- [WARENA GNU Hurd + Nix compatibility and cross-build research](research/gnu-hurd-nix-compatibility-and-cross-build-2026-11.md).
 
 ### African philosophy and governance
 - Oruka, H. Odera (ed.), *Sage Philosophy: Indigenous Thinkers and Modern Debate on African Philosophy* (1990).
