@@ -64,10 +64,10 @@ Other research, including desktop architecture, real-time I/O, media pipelines, 
 
 ## Supporting engineering repositories
 
-- [dwl-guile](https://github.com/donfelohke/dwl-guile) — Guile-configurable dwl compositor work.
-- [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) — GNU Guix Home integration for dwl-guile.
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) — external fork of `djpohly/dwl`, relevant to compositor engineering research.
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) — external, independently maintained GNU Guix Home integration; not a fork.
 
-These repositories retain their own histories, upstream relationships and licences. A fork or configuration layer does not transfer upstream ownership.
+**Ownership boundary:** both projects are maintained outside the `donfelohke` portfolio. They are technical references, not WARENA-owned repositories or FELOH deliverables. Preserve their upstream authorship, repository history and licences; do not attribute commits, releases or maintenance to WARENA.
 
 ## Relationship to the FELOH practice
 
