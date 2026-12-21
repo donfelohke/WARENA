@@ -10,6 +10,10 @@ WARENA is the FELOH systems-engineering and infrastructure practice. It research
 
 **Commercial interface: NAKEBUSEN.** WARENA is not a separate commercial checkout. **ONLY NAKEBUSEN TRANSACTS.** Where customer-facing work is offered, its commercial scope and transactions belong to [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN).
 
+## Public platform
+
+[FELOH public website](https://donfelohke.github.io/) is the public front door for the wider ecosystem and routes interested people to WARENA. This repository remains authoritative for WARENA engineering, infrastructure, research and validation. The website does not create a separate WARENA checkout or an unverified service promise.
+
 ## Start here
 
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
