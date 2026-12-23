@@ -67,12 +67,12 @@ Programmability is valuable only if these are answered before LIVE promotion:
 
 ### WARENA maintenance layer (2026-11-09)
 
-Compositor research is maintained through independent forks, not by depending solely on mutable upstream:
+Compositor research references the independently maintained upstream projects below. WARENA owns its configuration policy; it does not claim ownership of these projects:
 
 | Component | WARENA repository |
 |-----------|-------------------|
-| Compositor | [donfelohke/dwl-guile](https://github.com/donfelohke/dwl-guile) (fork of engstrand-config/dwl-guile) |
-| Guix Home service | [donfelohke/home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) |
+| Compositor | External project: [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) |
+| Guix Home service | External project: [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) |
 | Configuration policy | **This repository (WARENA)** — sole configuration home |
 
 There is no separate `warena-rde` repository. See [FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md](./FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md).
@@ -81,8 +81,8 @@ There is no separate `warena-rde` repository. See [FORK-AND-CONFIGURATION-ARCHIT
 - https://github.com/swaywm/sway  
 - https://github.com/engstrand-config/dwl-guile  
 - https://github.com/engstrand-config/home-service-dwl-guile  
-- https://github.com/donfelohke/dwl-guile  
-- https://github.com/donfelohke/home-service-dwl-guile  
+
+
 - https://github.com/gershwin-desktop/gershwin-desktop  
 - https://www.windowmaker.org/
 
