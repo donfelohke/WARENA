@@ -45,7 +45,7 @@ GNUstep is a **framework**, not a DE or WM by itself.
 | Protocol | Wayland | Wayland |
 | Config | i3-style text | GNU Guile / Scheme |
 | Runtime | Config + IPC | Guile eval + optional REPL |
-| Integration risk | Lower baseline | Higher (fork, wlroots pin) |
+| Integration risk | Lower baseline | Higher (upstream compatibility and wlroots pin) |
 | Guix/Scheme fit | External config language | Strong Scheme alignment |
 | Operational risk | Lower starting point | Needs safeguards & tests |
 | WARENA role | **Stable daily profile** | **Research / differentiating profile** |
@@ -67,12 +67,12 @@ Programmability is valuable only if these are answered before LIVE promotion:
 
 ### WARENA maintenance layer (2026-11-09)
 
-Compositor research is maintained through independent forks, not by depending solely on mutable upstream:
+Compositor research references the independently maintained upstream projects below. WARENA owns its configuration policy; it does not claim ownership of these projects:
 
 | Component | WARENA repository |
 |-----------|-------------------|
-| Compositor | [donfelohke/dwl-guile](https://github.com/donfelohke/dwl-guile) (fork of engstrand-config/dwl-guile) |
-| Guix Home service | [donfelohke/home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) |
+| Compositor | External project: [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) |
+| Guix Home service | External project: [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) |
 | Configuration policy | **This repository (WARENA)** — sole configuration home |
 
 There is no separate `warena-rde` repository. See [FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md](./FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md).
@@ -81,8 +81,8 @@ There is no separate `warena-rde` repository. See [FORK-AND-CONFIGURATION-ARCHIT
 - https://github.com/swaywm/sway  
 - https://github.com/engstrand-config/dwl-guile  
 - https://github.com/engstrand-config/home-service-dwl-guile  
-- https://github.com/donfelohke/dwl-guile  
-- https://github.com/donfelohke/home-service-dwl-guile  
+
+
 - https://github.com/gershwin-desktop/gershwin-desktop  
 - https://www.windowmaker.org/
 
@@ -96,7 +96,7 @@ WARENA desktop policy  (this repository)
 
 Stable Wayland profile  →  Sway
 Practical candidate     →  Niri + Noctalia v5
-Research Wayland profile →  dwl-guile (WARENA forks)
+Research Wayland profile →  dwl-guile (external upstream reference)
 
 X11 study track          →  Gershwin (DE) · Window Maker (WM baseline)
 
@@ -112,7 +112,7 @@ Guix System + Guix Home + RDE (upstream pin)
 |-------------|----------------|
 | Dependable Wayland daily driver | **Sway** |
 | Practical modern Wayland evaluation | **Niri + Noctalia v5** |
-| Scheme-native graphical infrastructure | **dwl-guile** (forks) |
+| Scheme-native graphical infrastructure | **dwl-guile** (external upstream reference) |
 | Integrated NeXT-inspired GNUstep desktop | **Gershwin** |
 | Minimal NeXT-inspired X11 session | **Window Maker** |
 | Lowest custom-maintenance burden | Sway or Window Maker (by stack) |
@@ -125,7 +125,7 @@ Guix System + Guix Home + RDE (upstream pin)
 
 For each candidate:
 
-- [ ] Current upstream / fork revision recorded  
+- [ ] Current upstream revision recorded  
 - [ ] Build dependencies known  
 - [ ] Guix package / Home service path exists or is explicitly WIP  
 - [ ] Hardware behaviour on target machine documented  

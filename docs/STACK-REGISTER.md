@@ -49,13 +49,13 @@ Do **not** use a single ambiguous **CANON** label to mean “production-deployed
 | Component | Role | Ownership | Maturity |
 |-----------|------|-----------|----------|
 | WARENA repository | Configuration home, stack policy | donfelohke/WARENA | DOCUMENTATION / RESEARCH |
-| dwl-guile | Guile-configurable Wayland compositor | Fork: [donfelohke/dwl-guile](https://github.com/donfelohke/dwl-guile) (from engstrand-config/dwl-guile) | RESEARCH |
-| home-service-dwl-guile | Guix Home integration | Fork: [donfelohke/home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | RESEARCH |
+| dwl-guile | Guile-configurable Wayland compositor | External upstream: [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | RESEARCH / EXTERNAL REFERENCE |
+| home-service-dwl-guile | Guix Home integration | External upstream: [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | RESEARCH / EXTERNAL REFERENCE |
 | RDE (abcdw/rde) | Declarative environment | Upstream pin | RESEARCH (dependency) |
 | gptel | Emacs LLM interface | Upstream package | RESEARCH (dependency) |
 | engstrand-config/guix-dotfiles | Reference study only | Upstream reference | REFERENCE ONLY |
 
-Forking preserves history and licence (GPL-3.0). It does not imply installation or a LIVE session.
+These are independently owned external projects. Preserve their upstream licence and attribution when referencing or integrating them; no FELOH fork ownership, local patch set, installation or LIVE session is implied.
 
 ---
 
@@ -70,8 +70,8 @@ Verified as *version exists upstream* on 2026-10-26 unless noted. Deployment rem
 | GNU Mach | Hurd microkernel | Upstream component; independent kernel activity tracking required | Indirectly required by GNU/Hurd target | UNKNOWN | UNKNOWN | RESEARCH | No WARENA kernel build or hardware validation | UNKNOWN | https://git.savannah.gnu.org/cgit/hurd/gnumach.git/ |
 | GNU Shepherd | 1.0.9 | Exists (released 2025-12-03) | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Version existence only; release record checked 2026-11-21 | UNKNOWN | https://lists.gnu.org/archive/html/info-gnu/2025-12/msg00003.html |
 | GNU Guile | 3.0.11 | Exists (released 2025-12-01; current stable 3.0 series on 2026-11-21) | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Version existence only; current stable series checked 2026-11-21 | UNKNOWN | https://lists.gnu.org/archive/html/info-gnu/2025-12/msg00002.html |
-| dwl-guile | v2.0.2 observed | engstrand-config/dwl-guile (dwl v0.4 / wlroots 0.16.x base) | UNKNOWN | UNKNOWN | UNKNOWN | RESEARCH | Fork exists 2026-11-09 | UNKNOWN | https://github.com/donfelohke/dwl-guile |
-| home-service-dwl-guile | upstream main | engstrand-config/home-service-dwl-guile | UNKNOWN | UNKNOWN | UNKNOWN | RESEARCH | Fork exists 2026-11-09 | UNKNOWN | https://github.com/donfelohke/home-service-dwl-guile |
+| dwl-guile | v2.0.2 observed | engstrand-config/dwl-guile (dwl v0.4 / wlroots 0.16.x base) | UNKNOWN | UNKNOWN | UNKNOWN | RESEARCH / EXTERNAL REFERENCE | Ownership verified 2026-12-23 | UNKNOWN | https://github.com/engstrand-config/dwl-guile |
+| home-service-dwl-guile | upstream main | engstrand-config/home-service-dwl-guile | UNKNOWN | UNKNOWN | UNKNOWN | RESEARCH / EXTERNAL REFERENCE | Ownership verified 2026-12-23 | UNKNOWN | https://github.com/engstrand-config/home-service-dwl-guile |
 | restic | 0.19.1 | Exists (2026-07-05) | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Version existence only | UNKNOWN | https://github.com/restic/restic/releases/tag/v0.19.1 |
 | Yggdrasil | 0.5.13 | Exists (2026-02-24); 0.5.14/0.5.15 also exist | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | Version existence only | UNKNOWN | https://github.com/yggdrasil-network/yggdrasil-go/releases/tag/v0.5.13 |
 | linux (nonguix) | 6.18 LTS claim | Not verified this pass | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | UNKNOWN | — |
