@@ -1,3 +1,5 @@
+> **Ownership correction — 23 December 2026:** This dated 9 November architecture note originally described the Guile compositor and Home service as `donfelohke` forks. The authenticated repository inventory establishes that both projects are externally owned by `engstrand-config`. This document now treats them as external upstream references. WARENA owns its configuration and integration policy, not either project's code or maintenance. Historical wording in older records is superseded by this correction.
+
 # WARENA External Reference and Configuration Architecture
 
 **Document ID:** WARENA-FORK-ARCH-2026-11  
@@ -16,8 +18,8 @@ Two independently owned external projects are relevant references for the Guile-
 
 | Repository | Role |
 |------------|------|
-| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | Fork of `engstrand-config/dwl-guile` — Guile-configurable Wayland compositor |
-| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | Fork of `engstrand-config/home-service-dwl-guile` — Guix Home integration |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | External Guile-configurable Wayland compositor project |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | External Guix Home integration project |
 
 WARENA documents possible integration with these external projects. Their owners maintain their respective code and histories. WARENA may pin, evaluate or configure them as dependencies, subject to verified upstream revisions, licences and compatibility; it does not imply a fork, patch set or maintenance authority.
 
@@ -38,7 +40,7 @@ WARENA documents possible integration with these external projects. Their owners
 2. **External projects own their code history.** WARENA records exact upstream revisions and keeps any local configuration or integration code in WARENA. Do not describe external work as a FELOH fork or patch.
 3. **Upstream remains the source of truth.** Record the exact external revision tested. Referencing or pinning a dependency does not mean modification, installation or deployment.
 4. **Licences.** Verify the current licence at the exact upstream revision before reuse or redistribution. Preserve upstream notices and provenance; do not imply ownership or relicense external code.
-5. **No silent LIVE claims.** Presence of a fork is not evidence of a working session on any host.
+5. **No silent LIVE claims.** Presence of an external repository or a WARENA configuration reference is not evidence of a working session on any host.
 
 ## 4. Upstream provenance (research notes)
 
@@ -54,7 +56,7 @@ WARENA documents possible integration with these external projects. Their owners
 
 - Upstream: https://github.com/engstrand-config/home-service-dwl-guile  
 - Provides Guix Home service and channel introduction for dwl-guile.  
-- Must track the compositor fork when local patches are applied.
+- Record the exact compositor upstream revision when testing compatibility; no local fork or patch set is asserted.
 
 ### RDE (abcdw/rde)
 
@@ -81,14 +83,14 @@ No host deployment is authorised by this document. The external projects remain 
 ## 6. Implementation sequence (research)
 
 1. Record channel and commit pins in STACK-REGISTER and a future channel-lock note.  
-2. Build dwl-guile from the fork in a disposable Guix environment.  
-3. Test home-service-dwl-guile against the forked compositor.  
+2. Evaluate the external dwl-guile upstream at a recorded revision in a disposable Guix environment.  
+3. Test the external home-service-dwl-guile integration against the recorded compositor revision.  
 4. Run session lifecycle, display, input and recovery checks on identified hardware.  
 5. Promote maturity only when host evidence exists (see STACK-REGISTER promotion rules).
 
 ## 7. Non-goals
 
-- No production migration to a forked compositor as default session.  
+- No production migration to an external compositor project as the default session.  
 - No claim that dwl-guile or its Home service is installed on any WARENA host.  
 - No inheritance of engstrand-config/guix-dotfiles as a whole system configuration.  
 - No separate warena-rde repository.
