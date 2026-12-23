@@ -23,8 +23,8 @@ There are two different projects that must not be conflated:
 | [mwitmer/guile-xcb](https://github.com/mwitmer/guile-xcb) | Scheme implementation of XCB protocol/client stack | Last observed commit 2017-05-28; configure checks Guile 2.0/2.2 |
 | [donfelohke/WARENA](https://github.com/donfelohke/WARENA) | WARENA policy/configuration home | No WM-NG source, package recipe, channel, Guix Home or session implementation evidenced on main |
 | [WM-NG reusable core proposal](https://github.com/donfelohke/WARENA/blob/docs/wm-ng-reusable-core-2026-10-28/docs/WM-NG-REUSABLE-CORE.md) | Earlier architecture and acceptance gates | Proposal only; native core not implemented |
-| [donfelohke/dwl-guile](https://github.com/donfelohke/dwl-guile) | Separate Guile-configurable Wayland compositor | Experimental Wayland track; not WM-NG |
-| [donfelohke/home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Guix Home service for dwl-guile | WIP service; not a template for an X11 WM-NG session |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | External Guile-configurable Wayland compositor project | External experimental Wayland reference; not WM-NG or WARENA-owned |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | External Guix Home integration project | External WIP reference; not WARENA-owned and not a template for an X11 WM-NG session |
 
 ### Legacy upstream status
 

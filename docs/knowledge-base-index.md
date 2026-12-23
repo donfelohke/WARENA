@@ -43,7 +43,7 @@
 | Desktop candidate study | [desktop-stack-decision-2026-11.md](desktop-stack-decision-2026-11.md) | Historical Nix/Niri/Noctalia comparator; current priority is X11-first |
 | Desktop architecture | [DESKTOP-ARCHITECTURE.md](DESKTOP-ARCHITECTURE.md) | Current X11-first policy: X.Org baseline, separate XLibre qualification, Gershwin and Guile-WM/WM-NG session tracks |
 | Omarchy / Omaxian comparative study | [OMARCHY-OMAXIAN-GUIX-DESKTOP-ARCHITECTURE-RESEARCH-2026-11-22.md](OMARCHY-OMAXIAN-GUIX-DESKTOP-ARCHITECTURE-RESEARCH-2026-11-22.md) | Product integration, Quattro shell consolidation, X11 portability, Guix reproducibility and a proposed modular native WARENA architecture; RESEARCH only |
-| Fork and configuration ownership | [FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md](FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md) | WARENA as config home; dwl-guile forks; no warena-rde |
+| External configuration references | [FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md](FORK-AND-CONFIGURATION-ARCHITECTURE-2026-11.md) | WARENA owns its configuration and integration policy; Guile compositor projects are external references, not WARENA-owned forks |
 | Stack register | [STACK-REGISTER.md](STACK-REGISTER.md) | Upstream vs Guix vs host evidence |
 | GNU Hurd + Nix research | [research/gnu-hurd-nix-compatibility-and-cross-build-2026-11.md](research/gnu-hurd-nix-compatibility-and-cross-build-2026-11.md) | Hurd/Guix status including 64-bit Guix 1.5.0 milestone, Nix feasibility, Childhurd experiment gates |
 | GNU Hurd / Guix tracker | [research/hurd/README.md](research/hurd/README.md) | Upstream Hurd/Mach/Guix activity, ChildHurd integration, package-coverage refresh and reproducible experiment protocol |
@@ -84,8 +84,8 @@ A document is not implementation evidence. A syntax check is not a deployment te
 - [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN): customer-facing services and business operations. Do not copy private customer data here.
 - [IKAI](https://github.com/donfelohke/Ikai): reflective-compute research and privacy boundaries.
 - [GENJE](https://github.com/donfelohke/Genje): creative computation and performance environments.
-- [dwl-guile](https://github.com/donfelohke/dwl-guile): WARENA-maintained compositor fork (research).
-- [home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile): WARENA-maintained Guix Home service fork (research).
+- [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile): external Guile-configurable compositor reference (research).
+- [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile): external Guix Home integration reference (research).
 
 ## Minimum evidence for an operational claim
 
@@ -98,7 +98,7 @@ Record repository commit, target hardware/software, configuration inputs, comman
 ## Canonical policy — 2026-11-17
 
 - [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) — WARENA identity, native-first / libre-first / local-first policy, JavaScript prohibition, Stallman reference and IKAI boundary.
-- Current desktop direction (reconciled 2026-11-30): X11-first; X.Org baseline; XLibre parallel evaluation; Gershwin is a first-class packaging prototype, not a default; upstream Guile-WM is experimental, not a default; WM-NG is a separate WARENA native C/XCB + Guile-policy research track. Wayland/dwl-guile remains secondary/experimental; Sway is a comparison/recovery baseline. See [WARENA COMPUTE research update](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md).
+- Current desktop direction (reconciled 2026-11-30): X11-first; X.Org baseline; XLibre parallel evaluation; Gershwin is a first-class packaging prototype, not a default; upstream Guile-WM is experimental, not a default; WM-NG is a separate WARENA native C/XCB + Guile-policy research track. external Wayland/dwl-guile references remain secondary/experimental; Sway is a comparison/recovery baseline. See [WARENA COMPUTE research update](WARENA-COMPUTE-RESEARCH-UPDATE-2026-11-30.md).
 
 ## African histories and sovereign technological futures
 
