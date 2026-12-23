@@ -18,3 +18,11 @@
 - Use a focused branch and pull request for substantive changes.
 - Include validation commands, observed results, failure modes, rollback/recovery notes, and unknowns.
 - Do not write directly to `main`, bypass review, or claim deployment without evidence.
+
+
+## Public copy and editorial standard
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
+- Use the WARENA / GRIT register: Use precise engineering language: workload, system boundary, design decision, dependencies, reproducibility record, validation and operational constraints. Libre-first and local-first are principles, not guarantees. Never promote research or a proposed capability as implemented or deployed.
+- Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
+- Use focused branches and pull requests; preserve provenance and human review boundaries.
