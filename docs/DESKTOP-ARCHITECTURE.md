@@ -45,7 +45,7 @@ GNUstep is a **framework**, not a DE or WM by itself.
 | Protocol | Wayland | Wayland |
 | Config | i3-style text | GNU Guile / Scheme |
 | Runtime | Config + IPC | Guile eval + optional REPL |
-| Integration risk | Lower baseline | Higher (fork, wlroots pin) |
+| Integration risk | Lower baseline | Higher (upstream compatibility and wlroots pin) |
 | Guix/Scheme fit | External config language | Strong Scheme alignment |
 | Operational risk | Lower starting point | Needs safeguards & tests |
 | WARENA role | **Stable daily profile** | **Research / differentiating profile** |
@@ -96,7 +96,7 @@ WARENA desktop policy  (this repository)
 
 Stable Wayland profile  →  Sway
 Practical candidate     →  Niri + Noctalia v5
-Research Wayland profile →  dwl-guile (WARENA forks)
+Research Wayland profile →  dwl-guile (external upstream reference)
 
 X11 study track          →  Gershwin (DE) · Window Maker (WM baseline)
 
@@ -112,7 +112,7 @@ Guix System + Guix Home + RDE (upstream pin)
 |-------------|----------------|
 | Dependable Wayland daily driver | **Sway** |
 | Practical modern Wayland evaluation | **Niri + Noctalia v5** |
-| Scheme-native graphical infrastructure | **dwl-guile** (forks) |
+| Scheme-native graphical infrastructure | **dwl-guile** (external upstream reference) |
 | Integrated NeXT-inspired GNUstep desktop | **Gershwin** |
 | Minimal NeXT-inspired X11 session | **Window Maker** |
 | Lowest custom-maintenance burden | Sway or Window Maker (by stack) |
@@ -125,7 +125,7 @@ Guix System + Guix Home + RDE (upstream pin)
 
 For each candidate:
 
-- [ ] Current upstream / fork revision recorded  
+- [ ] Current upstream revision recorded  
 - [ ] Build dependencies known  
 - [ ] Guix package / Home service path exists or is explicitly WIP  
 - [ ] Hardware behaviour on target machine documented  
