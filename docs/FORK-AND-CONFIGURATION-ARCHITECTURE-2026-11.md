@@ -1,8 +1,8 @@
-# WARENA Fork and Configuration Architecture
+# WARENA External Reference and Configuration Architecture
 
 **Document ID:** WARENA-FORK-ARCH-2026-11  
 **Date:** 2026-11-09  
-**Status:** RESEARCH / ARCHITECTURE DECISION  
+**Status:** RESEARCH / UPSTREAM INTEGRATION NOTE  
 **Owner:** WARENA Systems  
 **Governing rule:** specification ≠ implementation ≠ verification ≠ deployment.
 
@@ -12,22 +12,22 @@
 
 There is **no** separate `warena-rde` repository.
 
-Two independent forks provide controlled maintenance of the Guile-native compositor stack:
+Two independently owned external projects are relevant references for the Guile-native compositor stack. WARENA does not claim ownership of either project:
 
 | Repository | Role |
 |------------|------|
-| [donfelohke/dwl-guile](https://github.com/donfelohke/dwl-guile) | Fork of `engstrand-config/dwl-guile` — Guile-configurable Wayland compositor |
-| [donfelohke/home-service-dwl-guile](https://github.com/donfelohke/home-service-dwl-guile) | Fork of `engstrand-config/home-service-dwl-guile` — Guix Home integration |
+| [engstrand-config/dwl-guile](https://github.com/engstrand-config/dwl-guile) | Fork of `engstrand-config/dwl-guile` — Guile-configurable Wayland compositor |
+| [engstrand-config/home-service-dwl-guile](https://github.com/engstrand-config/home-service-dwl-guile) | Fork of `engstrand-config/home-service-dwl-guile` — Guix Home integration |
 
-WARENA documents and coordinates integration of these forks. The forks preserve upstream history and remain independent so compositor and Home-service history can diverge under controlled, licence-compliant maintenance.
+WARENA documents possible integration with these external projects. Their owners maintain their respective code and histories. WARENA may pin, evaluate or configure them as dependencies, subject to verified upstream revisions, licences and compatibility; it does not imply a fork, patch set or maintenance authority.
 
 ## 2. Repository map
 
 | Repository | Purpose | Action |
 |------------|---------|--------|
 | **donfelohke/WARENA** | Configuration home: RDE, Guix Home policy, architecture, stack register, runbooks | Existing — authoritative |
-| **donfelohke/dwl-guile** | Fork of upstream compositor | Fork created 2026-11-09 |
-| **donfelohke/home-service-dwl-guile** | Fork of Guix Home service | Fork created 2026-11-09 |
+| **engstrand-config/dwl-guile** | External Guile-configurable compositor project | Independently maintained upstream; FELOH ownership not claimed |
+| **engstrand-config/home-service-dwl-guile** | External Guix Home service integration | Independently maintained upstream; FELOH ownership not claimed |
 | **abcdw/rde** | Declarative RDE environment | Keep upstream; pin as dependency |
 | **gptel** | Emacs LLM interface | Keep upstream; install via package channel |
 | **engstrand-config/guix-dotfiles** | Reference architecture study only | Reference only — do not inherit whole system |
@@ -35,9 +35,9 @@ WARENA documents and coordinates integration of these forks. The forks preserve 
 ## 3. Ownership and maintenance policy
 
 1. **WARENA owns policy.** Channel pins, integration decisions, host inventory templates, recovery procedures and evidence status live in this repository.
-2. **Forks own code history.** Local changes to the compositor or Home service stay on clearly named branches in the respective fork. Prefer rebase or documented merge from upstream when possible.
-3. **Upstream remains the source of truth for unpatched behaviour.** Record the upstream revision that was tested. Forking does not mean immediate modification or installation.
-4. **Licences.** Both upstream projects are GPL-3.0. Retain licence files and provenance. Do not relicense.
+2. **External projects own their code history.** WARENA records exact upstream revisions and keeps any local configuration or integration code in WARENA. Do not describe external work as a FELOH fork or patch.
+3. **Upstream remains the source of truth.** Record the exact external revision tested. Referencing or pinning a dependency does not mean modification, installation or deployment.
+4. **Licences.** Verify the current licence at the exact upstream revision before reuse or redistribution. Preserve upstream notices and provenance; do not imply ownership or relicense external code.
 5. **No silent LIVE claims.** Presence of a fork is not evidence of a working session on any host.
 
 ## 4. Upstream provenance (research notes)
@@ -73,10 +73,10 @@ Current research preference remains:
 - **Foundation:** GNU Guix + RDE  
 - **Practical Wayland candidate:** Niri + Noctalia v5  
 - **Fallback baseline:** Sway  
-- **Guile-native research:** dwl-guile (via the forks above)  
+- **Guile-native research:** dwl-guile (via the external upstream projects above)  
 - **Comparator only:** Nix/NixOS  
 
-No host deployment is authorised by this document.
+No host deployment is authorised by this document. The external projects remain outside FELOH repository ownership.
 
 ## 6. Implementation sequence (research)
 
