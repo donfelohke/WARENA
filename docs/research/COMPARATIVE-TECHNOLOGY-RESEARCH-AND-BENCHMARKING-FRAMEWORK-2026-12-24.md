@@ -159,7 +159,7 @@ These are proposed studies, not completed comparisons. Define workload and exact
 
 | Priority | Comparison | Workload/decision question | First evidence gate |
 |---|---|---|---|
-| P0 | GNU Guix vs Nix/Nixpkgs vs Debian | Reproducible system/package management, trust, rollback, operational burden | Architecture, source/channel trust, package/build model; then bounded equivalent package/build tests |
+| P0 | Source authentication and supply-chain integrity | Guix channel authentication, TUF, in-toto/SLSA, Sigstore, substitute trust and reproducible builds | Map threat models, trust roots, freshness, key lifecycle and build provenance; no framework is assumed to replace another |\n| P0 | GNU Guix vs Nix/Nixpkgs vs Debian | Reproducible system/package management, trust, rollback, operational burden | Architecture, source/channel trust, package/build model; then bounded equivalent package/build tests |
 | P0 | Guix definitions vs builds vs runtime vs substitutes | What does target support mean, especially for Hurd/RISC-V? | Separate datasets and denominators; cache coverage is not build/runtime coverage |
 | P1 | X.Org vs XLibre | X11 compatibility, driver support, security and operations | Same GPU, kernel, Mesa, display/input stack and application suite |
 | P1 | Btrfs vs ext4 | Workstation data integrity, snapshots, maintenance and recovery | Same device/dataset; include failure/recovery, not throughput alone |
@@ -269,3 +269,28 @@ External tool documentation is a starting point for source review, not proof tha
 ---
 
 **Governing rule:** compare the workload, measure the system, preserve the evidence, and let the human decide.
+
+
+## 13. Mandatory security study — source authenticity and build provenance
+
+**Study:** [Secure Software Supply Chains: GNU Guix Channel Authentication](GUIX-SECURE-SOFTWARE-SUPPLY-CHAIN-COURTES-2023-REVIEW.md).
+
+This P0 study uses Ludovic Courtès' 2023 paper as foundational design evidence and checks the documented Guix channel-authentication model against the current online manual. It is a source review, not a WARENA security audit or test result.
+
+Keep the following assurance layers distinct:
+
+1. source identity and Git object integrity;
+2. signer identity and project authorization;
+3. authenticated channel history and anti-rollback;
+4. freshness relative to canonical upstream;
+5. source review and vulnerability assessment;
+6. build inputs, builder identity and provenance attestations;
+7. substitute signature/policy and binary trust;
+8. reproducible rebuild and output comparison;
+9. deployment authorization and operational recovery.
+
+A result at one layer does not prove the others. In particular, a signed commit is not proof of project authorization; an authenticated channel is not proof that authorized code is benign; a reproducible build is not proof that the selected source was legitimate; and an authenticated mirror is not necessarily current.
+
+The WGRP-001 source-baseline gate now requires independent verification of the canonical Guix commit, channel introduction and signing fingerprint, channel history authentication, and mirror freshness. Those checks remain NOT RUN / NOT VERIFIED until evidence is collected against the exact selected Guix revision.
+
+Git SHA-256 support is a separate version-sensitive research item. The paper's SHA-1 discussion is historical; inspect the repository's actual object format and tooling compatibility before proposing any migration. No migration is proposed here.
