@@ -228,3 +228,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capabilities, tools, ownership, adoption gates and evidence rules.
 - [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia dispositions.
+
+## Repository-wide documentation control · 24 December 2026
+
+- [WARENA repository-wide documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — document families, authority precedence, evidence vocabulary, ecosystem boundaries and maintenance rules. This is a navigation/alignment record, not an adoption or implementation claim.
+
