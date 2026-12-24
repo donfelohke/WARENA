@@ -132,3 +132,10 @@ See [WARENA systems and infrastructure update](ECOSYSTEM-UPDATE-2026-11-22.md) f
 ## Portfolio technology programme · 6 December 2026
 - [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — candidate categories, decisions, upstream checks and staged qualification for the desktop and packaging stack. Research only.
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability map and portfolio-wide adoption gates.
+
+## Documentation authority and current reading order · 24 December 2026
+
+- [Repository-wide documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — how to interpret the repository's policy, architecture, research, qualification and runbook families; resolves navigation and precedence without erasing historical records.
+- [First-principles charter](WARENA-00-FIRST-PRINCIPLES-CHARTER-2026-12-24.md) — proposed, review pending.
+- [Requirements and capability model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md) — initial framework, discovery pending.
+
