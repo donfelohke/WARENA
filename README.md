@@ -16,6 +16,8 @@ WARENA is the FELOH systems-engineering and infrastructure practice. It research
 
 ## Start here
 
+- [WARENA-00 — First-Principles Charter](docs/WARENA-00-FIRST-PRINCIPLES-CHARTER-2026-12-24.md) — proposed purpose, governing principles, system model and decision rules; review pending.
+- [WARENA-01 — Requirements and Capability Model](docs/WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md) — workload-led requirements and qualification framework; discovery pending.
 - [Portfolio operating guide](docs/PORTFOLIO-OPERATING-GUIDE.md) — scope, evidence and review boundaries.
 
 - [Documentation index](docs/README.md) — the complete navigation layer for architecture, research, decisions, validation and runbooks.
