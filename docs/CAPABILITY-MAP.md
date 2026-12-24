@@ -47,3 +47,8 @@ A research note, design, repository or proposed benchmark is not proof of a work
 5. Handover records versions, configuration, known limitations, recovery steps and any follow-up terms.
 
 An enquiry is not an accepted project. A public capability description is not a guarantee of immediate availability.
+
+## Architecture and evidence boundary
+
+This capability map is an engagement-orientation document, not the canonical technical capability model. Use [WARENA-01 Requirements and Capability Model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md) for the initial eight-domain engineering model (discovery pending), and the [documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) for authority and status interpretation. A capability domain or candidate engagement area does not establish present capacity, acceptance, implementation or deployment. **ONLY NAKEBUSEN TRANSACTS.**
+
