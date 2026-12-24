@@ -63,3 +63,8 @@ GNU Guix, GNU/Linux, Guile, RDE, GNUstep, X.Org, XLibre, Btrfs, Podman and other
 ## Status discipline
 
 A document is not an implementation. A configuration file is not proof it evaluates or builds. A successful build is not proof of runtime correctness. A successful deployment is not proof of recovery. Record each maturity level separately and retain failed, skipped and unknown results.
+
+## Documentation authority and evidence
+
+Read [repository-wide documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) for document precedence, status interpretation and cross-document maintenance. The [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) remains binding. The WARENA-00 charter is proposed and not yet adopted; WARENA-01 is an initial requirements framework. Historical research remains useful as dated evidence, not automatically as current upstream truth.
+
