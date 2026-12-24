@@ -266,3 +266,15 @@ PR [#106 — African digital sovereignty programme](https://github.com/donfelohk
 - Update the integration order and any shared README/index changes at merge time; do not duplicate WARP programme documents in this roadmap.
 
 The original #98–104 scope above is retained as a dated reconciliation baseline. The active WARENA queue now includes #98–106, with #105 serving as the portfolio-level integration proposal.
+
+
+## 12. Subsequent WARENA evidence update · 24 December 2026
+
+PR [#107 — PAPSS, GNU Taler, GNUnet and XR evidence updates](https://github.com/donfelohke/WARENA/pull/107) was opened after the earlier roadmap addendum for #106. It contributes two focused research records: a Kenya payment-infrastructure update and an OpenXR/OVXR evidence update.
+
+- Review #107 alongside #106's broader African digital sovereignty programme; reconcile PAPSS/Pesalink, GNU Taler and GNUnet claims against primary sources and avoid duplicating the same findings in two canonical records.
+- Review #107's OpenXR/OVXR material alongside #104's WARENA-XR-01 programme; maintain one versioned source register and preserve the separation between standards/runtime, NVIDIA platform integration and hardware qualification.
+- #107 updates the shared WARENA documentation index. Merge order with #104 and #106 requires a fresh diff comparison and index reconciliation.
+- This roadmap does not validate #107's evidence or claim an XR runtime/device/payment integration.
+
+The active WARENA queue now includes #98–#107. #105 remains a proposed integration roadmap; its own merge is not a prerequisite for reviewing specialist evidence.
