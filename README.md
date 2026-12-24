@@ -58,6 +58,8 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 
 ### Desktop and native spatial architecture
 
+- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Research Programme](docs/research/WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md) — master research programme for movement-centred spatial computing, XR standards/runtime qualification, spatial data, IKAI RSI, GENJE workloads, market feasibility and staged MVP. Research only.
+
 - [NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](docs/research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md) — historical and current architecture research; no implementation, current maintenance or compatibility claim.
 
 ### Software-defined and embedded systems
