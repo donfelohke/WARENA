@@ -51,6 +51,7 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 ### African digital sovereignty research programme
 
 - [WARP-000 — African Digital Sovereignty Programme](docs/research/WARP-000-AFRICAN-DIGITAL-SOVEREIGNTY-PROGRAMME-CHARTER-AND-REGISTER-2026-12-24.md) — programme charter and work-package register for community connectivity, decentralised networking, community economic coordination, regulated payments, Kenyan regulatory research and market feasibility. Research only; no financial service or network deployment.
+- [WARP-009 — African Monetary Sovereignty and Digital Political Economy](docs/research/WARP-009-AFRICAN-MONETARY-SOVEREIGNTY-PAPSS-BRICS-PETRODOLLAR-AND-TECHNOFEUDALISM-2026-12-24.md) — PAPSS, African settlement systems, petrodollar and dollar-network structure, BRICS/NDB, multilateralism and power, platform political economy, and a measurable Kenya-focused impact-evaluation protocol. Research only.
 - The programme's specialist research records are indexed in [docs/README.md](docs/README.md).
 
 - [Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md) — technical, economic, regulatory and institutional research. It is a feasibility study, not an established cooperative or deployed service.
