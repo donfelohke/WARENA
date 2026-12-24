@@ -244,6 +244,7 @@ For WARENA's regulatory map, keep the current enacted legal framework separate f
 ### E. Evidence and source register
 
 - PAPSS, [November 2026 Payments Network Coverage PDF](https://papss.com/wp-content/uploads/2026/11/PAPSS-PAYMENTS-NETWORK-COVERAGE_NOVEMBER2026.pdf) — Kenya participant list and access-channel indicators.
+- PAPSS, [April 2026 live commercial banks list](https://papss.com/wp-content/uploads/2026/03/PAPSS-LIST-OF-LIVE-COMMERCIAL-BANKS_APRIL2026.pdf) — labels PesaLink as payout only via local partners in that dated snapshot.
 - PAPSS, [Get connected — participant types and settlement models](https://papss.com/get-connected/) — SSA-1/SSA-3 and T+1 descriptions.
 - PAPSS, [How it works — settlement sequence](https://papss.com/how-it-works/) — daily 11:00 UTC net-settlement explanation and Afreximbank hard-currency leg.
 - CBK, [Financial Sector Stability Report 2025](https://www.centralbank.go.ke/wp-content/uploads/post/819597526_Kenya-FInancial-Sector-Stability-Report-2025.pdf#page=74) — PAPSS coverage snapshot and Kenya extended-network description, page 74.
