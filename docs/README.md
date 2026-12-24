@@ -19,6 +19,7 @@
 ## Public copy and presentation · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/pull/221) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; review pending.
 - [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — canonical audience hierarchy, page structure, conversion logic and presentation acceptance criteria.
 - [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/feloh-corpus/pull/221) — proposed guidance for reader-intent documentation, reproducible examples, evidence provenance and case-study records; review pending.
 
