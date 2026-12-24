@@ -441,3 +441,68 @@ Evidence labels must remain distinct: SPECIFIED, UPSTREAM IMPLEMENTED, PACKAGED,
 ---
 
 **Decision summary:** Movement-centred spatial computing is the primary applied research direction. OpenXR/Monado, OpenUSD/glTF and Blender form the standards-led investigation baseline; Godot and Bevy remain comparative engines; Omniverse/Isaac remain optional industrial comparators. Begin with a local-first, non-headset Movement Record Workbench. No software, device, package, market position or deployment is approved by this programme document.
+
+
+## 18. Microsoft Labanotation Suite — specific upstream audit
+
+The phrase “Microsoft labannotation suite” resolves to Microsoft's **LabanotationSuite**, a public repository in the Microsoft Applied Robotics Research Library. It is directly relevant and should be added to the movement-technology shortlist, but its stated scope is narrower than a general dance-notation or whole-body movement platform.
+
+### 18.1 What the suite contains
+
+The repository describes a robot-gesture authoring system supporting the 2018 paper *Describing Upper-Body Motions Based on Labanotation for Learning-from-Observation Robots* (International Journal of Computer Vision, DOI: 10.1007/s11263-018-1123-1).
+
+Its documented components are:
+
+- **KinectReader:** Windows application using Kinect v2 to capture upper-body joint data; optional RGB video and audio capture.
+- **KinectCaptureEditor:** timeline-oriented editing/trimming of joint sequences and associated audio/video.
+- **LabanEditor:** Python application that loads joint CSV, offers algorithmic keyframe extraction options, lets a human select/modify keyframes, and exports gesture JSON plus chart/diagram images.
+- **MSRAbot simulation:** browser-hosted robot simulation that consumes gesture JSON.
+
+The documented KinectReader output contains a timestamp and 25 Kinect v2 joints, with XYZ camera-space coordinates and tracking state (untracked, inferred or tracked). This is useful provenance/quality information. The manual documents Windows 10 64-bit, Kinect v2, Kinect SDK 2.0+ and OpenCV 3.4.3 as its tested baseline.
+
+### 18.2 Scope and limitations
+
+Microsoft's own FAQ states that the capture system addresses **upper-torso movement**, not the complete human skeleton. The project is explicitly framed around service-robot gestures, not a complete Labanotation editor for dance, whole-body choreography, archival notation or all LMA domains.
+
+Therefore:
+- It is a valuable reference implementation and dataset/workflow precedent.
+- Its algorithmic keyframe extraction is assistive; the editor retains human selection and modification.
+- Its Kinect v2 / Windows 10 baseline is legacy hardware/software and must be lifecycle-audited before any experiment.
+- The browser-based MSRAbot simulator is a reference component, not a reason to adopt browser/JavaScript as WARENA's native application substrate.
+- Its JSON gesture representation should not be assumed to be a universal Labanotation interchange format.
+- MIT licensing is indicated by the repository, but each dependency, dataset, model, asset and media file still requires separate rights review.
+
+### 18.3 Disposition for WARENA
+
+**ADOPT AS A RESEARCH REFERENCE; DO NOT ADOPT AS THE COMPLETE MOVEMENT PLATFORM.**
+
+Use it to inform:
+1. a staged capture → timeline edit → keyframe review → notation/gesture export workflow;
+2. preservation of sensor timestamps, coordinate conventions and tracked/inferred/missing joint states;
+3. human correction of algorithmically proposed keyframes;
+4. a test fixture for comparing upper-body movement representations;
+5. an audit of legacy Kinect v2 dependencies and data portability.
+
+Do not make Kinect v2 a procurement recommendation. First compare contemporary RGB-D/IMU/optical capture options and public/synthetic datasets. A future capture backend must expose sensor metadata and uncertainty while keeping the annotation/notation model independent of the sensor.
+
+### 18.4 Adjacent Microsoft research and tools
+
+- **Azure Kinect Body Tracking SDK / Microsoft Research skeletal tracking:** relevant historical RGB-D body-tracking research; hardware/SDK lifecycle and redistribution must be checked.
+- **Kinect Studio / Visual Gesture Builder:** historical recording, tagging and gesture-detection workflow; not equivalent to Labanotation authoring.
+- **MoveBox:** Microsoft Research publication/toolbox for mapping captured motion to Rocketbox avatars; relevant to retargeting and visualisation, not notation semantics.
+- **EASEL:** research on assisted video/gesture annotation and segmentation; useful for timeline annotation workflow comparisons, not a Labanotation system.
+
+These should be tracked as distinct products/papers, with exact repositories, versions, licences and hardware support checked before any implementation.
+
+### 18.5 Primary sources
+
+- Microsoft LabanotationSuite repository: https://github.com/microsoft/LabanotationSuite
+- Microsoft LabanotationSuite documentation: https://microsoft.github.io/LabanotationSuite/
+- KinectReader manual: https://microsoft.github.io/LabanotationSuite/GestureAuthoringTools/KinectReader/
+- Microsoft Applied Robotics Research Library: https://github.com/microsoft/AppliedRoboticsResearchLibrary
+- Ikeuchi et al. (2018), DOI: https://doi.org/10.1007/s11263-018-1123-1
+- Microsoft Research — Azure Kinect skeletal tracking: https://www.microsoft.com/en-us/research/project/skeletal-tracking-on-azure-kinect/
+- Microsoft Research — MoveBox: https://www.microsoft.com/en-us/research/publication/movebox-democratizing-mocap-for-the-microsoft-rocketbox-avatar-library-2/
+- EASEL gesture annotation paper: https://www.ruizlab.org/wp-content/uploads/2023/05/EASEL-Easy-Automatic-Segmentation-Event-Labeler.pdf
+
+**Research consequence:** Microsoft's LabanotationSuite is the strongest directly relevant existing software lead identified in this pass. It demonstrates that capture, temporal editing, keyframe extraction, human review, Labanotation-derived gesture output and robot simulation have been integrated in one research workflow. Its upper-torso/robotics scope is a useful starting precedent, not the target scope for GENJE's whole-body movement, dance notation, LMA, cultural archives or performer-led creative practice.
