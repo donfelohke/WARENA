@@ -56,7 +56,7 @@ No layer inherits another layer's legal authority or trust model. Networking is 
 | WARP-003 | Digital money and community economy | Taler/Sarafu/Cashu/Fedimint/rails comparison | DESK RESEARCH |
 | WARP-004 | Payment interoperability | Parent dossier and EAC/PesaLink research | DESK RESEARCH; corridor verification pending |
 | WARP-005 | Community infrastructure field studies | Kenya, Kilifi, national network and Turkana fieldwork design | DESK RESEARCH; no fieldwork |
-| WARP-006 | Reference architecture and lab | Layered architecture and synthetic-data scope in parent dossier | PROPOSED; not built |
+| WARP-006 | Reference architecture and lab | Standalone local-first architecture and synthetic lab specification | PROPOSED; not built |
 | WARP-007 | Regulatory and institutional review | Kenya CA/CBK/ODPC/EAC issue map | DESK RESEARCH; not legal opinion |
 | WARP-008 | Market and economics | TAM/SAM/SOM methodology and unit-economics model | METHODOLOGY; no validated market forecast |
 
