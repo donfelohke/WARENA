@@ -17,8 +17,8 @@ Do not start with bare-metal installation or a Hurd desktop. The ChildHurd route
 
 | Target | Meaning | Assessment |
 |---|---|---|
-| `i586-gnu` | 32-bit GNU/Hurd target | Integrated target; legacy architecture path |
-| `x86_64-gnu` | 64-bit GNU/Hurd target | Supported in Guix 1.5.0; continuing fixes required |
+| `i586-gnu` | 32-bit GNU/Hurd target | Experimental and under development; legacy comparison target |
+| `x86_64-gnu` | 64-bit GNU/Hurd target | Experimental support included in Guix 1.5.0; not a general-use support guarantee |
 | `x86_64-linux` | Practical Guix host target | WARENA baseline |
 | `hurd-qcow2` | 32-bit ChildHurd image flavour | Experiment candidate |
 | `hurd64-qcow2` | 64-bit ChildHurd image flavour | Preferred first experiment |
@@ -83,25 +83,25 @@ This is meaningful integration progress, but it does not remove the package-cove
 
 ## 5. Package coverage and ecosystem limitations
 
-The GNU Hurd running guide currently reports an older package-coverage snapshot of approximately:
-- 1.7% for `i586-gnu`;
-- 0.9% for `x86_64-gnu`.
+The GNU Hurd running guide reports historical estimates of approximately 1.7% for `i586-gnu` and 0.9% for `x86_64-gnu`. These are source-reported historical figures, not fresh WARENA measurements. Preserve them as contextual evidence only; do not present them as a current build-success or runtime-compatibility rate.
 
-Treat these as historical reference figures, not current measurements. The guide explicitly recommends measuring current availability with:
+The guide suggests:
 
 ```sh
 guix weather --system=i586-gnu
 guix weather --system=x86_64-gnu
 ```
 
-**Measurement status at 2026-11-20: NOT RUN.** This review had no Guix command environment or pinned Guix checkout, so no fresh package count or percentage is claimed. A follow-up run must capture:
-1. Guix commit and branch;
-2. exact command and timestamp;
-3. raw command output;
-4. total packages and available packages;
-5. percentage calculation and any command options.
+**Metric qualification:** the GNU Guix manual defines `guix weather` as reporting substitute availability on configured substitute servers. It computes derivations and checks whether corresponding store items have substitutes. It does not directly test whether every package can be built locally or whether the resulting programs run correctly. Consequently, weather output must be reported as **substitute/cache coverage**, with the server URLs and query timestamp, not as package buildability or runtime coverage.
 
-Do not substitute build-substitute availability, CI dashboard percentages, or package derivation counts for the package-availability metric. Those measure different things.
+**Measurement status at 2026-12-24: NOT RUN.** This review had no Guix command environment or pinned Guix checkout, so no fresh WARENA metric is claimed. The next evidence pass must keep at least four measurements separate:
+
+1. **Definition inventory:** package definitions and target-specific conditions present in the pinned source.
+2. **Substitute availability:** raw `guix weather` output for named servers, target and commit.
+3. **Build qualification:** a selected package matrix built for each target, with command, environment, logs and exit status.
+4. **Runtime qualification:** execution and relevant tests on the target, recorded separately from build success.
+
+Do not infer a build failure from a missing substitute. Guix may build locally when no substitute is available. Do not infer runtime support from a successful build.
 
 The same guide notes that X.Org is not available in its Guix/Hurd package snapshot and points to Debian GNU/Hurd for X.Org. This makes a WARENA X11 desktop an explicit feasibility question, not an assumed consequence of a working Hurd system.
 
@@ -110,7 +110,7 @@ The same guide notes that X.Org is not available in its Guix/Hurd package snapsh
 ### Gate A — source and channel
 - [ ] Record Guix checkout commit and branch.
 - [ ] Confirm Hurd target definitions and image generation modules.
-- [ ] Run and archive both `guix weather` measurements.
+- [ ] Archive `guix weather` output as substitute availability only; keep it separate from build and runtime qualification.
 - [ ] Confirm which topic-branch fixes have landed on master.
 
 ### Gate B — image and boot
