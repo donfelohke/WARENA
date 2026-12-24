@@ -51,7 +51,15 @@ PAPSS describes itself as a centralised financial-market infrastructure working 
 - PAPSS African Currency Marketplace (PACM);
 - PAPSSCARD.
 
-PAPSS' public description refers to coordinated end-of-day net settlement with participating central banks. That means the system's payment message and customer experience should not be mistaken for the underlying settlement asset, liquidity management or finality rules.
+PAPSS publishes two distinct settlement models on its [Get connected](https://papss.com/get-connected/) page:
+- **Central Bank Settlement Model (SSA-1):** central-bank settlement funds and central-bank-set FX rates.
+- **Commercial Bank Settlement Model (SSA-3):** commercial-bank liquidity, settlement accounts and bank-set FX rates.
+
+The same page states T+1 settlement for both models. PAPSS's [How it works](https://papss.com/how-it-works/) page separately describes a central-bank net-settlement cycle, with local-currency net positions and an equivalent hard-currency instruction to Afreximbank. It describes the net-settlement processing time as 11:00 UTC daily. These public descriptions do not fully reconcile the T+1 and 11:00 UTC timetable statements; they may refer to different operational layers, participant models or publication states. Do not collapse them into one universal timetable.
+
+**Implication:** local-currency customer debit/credit and local-currency settlement legs can coexist with a hard-currency liquidity or settlement leg elsewhere in the system. The precise route depends on the corridor and operating model. A public payment-network announcement is not sufficient to establish the settlement asset, finality, liquidity provider or hard-currency dependency for an individual Kenya corridor.
+
+For Kenya, the 26 February 2026 PAPSS–Pesalink announcement establishes the announced technical connectivity proposition and issuer-reported participant reach; it does not identify which SSA model applies to each transaction or provide corridor-level FX, prefunding and finality details. Obtain the current rulebook, participant operating procedures and Kenya corridor documentation before making an impact or sovereignty claim.
 
 A July 2026 PAPSS announcement following BEAC's joining reported 28 countries, 190+ commercial banks/fintechs and 16 switches. A September 2026 syndicated press release reported 30+ countries, 24 central banks, 200+ banks/PSPs and percentage growth in transaction volumes/values. The figures are issuer-reported snapshots and may reflect different dates or definitions. No absolute baseline or audited corridor dataset was present in the cited releases.
 
