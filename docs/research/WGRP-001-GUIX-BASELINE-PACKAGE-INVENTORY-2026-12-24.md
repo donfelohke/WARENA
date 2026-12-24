@@ -244,3 +244,30 @@ Required evidence before accepting the baseline:
 The paper's historical performance results are not WARENA measurements. The paper's SHA-1 discussion is not a current assessment of WARENA's Git object format. GitHub's December 2026 SHA-256 repository preview is a separate ecosystem development; do not infer that this existing repository has changed hash format.
 
 **Current status remains unchanged:** direct Codeberg pin/authentication verification is NOT RUN; channel introduction authenticity is NOT VERIFIED; the WARENA baseline remains provisional. This section adds a qualification requirement; it does not claim that the gate has passed.
+
+
+## 14. Upstream evidence refresh — 24 December 2026
+
+The release team announced the Guix 1.6.0 toolchain/transition freeze for 2 November 2026 and confirmed on 9 November that the freeze was in effect on master. The Guix Data Service subsequently recorded the upstream `master` snapshot at commit `a0440f3422ce07055065c62d7de38ed5395bb960` on 22 December 2026.
+
+These records establish an active release process and a dated upstream development snapshot. They do **not**, by themselves, establish that the final Guix 1.6.0 release artefact, signed tag, source tarball or binary tarball has been published. The expected release timing is not a substitute for checking the actual release page, tag, signature and checksums. Until those artefacts are verified, record the release state as **1.6.0 release process / final artefact verification pending**. Do not change the programme release context from 1.5.0 solely because a release freeze or target date has passed.
+
+The Guix Data Service snapshot is a useful newer source observation than the 13 December third-party mirror candidate recorded in Section 3. It is not yet the accepted WGRP source pin: verify the canonical repository, authenticate the channel history from the documented introduction, resolve the full commit and tree, and record the exact checkout before updating the accepted baseline.
+
+### Guile version handling
+
+Do not use an upstream Guile release number as a proxy for the Guile package in a selected Guix revision. Conversely, a build-farm derivation showing `guile-3.0.9` as an input proves only that that derivation used that package at that source revision. It does not prove the latest GNU Guile upstream release or the complete package catalogue. Record separately:
+
+- GNU Guile upstream release and authenticated source;
+- Guix package definition/version at the pinned Guix commit;
+- Guile runtime used to run Guix itself;
+- Guile version used by any WARENA inventory/extraction environment.
+
+### Sources
+
+- [Guix 1.6.0 toolchain/transition freeze announcement](https://www.mail-archive.com/guix-devel%40gnu.org/msg76332.html)
+- [Guix 1.6.0 freeze in effect on master](https://www.mail-archive.com/guix-devel%40gnu.org/msg76518.html)
+- [Guix Data Service](https://data.guix.gnu.org/) — master snapshot dated 22 December 2026.
+- [GNU Guile download information](https://www.gnu.org/software/guile/download/) — verify the exact upstream release separately.
+
+**Status remains:** WGRP-001/002 RESEARCH SPECIFICATION; candidate source pin not authenticated; no inventory run, package build, target qualification or deployment claimed.
