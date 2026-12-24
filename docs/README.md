@@ -222,3 +222,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capabilities, tools, ownership, adoption gates and evidence rules.
 - [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia dispositions.
+
+## WARENA-02 — Existing Systems and Upstream Audit · 24 December 2026
+
+- [WARENA-02 — Existing Systems and Upstream Audit](WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md) — repository-wide capability mapping, selected upstream status corrections, integration risks, evidence gaps and qualification sequence. Desk audit only; no package, build, host or service qualification claimed.
+
