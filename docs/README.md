@@ -29,6 +29,14 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [XR, Spatial Computing and Reflective Spatial Interface Research Update](research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — reconciles current OpenXR, Monado, WebXR, Godot, Bevy, Blender, Vulkan, glTF, OpenUSD and GNU/MAVERIK evidence; defines RSI as a proposed device abstraction and records GNU/Linux/Guix qualification gaps. RESEARCH / NO BUILD, DEVICE QUALIFICATION OR DEPLOYMENT CLAIM.
 
+## African Digital Sovereignty Programme · 24 December 2026
+
+- [WARP-000 — Programme Charter and Execution Register](research/WARP-000-AFRICAN-DIGITAL-SOVEREIGNTY-PROGRAMME-CHARTER-AND-REGISTER-2026-12-24.md) — programme scope, current African policy context, work-package dependencies, evidence classes, governance safeguards and execution gates.
+- [WARP-002 — Decentralised Network Qualification Laboratory](research/WARP-002-NETWORK-QUALIFICATION-LAB-PLAN-2026-12-24.md) — reproducible GNUnet/GNS, Yggdrasil, libp2p and WireGuard comparison plan, threat model, controlled topology, metrics and qualification gates. NOT EXECUTED.
+- [WARP-003 — Digital Money and Community Economy Comparative Study](research/WARP-003-DIGITAL-MONEY-AND-COMMUNITY-ECONOMY-COMPARATIVE-STUDY-2026-12-24.md) — GNU Taler, Sarafu, Cashu, Fedimint, M-PESA, PesaLink, PAPSS and Mojaloop comparison; trust, custody, settlement, economics and synthetic simulation. RESEARCH ONLY.
+- [WARP-004/005 — African Case Studies, Community Networks and Fieldwork](research/WARP-004-005-AFRICAN-CASE-STUDIES-FIELDWORK-AND-COMMUNITY-NETWORKS-2026-12-24.md) — Kenya and regional case studies, CA framework, community network sustainability, Kilifi/Sarafu evidence and Turkana fieldwork protocol. NO FIELDWORK CLAIMED.
+- [WARP-007/008 — Kenya Regulatory, Market and Economic Feasibility](research/WARP-007-008-KENYA-REGULATORY-MARKET-AND-ECONOMIC-FEASIBILITY-2026-12-24.md) — CBK/CA/ODPC/EAC issue map, draft NPS Bill distinction, institutional map, go/no-go gates and bottom-up TAM/SAM/SOM methodology. NOT LEGAL ADVICE; NO MARKET FORECAST.
+
 ## African digital sovereignty, GNUnet and GNU Taler · 24 December 2026
 
 - [African Digital Sovereignty: GNUnet, GNU Taler and Alternatives](research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md) — extends the 12 December networking/payment baseline with GNUnet 0.29 maturity correction, function-level alternatives, GNU Taler versus African payment rails, Sarafu and iNethi case studies, Kenya CA/CBK regulatory gates, layered reference architecture, synthetic-data prototype phases, TAM/SAM/SOM methodology and evidence register. RESEARCH ONLY; no adoption, live value issuance, payment service or deployment claimed.
