@@ -254,3 +254,15 @@ This roadmap does not authorize:
 **WARENA enables. It does not transact.**
 
 Build only what a real workload requires. Reuse what can be trusted. Qualify what must be relied upon. Preserve what must not be lost. Keep every consequential decision human-authorized and every capability claim evidence-bearing.
+
+
+## 11. Subsequent WARENA research PR · 24 December 2026
+
+PR [#106 — African digital sovereignty programme](https://github.com/donfelohke/WARENA/pull/106) was opened after this roadmap's initial #98–104 inventory. Add it to the WARENA portfolio queue as a separate specialist research programme covering GNUnet/GNS, community networks, GNU Taler, African payment systems, PAPSS, Kenya regulatory/economic context and monetary sovereignty analysis.
+
+- #106 is complementary to, not a replacement for, the systems foundation and comparative-method PRs.
+- Its programme documents and source claims require independent review; the roadmap does not certify its evidence or legal/market conclusions.
+- It should be reviewed after the common evidence and documentation standards are agreed, while preserving its specialist scope.
+- Update the integration order and any shared README/index changes at merge time; do not duplicate WARP programme documents in this roadmap.
+
+The original #98–104 scope above is retained as a dated reconciliation baseline. The active WARENA queue now includes #98–106, with #105 serving as the portfolio-level integration proposal.
