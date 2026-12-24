@@ -234,3 +234,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Portfolio technology programme · 6 December 2026
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capabilities, tools, ownership, adoption gates and evidence rules.
 - [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia dispositions.
+
+## GNU coding and maintainer standards · 24 December 2026
+
+- [GNU Software Engineering and Maintainer Practice — Reference Map](research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) — maps GNU Coding Standards, GNU maintainer guidance, Guix, GCC, Debian, REUSE, SPDX, OpenChain and OpenSSF to existing WARENA engineering controls. RESEARCH / ADOPT BY REFERENCE; no new universal coding standard and no compliance claim.
+- Shared rights and cultural-practice context: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
