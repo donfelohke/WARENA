@@ -4,6 +4,13 @@
 
 - [WGRP-001 — GNU Guix Baseline, Package Inventory and Platform Qualification](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — programme specification for the pinned Guix baseline, package/service/module inventory, target evidence, reproducibility, and staged Hurd laboratory. Candidate pin and inventory remain unverified; no build or deployment is claimed.
 
+
+## GNU Guix research and engineering programme — extended specifications · 24 December 2026
+
+- [WGRP-002 — GNU Guix Source Authentication and Immutable Baseline](research/WGRP-002-GUIX-SOURCE-AUTHENTICATION-AND-BASELINE.md) — trust-chain verification, immutable revision pinning, provenance and acceptance criteria. RESEARCH SPECIFICATION; authentication not yet executed.
+- [WGRP-003 — GNU Guix Semantic Inventory Architecture](research/WGRP-003-GUIX-SEMANTIC-INVENTORY-ARCHITECTURE.md) — static source discovery plus controlled Guile semantic introspection; package bindings, object identity, System/Home service discovery and exception accounting. IMPLEMENTATION PENDING.
+- [WGRP-004 — GNU Guix Package and Service Inventory Schema](research/WGRP-004-GUIX-PACKAGE-SERVICE-INVENTORY-SCHEMA.md) — normalized provenance-preserving model for package/service objects, relationships, derivations, qualification and substitutes. IMPLEMENTATION PENDING.
+
 ## Public copy and presentation · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
