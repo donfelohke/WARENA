@@ -181,3 +181,8 @@ Upstream source references:
 - https://github.com/abcdw/rde
 
 **Evidence rule:** upstream release existence is not a Guix package, successful build, installed host, operational service, graphical acceptance test or deployment. Recheck version and channel state before implementation work.
+
+## First-principles and evidence alignment · 24 December 2026
+
+This register is subordinate to the [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) and must be read with the [WARENA requirements and capability model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md) and [documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md). Candidate presence, a historical upstream snapshot, or a disposition such as ADOPTED/RETAINED is not evidence of installation or successful qualification. Select tools only against a named workload and record source revision, licence, dependency, package/channel, build, runtime and recovery evidence separately.
+
