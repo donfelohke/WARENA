@@ -148,7 +148,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Kenya Electric Mobility & Sovereign Computing](research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md) — Kenyan market and policy evidence, EV infrastructure, battery swapping, embedded systems and sovereign-computing work packages.
 
 ## Portfolio-wide quality standard
-- [FELOH Software Freedom, Free Culture and GNU Coding Standards research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md) — shared rights distinctions, FSF campaign map and GNU Coding Standards reference; WARENA remains responsible for component-level software licence and upstream compliance.
+- [Free Culture, LibreSource and Open Creative Practice — Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md) — merged rights/standards map; WARENA remains responsible for component-level software licence and upstream compliance.
+- [FELOH Free Software, Free Culture and Libre Infrastructure Programme](https://github.com/donfelohke/feloh-corpus/pull/207) — proposed programme under review; no policy or licence change.
 
 - [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
