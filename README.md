@@ -110,3 +110,8 @@ The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care c
 ## Public copy and editorial standard
 
 This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use precise engineering language: workload, system boundary, design decision, dependencies, reproducibility record, validation and operational constraints. Libre-first and local-first are principles, not guarantees. Never promote research or a proposed capability as implemented or deployed. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) governs audience routing; this repository remains authoritative for its specialist records.
+
+
+## Existing systems audit
+
+- [WARENA-02 — Existing Systems and Upstream Audit](docs/WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md) — dated review of the existing technology portfolio, upstream changes, evidence gaps and qualification priorities. Research only; no system deployment claimed.
