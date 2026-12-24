@@ -50,3 +50,8 @@ Record system purpose, hardware assumptions, operating system and versions, conf
 **WARENA — Warena Architecture Re Network/ed Artefact.** Preserve the deliberate “Network/ed” form. **Freedom Is a System.** WARENA is an architecture for creating, connecting, reproducing, maintaining and evolving computational artefacts.
 
 The governing policy is native-first, libre-first, local-first and user-controlled. JavaScript is prohibited as a language, runtime, framework or dependency; web technologies are excluded as WARENA/IKAI application and runtime architecture. Required philosophical reference: Richard Stallman, [“The JavaScript Trap”](https://www.gnu.org/philosophy/javascript-trap.html). See [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md).
+
+## Current architecture reading path · 24 December 2026
+
+This orientation is a concise portfolio introduction, not a technical authority or service catalogue. Read the [proposed First-Principles Charter](WARENA-00-FIRST-PRINCIPLES-CHARTER-2026-12-24.md), [Requirements and Capability Model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md), and [repository-wide documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) for the current architecture work and its pending status. Shared identity and practice boundaries defer to the FELOH Corpus; technology policy defers to the Technology Constitution.
+

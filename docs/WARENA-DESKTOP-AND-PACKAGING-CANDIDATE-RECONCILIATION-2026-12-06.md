@@ -139,3 +139,10 @@ For each candidate, record: exact hardware and firmware; upstream URL/tag/commit
 The next technical action is a read-only inventory of the actual HP EliteBook 835 G8 and a separately verified backup/restore path. Do not begin Guix installation, partition changes, firmware updates, compositor replacement or desktop migration before Gate A is satisfied.
 
 **Human authority remains explicit: AI suggests. The human decides.**
+
+## XLibre upstream delta · 24 December 2026
+
+A 25.3.0 beta release was reported on 22 December 2026. Preserve the earlier 25.2.x/RC references as historical observations. This does not change the WARENA decision: X.Org remains the control baseline and XLibre remains a separate evaluation candidate. A beta release is not a stable recommendation, a Guix package result, a WARENA build or a host qualification. Compare the same hardware, drivers, display workloads, security fixes, input paths and recovery criteria before considering promotion.
+
+See [WARENA-02 Existing Systems and Upstream Audit](WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md).
+

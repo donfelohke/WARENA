@@ -37,3 +37,8 @@ For each material claim, retain the repository/commit, upstream reference and re
 Promote a component only when every required criterion for the target status is evidenced. Demote or mark UNKNOWN when evidence becomes stale, the tested configuration changes, a dependency is withdrawn, or the operational observation can no longer be reproduced. Keep failed and superseded results visible; do not erase them to make a status table appear cleaner.
 
 See [WARENA Validation Discipline](VALIDATION.md) for the claim-to-evidence ladder and release acceptance requirements.
+
+## Repository-wide interpretation
+
+Use [WARENA documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) for cross-document precedence and interpretation of legacy labels. In particular, labels such as ADOPTED, RETAINED, CONDITIONAL and DEFERRED in technology registers describe decisions or candidate disposition only; they do not prove installation, build, runtime, qualification or deployment. Historical snapshots remain historical until source and target evidence are refreshed.
+

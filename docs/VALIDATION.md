@@ -71,3 +71,7 @@ No claim of customer availability, service-level commitment, hardware support, r
 ## 7. Open validation baseline
 
 As of this review, this file defines the evidence contract; it does not attest that any WARENA host, compute service, desktop session, package stack or edge deployment has passed it. The Gate A plan explicitly records NOT EXECUTED. Keep missing results as **NOT TESTED / UNKNOWN**, not PASS.
+
+## Cross-document control · 24 December 2026
+
+Apply the [repository-wide documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) when reviewing claims across research, architecture, qualification plans and runbooks. A documentation check validates document structure or links only; it does not qualify a package, host, service, recovery path or deployment. Preserve the exact evidence level and date for every claim.
