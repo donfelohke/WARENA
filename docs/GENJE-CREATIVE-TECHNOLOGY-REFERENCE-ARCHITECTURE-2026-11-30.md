@@ -123,3 +123,10 @@ This is a candidate architecture and test plan. No component is declared install
 
 **WARENA · CAPABILITY · GRIT**  
 **Freedom Is a System.**
+
+## Upstream source maintenance note · 24 December 2026
+
+TidalCycles' former GitHub repository is archived and directs active development to the Codeberg project at https://codeberg.org/uzu/tidal. Treat GitHub tags and repository contents as historical mirror evidence, not the current development source. Revalidate the Codeberg source, release/tag, Haskell toolchain, SuperCollider integration and license before selecting a pin. SuperCollider 3.14.1 is the latest upstream release observed in the 24 December 2026 WARENA audit; Guix package resolution and realtime audio qualification remain UNKNOWN.
+
+See [WARENA-02 Existing Systems and Upstream Audit](WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md).
+
