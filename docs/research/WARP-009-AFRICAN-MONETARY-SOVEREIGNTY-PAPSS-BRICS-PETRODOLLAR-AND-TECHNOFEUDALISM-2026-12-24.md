@@ -49,23 +49,36 @@ These are announced network-reach figures. They must not be represented as proof
 | BUNA | Arab regional payment system | Multi-currency cross-border payment and settlement reference |
 | ASEAN Regional Payment Connectivity | ASEAN | Bilateral and multilateral fast-payment links; comparative model for interoperability |
 
-### 2.4 Critical settlement-mechanism evidence issue
+### 2.4 Settlement mechanics: distinguish the payment leg from final settlement
 
 Do not assume that the currency shown to a customer, the currency of the underlying trade invoice, the currency used for FX conversion, the unit used for multilateral netting, and the currency in which central banks settle are identical.
 
-The IMF's 2025 analysis of digital payment innovations in Sub-Saharan Africa describes PAPSS settlement currency as USD, while PAPSS/Afreximbank and UNCTAD materials describe the system's local-currency objectives and currency-market/liquidity facilities. This is not safely resolved by marketing language alone. It may reflect different system stages, product arrangements, or the distinction between customer-facing currency conversion and settlement legs.
+PAPSS's current public explainer describes a **central-bank settlement model** in which the system calculates each participating central bank's net local-currency position, sends debit/credit instructions to the relevant central-bank RTGS systems, and mirrors those instructions to conclude the local-currency settlement leg. The same explainer then describes an equivalent hard-currency settlement instruction to Afreximbank, which credits or debits the central banks' hard-currency settlement accounts held there. It states that central-bank net settlement is processed together at 11:00 UTC each day and that ISO 20022 messages communicate the stages.
 
-**Mandatory research task:** obtain the current PAPSS rulebook, operating model, participant documentation and corridor-specific settlement flows. Diagram:
-1. payer debit currency;
-2. beneficiary credit currency;
-3. FX quote and liquidity provider;
-4. clearing/netting unit;
-5. settlement asset and settlement account;
-6. central-bank or commercial-bank obligations;
-7. liquidity facility and loss allocation;
-8. finality, reversals and dispute handling.
+PAPSS also publishes a **commercial-bank settlement model (SSA-3)** in which participating commercial banks provide liquidity, maintain settlement accounts and set applicable FX rates; its public connection page describes settlement on a next-business-day (T+1) basis and says central banks retain a regulatory/supervisory role. This is a distinct operating model and must not be conflated with the central-bank model.
 
-Until this is verified, describe PAPSS as supporting African-currency cross-border payment objectives, not as proof that every transaction is fully settled in local currencies without a hard-currency bridge.
+For the Kenya corridor, PesaLink and PAPSS announced connectivity on 26 February 2026. PAPSS stated that more than 80 PesaLink participants were connected to more than 160 PAPSS banks/fintech participants, and described 24/7 cross-border payments into Kenyan banks and mobile-money operators in local currencies. That announcement establishes a network partnership and stated customer-facing service proposition; it does **not**, by itself, identify which PAPSS settlement model applies to every transaction, the exact liquidity/FX path, or the final settlement asset for each corridor.
+
+This adds precision to, rather than removes, the evidence issue raised in the IMF's 2025 analysis, which describes PAPSS settlement currency as USD. The available evidence is consistent with local-currency payment/clearing legs coexisting with hard-currency settlement or liquidity arrangements at another layer. A claim that PAPSS eliminates all hard-currency settlement must therefore be rejected unless supported by current rulebook and corridor-specific participant documentation.
+
+**Required corridor-level verification:** obtain the current PAPSS rulebook, participant agreement/operating procedures and PesaLink corridor documentation. For each corridor and model, document:
+1. payer debit currency and beneficiary credit currency;
+2. FX quote, conversion point, rate source and liquidity provider;
+3. clearing/netting unit and net-position calculation;
+4. local-currency settlement account, RTGS or commercial-bank obligation;
+5. any hard-currency leg, settlement asset and Afreximbank account role;
+6. pre-funding, collateral, intraday liquidity and loss allocation;
+7. settlement timetable, cut-offs, finality and reconciliation;
+8. reversals, refunds, disputes, sanctions screening and failure handling.
+
+Until that evidence is obtained, describe PAPSS as a pan-African payment and settlement system with local-currency payment objectives and documented multi-layer settlement arrangements. Do not describe every PAPSS transaction as fully settled in local currencies without a hard-currency bridge, and do not reduce the entire system to a USD-only customer payment rail.
+
+Sources:
+- PAPSS, How it works (central-bank net settlement and Afreximbank hard-currency leg): https://papss.com/how-it-works/
+- PAPSS, Get connected (central-bank and commercial-bank settlement models): https://papss.com/get-connected/
+- PAPSS, PesaLink partnership announcement, 26 February 2026: https://papss.com/media/pesalink-and-papss-unlock-cross-border-payments-in-local-currencies-in-kenya/
+- PesaLink, partnership announcement, 3 March 2026: https://pesalink.co.ke/resource-center/media-center/pesalink-and-papss-unlock-termination-of-cross-border-payments-in-local-currencies-in-kenya
+- IMF, 2025 analysis of digital payment innovations in Sub-Saharan Africa: retain the existing bibliography entry and verify its exact wording against the cited paper before publication.
 
 ### 2.5 What payment connectivity can and cannot do
 
