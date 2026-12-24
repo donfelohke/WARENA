@@ -59,6 +59,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Technology qualification and decision support
 
 - [WARENA Technology Qualification Matrix](WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — pursuit-based technology choices, alternatives, qualification rubric and dependency-ordered execution gates. RESEARCH / NOT AN ADOPTION OR DEPLOYMENT RECORD.
+- [WARENA Comparative Technology Research and Benchmarking Framework](research/COMPARATIVE-TECHNOLOGY-RESEARCH-AND-BENCHMARKING-FRAMEWORK-2026-12-24.md) — comparison method, benchmark controls, toolchain candidates, priority studies and evidence schema. METHOD / NO BENCHMARKS EXECUTED.
 
 ## GNUstep and Gershwin qualification
 
