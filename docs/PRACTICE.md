@@ -28,3 +28,8 @@
 ## Security
 
 Never commit secrets, customer data, or private keys. Rotate anything that may have leaked.
+
+## Requirements and scope boundary · 24 December 2026
+
+The checklist above is a list of possible scoped work, not a declaration of current availability or a guaranteed service menu. Technical capability domains and acceptance criteria are described in the initial [WARENA-01 Requirements and Capability Model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md); discovery is pending. Commercial enquiry, agreement and transaction remain with NAKEBUSEN. See [documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) for status and authority rules.
+

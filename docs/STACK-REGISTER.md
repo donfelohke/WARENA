@@ -1,3 +1,7 @@
+> **Upstream revalidation · 24 December 2026:** Rows below are dated historical observations unless explicitly refreshed. GNU Guix 1.6.0 release preparation and the toolchain/transition freeze are evidenced, but a final 1.6.0 release was not verified in this review. GNU Guile 3.0.12 is the latest stable 3.0.x upstream version observed; availability in the selected Guix revision remains UNKNOWN. GNUnet 0.29.0 is released, but component maturity differs: GNS is the most mature component, while most other components remain in development or experimental. See [WARENA Upstream Developments Review](research/WARENA-UPSTREAM-DEVELOPMENTS-REVIEW-2026-12-24.md) and [Upstream Status and Qualification Notes](research/WARENA-UPSTREAM-STATUS-AND-QUALIFICATION-NOTES-2026-12-24.md). These observations do not establish WARENA package availability, build success, installation, qualification or deployment.
+
+---
+
 > **Evidence maintenance review · 6 December 2026:** This register contains dated upstream snapshots from October and November 2026. Those dates are part of the evidence, not a claim that every version, release, Guix package, dependency or project status has been re-checked on 6 December. Treat time-sensitive rows as **HISTORICAL SNAPSHOT / REVALIDATION REQUIRED** until the exact upstream source, revision, licence, Guix channel/package result and relevant host/build evidence are refreshed for the implementation being considered. A row marked “exists upstream” establishes only that the referenced version was found at its recorded verification date. It does not establish currentness, compatibility, installation, support or deployment. Do not silently update version strings without retaining the source, check date and supersession trail. See [Validation Discipline](VALIDATION.md) and [Evidence Status](EVIDENCE-STATUS.md).
 
 ---
@@ -181,3 +185,8 @@ Upstream source references:
 - https://github.com/abcdw/rde
 
 **Evidence rule:** upstream release existence is not a Guix package, successful build, installed host, operational service, graphical acceptance test or deployment. Recheck version and channel state before implementation work.
+
+
+## Capability and documentation control · 24 December 2026
+
+This register is subordinate to the [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) and should be read with the [WARENA requirements and capability model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md), [documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) and [existing systems audit](WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md). Candidate presence, a historical upstream snapshot or a disposition label is not evidence of installation or successful qualification. Select tools against a named workload and record source revision, licence, dependency, package/channel, build, runtime and recovery evidence separately.

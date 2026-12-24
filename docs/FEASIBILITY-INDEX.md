@@ -21,3 +21,14 @@ Entries are linked only when the referenced file exists at this index location o
 ## Commercial boundary
 
 ONLY NAKEBUSEN TRANSACTS. Feasibility docs are WARENA systems research unless explicitly adopted into a commercial service catalogue with verified pricing and contacts.
+
+
+## GNU/MAVERIK historical revival · 24 December 2026
+
+| Record | Scope | Status |
+|---|---|---|
+| [Historical revival feasibility](./research/WARENA-MAVERIK-HISTORICAL-REVIVAL-FEASIBILITY-2026-12-24.md) | Authentic source recovery and bounded compatibility revival | FEASIBILITY; SOURCE RECOVERY PENDING |
+| [Historical source audit](./research/WARENA-MAVERIK-HISTORICAL-SOURCE-AUDIT-2026-12-24.md) | Provenance, signatures, licensing and dependency inventory | PLAN |
+| [Historical validation plan](./research/WARENA-MAVERIK-HISTORICAL-VALIDATION-PLAN-2026-12-24.md) | Isolated build/runtime acceptance matrix | PLAN |
+
+The accompanying prototype is a read-only archive metadata audit scaffold validated only against synthetic fixtures. No original archive was authenticated, extracted or built.
