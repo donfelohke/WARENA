@@ -1,5 +1,11 @@
 # WARENA Documentation Index
 
+## First principles and capability architecture · 24 December 2026
+
+- [WARENA-00 — First-Principles Charter](WARENA-00-FIRST-PRINCIPLES-CHARTER-2026-12-24.md) — proposed governing purpose, principles, system model, decision rules, boundaries, evidence and programme sequence. REVIEW / ADOPTION PENDING.
+- [WARENA-01 — Requirements and Capability Model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md) — workload-led requirements, capability domains, acceptance criteria, prioritisation and traceability. INITIAL FRAMEWORK / DISCOVERY PENDING.
+
+
 ## GNU Guix research and engineering programme · 24 December 2026
 
 - [WGRP-001 — GNU Guix Baseline, Package Inventory and Platform Qualification](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — programme specification for the pinned Guix baseline, package/service/module inventory, target evidence, reproducibility, and staged Hurd laboratory. Candidate pin and inventory remain unverified; no build or deployment is claimed.
