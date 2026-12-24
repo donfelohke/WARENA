@@ -292,3 +292,14 @@ PR [#108 — GNU engineering and maintainer standards](https://github.com/donfel
 
 The active WARENA research/documentation queue observed on 24 December 2026 includes PRs #98–108. This is a point-in-time open-PR inventory, not an approval or merge order. #107 now requires a specific PAPSS settlement-model reconciliation: PAPSS's public pages describe SSA-1 and SSA-3 models with T+1, while its How It Works page describes an 11:00 UTC central-bank net-settlement cycle and a hard-currency instruction to Afreximbank. The discrepancy must remain explicit until current rules and Kenya corridor procedures resolve it.
 
+
+
+## 14. Integration status — GNU engineering reference merged · 24 December 2026
+
+WARENA PR [#108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108) was merged into `main` on 24 December 2026 (merge commit `a42d6ebff6c3e505191925cf9fadc3546208ef31`). The reference map is now part of the default-branch documentation index.
+
+- Its disposition remains selective adoption by reference; GNU Coding Standards and GNU maintainer guidance apply where the relevant GNU project requires them, not as a universal rule for unrelated upstreams.
+- The merge does not establish REUSE, SPDX, OpenChain or OpenSSF compliance and does not change repository licences.
+- Remove #108 from the open WARENA review queue. The remaining open WARENA PR inventory observed at this review is #98–107, with mergeability and draft states varying.
+- The active portfolio roadmap PR #105 remains a proposal and should retain this merge as a completed dependency, not an open item.
+
