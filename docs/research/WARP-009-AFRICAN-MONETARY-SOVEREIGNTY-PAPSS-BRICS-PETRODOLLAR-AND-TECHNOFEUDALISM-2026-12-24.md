@@ -318,3 +318,207 @@ The objective is to expand African choice and bargaining power through:
 - community and public control over essential systems.
 
 **Freedom Is a System.** African monetary and digital sovereignty must be demonstrated through institutions, capabilities, measured outcomes and the ability to choose, operate, repair, govern and exit.
+
+
+---
+
+## 13. Comparative institutional map: alternatives, complements and limits
+
+This section prevents unlike systems from being grouped under the vague label “de-dollarisation”. Each system occupies a different layer.
+
+| System / arrangement | Layer | What it can change | What it cannot establish by itself |
+|---|---|---|---|
+| PAPSS | African cross-border payment and settlement | Routing, clearing and settlement arrangements for participating African institutions | A common African currency, deep FX markets or productive integration |
+| PesaLink / national instant-payment systems | Domestic payment interoperability | Domestic reach, speed and provider connectivity | Cross-border liquidity or monetary union |
+| Mojaloop | Open-source payment-system interoperability | Technical switching and interoperability patterns | Currency issuance, central-bank money or regulatory authorisation |
+| SWIFT | Financial messaging | Standardised secure financial messages | Currency conversion, settlement asset or finality |
+| CIPS | RMB cross-border clearing and settlement infrastructure | Renminbi payment connectivity and clearing | A neutral global currency or universal replacement for dollar markets |
+| mBridge | Multi-CBDC cross-border settlement experiment/platform | Testing direct central-bank digital currency settlement arrangements | General retail access, universal legal interoperability or a complete monetary union |
+| UPI / Pix | Domestic instant payment infrastructure | Low-friction domestic payment access and potential cross-border links | Independent reserve assets or FX liquidity |
+| TARGET services | Eurosystem payment and settlement infrastructure | Euro-area central-bank money settlement | A model directly transferable without equivalent institutions and monetary integration |
+| IMF SDR | International reserve asset | Supplementary reserve liquidity and official-sector accounting | A retail currency or general-purpose payment network |
+| NDB | Multilateral development finance | Infrastructure and development lending, including local-currency financing | Elimination of currency risk or external funding dependence |
+| BRICS payment cooperation | Intergovernmental coordination | Exploration of payment interoperability and local-currency use | A single BRICS currency or unified monetary authority |
+| Correspondent banking | International bank-to-bank access | Global currency reach and liquidity | Equal access, low cost or immunity from jurisdictional restrictions |
+
+A useful comparison must identify the exact layer: messaging, routing, clearing, settlement, liquidity, custody, credit, reserve asset, fiscal transfer or governance. “Alternative to SWIFT” is not synonymous with “alternative to the dollar”; “local-currency settlement” is not synonymous with “monetary independence”.
+
+## 14. Concepts and analytical discipline: multilateralism, multipolarity, hegemony and imperialism
+
+Use the following as distinct analytical categories:
+
+- **Multilateralism:** cooperation among three or more states through shared rules, institutions or negotiated processes. Assess representation, voting power, transparency, accountability, dispute resolution and enforceability.
+- **Multipolarity:** distribution of material and institutional power across several major centres. It describes a configuration of power, not the fairness of that configuration.
+- **Hegemony:** a condition in which one state or coalition has disproportionate capacity to shape rules, institutions, standards and expectations. Assess both material capability and institutional consent/legitimacy.
+- **Imperialism:** a family of historical and theoretical explanations for external domination, control or extraction. Define the particular theory being used and identify observable mechanisms rather than using the term as an unsupported label.
+- **Dependency:** a structural relationship in which external finance, technology, markets or ownership constrain domestic policy and productive choices.
+- **Strategic autonomy:** practical capacity to choose among partners, preserve policy space, negotiate terms and exit arrangements without unacceptable disruption.
+
+For every claim that an institution or state acts imperially, identify: (a) the actor and jurisdiction; (b) the instrument used; (c) the legal or institutional mechanism; (d) the affected population or institution; (e) the documented outcome; (f) plausible alternative explanations; and (g) the evidence that could falsify the claim.
+
+Apply the same standard to US, European, Chinese, Russian, Gulf, Indian, African and other actors. Avoid treating geopolitical blocs as homogeneous. A multilateral institution may reproduce unequal power; a bilateral arrangement may be mutually beneficial; a multipolar order may create several competing dependencies.
+
+## 15. Petrodollar: claims to test, not repeat
+
+The research must distinguish:
+
+1. Dollar denomination of oil contracts.
+2. Dollar invoicing and pricing conventions.
+3. Dollar payment and clearing.
+4. Oil exporters' receipt of dollar proceeds.
+5. Investment of exporter surpluses in dollar assets.
+6. Dollar use in global bank funding, collateral and credit.
+7. The wider reserve-asset and safe-asset role of US Treasury markets.
+
+The term “petrodollar recycling” principally concerns the fifth and sixth mechanisms. It should not be used as a catch-all explanation for every aspect of dollar dominance.
+
+The claim that one 1970s US–Saudi agreement imposed a universal, exclusive dollar-only oil-sale obligation requires primary documentary evidence and careful legal-historical qualification. Do not present it as established fact merely because it is repeated in commentary. The end of Bretton Woods gold convertibility, the oil shocks, financial-market depth, trade invoicing, US Treasury liquidity, network effects and dollar-denominated credit all belong in the explanation.
+
+De-dollarisation claims also require decomposition. A decline in the dollar share of allocated reserves is not the same as a decline in dollar trade invoicing, bank liabilities, foreign-exchange turnover, commodity pricing or international debt issuance. Use IMF COFER, BIS banking and FX statistics, national balance-of-payments data and transaction-level evidence as separate measures.
+
+## 16. Technofeudalism and platform political economy: competing hypotheses
+
+Treat “technofeudalism” as a contested thesis, not a settled description of the entire digital economy.
+
+Compare at least three hypotheses:
+
+- **Platform capitalism:** platform firms accumulate capital, control distribution and compete for markets while remaining within capitalist production and investment relations.
+- **Rentier/platform capitalism:** firms extract rents from bottleneck control, intellectual property, network effects, data and infrastructure while still relying on wage labour, capital investment and commodity production.
+- **Technofeudalism:** privately controlled digital spaces become sufficiently gatekeeping and rent-based that the analogy to feudal control captures a structural transformation.
+
+Operationalise the debate using:
+- market concentration and switching costs;
+- share of revenue from access fees, commissions, advertising and rent-like charges;
+- ownership and control of compute, data centres, networks and identity infrastructure;
+- data portability and interoperability;
+- contractual restrictions and unilateral account termination;
+- labour conditions and value distribution;
+- dependence of public institutions and SMEs on proprietary platforms;
+- effective ability to exit without losing customers, records or service continuity.
+
+A platform's size alone does not establish technofeudalism. The analysis must examine ownership, production, competition, labour, rent extraction and governance.
+
+## 17. Impact-evaluation protocol and indicator dictionary
+
+### 17.1 Evaluation unit and comparison
+
+The preferred unit is a **payment corridor × provider type × customer segment × observation period**. National aggregates alone conceal differences between banks, mobile-money providers, SMEs, large firms, remittances and informal traders.
+
+For each sampled transaction, capture only data that can be lawfully and ethically obtained:
+- corridor and provider category;
+- amount and currencies at each stage;
+- quoted and executed FX rate;
+- explicit fee, intermediary charge and any deducted amount;
+- timestamps for initiation, debit, clearing, settlement and beneficiary availability;
+- transaction outcome, rejection, reversal or dispute;
+- customer segment and firm size using non-identifying categories;
+- source, collection method, missingness and confidence.
+
+Do not collect personal identifiers or transaction-level financial data without an approved purpose, lawful basis, security controls and informed consent where required.
+
+### 17.2 Core metrics
+
+| Metric | Operational definition | Interpretation caveat |
+|---|---|---|
+| All-in transaction cost | (Explicit fees + FX spread cost + intermediary deductions) / amount sent | FX benchmark and quote timestamp must be documented |
+| FX spread cost | Difference between executed rate and a declared reference rate, converted to a common value | Reference rate is not necessarily available to the customer |
+| End-to-end time | Beneficiary-available timestamp minus payer initiation timestamp | Separate business hours, calendar time and scheme cut-offs |
+| Settlement finality time | Time until the relevant settlement obligation is irrevocable under applicable rules | Do not substitute customer notification time |
+| Completion rate | Successfully completed transactions / valid initiated transactions | Define treatment of retries and duplicates |
+| Rejection rate | Rejected transactions / valid initiated transactions | Classify liquidity, compliance, data and technical failures |
+| Liquidity cost | Cost of prefunding, collateral and liquidity provision per value settled | May be borne by provider and passed through indirectly |
+| Currency-conversion dependence | Share of transactions requiring one or more conversions through a third currency | Identify invoice, customer, clearing and settlement currencies separately |
+| SME access | Eligible and active SME participants, segmented by size and geography | Registrations are not active usage |
+| Trade additionality | Incremental trade relative to a credible comparison group or counterfactual | Transaction growth alone is not causal evidence |
+| Resilience | Availability, recovery time, failed transaction exposure and successful fallback | Include provider, network, power and liquidity failures |
+| Local value capture | Local employment, fees retained, skills, procurement and institutional capacity | Avoid counting gross payment volume as local value |
+| Exit capability | Demonstrated migration of data/workloads/providers without unacceptable loss | Policy statements are not a tested exit |
+
+### 17.3 Evaluation design
+
+Use a staged design:
+1. **Baseline:** record pre-adoption costs, routes, volumes, settlement times, failures and user segments.
+2. **Process evaluation:** establish which institutions and corridors are actually operational and how transactions flow.
+3. **Outcome evaluation:** measure changes for users who can access the new route.
+4. **Counterfactual:** where feasible, compare with similar corridors, providers or eligible users not yet using the system; account for selection bias and concurrent changes.
+5. **Distributional analysis:** identify who receives savings and who bears new onboarding, compliance, liquidity or technology costs.
+6. **Resilience evaluation:** test documented outage and fallback performance using controlled, authorised methods.
+7. **Publication:** disclose sample, denominator, period, missingness, method, confidence intervals where appropriate and limitations.
+
+A difference-in-differences design may be considered only if parallel-trend assumptions and comparable treatment/control groups are credible. Otherwise, use descriptive results and clearly label attribution as unresolved.
+
+### 17.4 Theory of change and additionality
+
+The causal chain to test is:
+
+**Infrastructure and institutional inputs → operational connectivity → actual use → lower friction / better liquidity / greater reliability → changed firm and household behaviour → additional trade and productive investment → longer-run resilience and welfare.**
+
+Every arrow is a hypothesis. For example, lower payment friction may not produce more trade if the binding constraint is transport, customs, working capital, electricity, market access, production capacity or political instability.
+
+### 17.5 Risks and unintended consequences
+
+Include, at minimum:
+- local-currency liquidity shortages and asymmetric FX exposure;
+- hidden conversion costs and opaque rate-setting;
+- concentration in a small number of hubs or settlement banks;
+- operational and cyber single points of failure;
+- compliance exclusion of informal and small traders;
+- surveillance, data misuse and weak redress;
+- new dependence on a regional dominant currency or provider;
+- currency substitution and destabilising capital flows;
+- external debt and import dependence remaining unchanged;
+- benefits accruing mainly to large banks or high-volume firms;
+- regulatory arbitrage and unclear accountability across borders.
+
+## 18. Kenya case-study protocol
+
+The Kenya work should connect national and regional payment infrastructure to actual trade and business constraints without assuming that announced partnerships imply universal live availability.
+
+Priority institutional map:
+- Central Bank of Kenya: payment-system oversight, KEPSS, monetary and FX policy.
+- PesaLink and participating regulated institutions: domestic payment access and any live PAPSS corridors.
+- PAPSS/Afreximbank: scheme rules, settlement model, liquidity and corridor participation.
+- EAC/EAPS and COMESA/REPSS: regional alternatives and complements.
+- Mobile-money operators and licensed PSPs: reach, agent distribution, fees and customer access.
+- SMEs, exporters, importers and cross-border traders: realised costs, reliability and economic additionality.
+- CA and ODPC: connectivity authorisation, data protection and relevant infrastructure governance.
+
+A pilot study design should first use public documentation and synthetic examples. Any interviews, participant observation, access to provider data or live transaction study requires a separately approved protocol, informed consent where applicable, data minimisation, secure handling and regulatory review. No fieldwork is represented as completed.
+
+## 19. Research decision rules and unresolved evidence
+
+Do not move from research to an implementation recommendation until the following are evidenced:
+- current PAPSS rulebook and settlement-model definitions;
+- actual Kenya corridor participants, supported currency pairs and live service scope;
+- end-to-end cost and settlement evidence, including FX and liquidity;
+- applicable legal and regulatory obligations for each participating entity;
+- data governance, dispute resolution and liability allocation;
+- credible evidence of user benefit beyond network reach or transaction count;
+- interoperability and exit options;
+- operational resilience and security assurance.
+
+Where primary sources conflict, preserve both claims, record publication dates and request clarification from the responsible institution. Do not average incompatible settlement descriptions or choose the more favourable interpretation.
+
+## 20. Additional primary and comparative source leads
+
+These sources are research entry points; each claim must be checked against the specific document, date, definition and methodology before use.
+
+- PAPSS — official system description, operating model and participant information: https://papss.com/
+- Central Bank of Kenya — National Payments System and payment infrastructure: https://centralbank.go.ke/national-payments-system/
+- IMF Data — Currency Composition of Official Foreign Exchange Reserves (COFER): https://data.imf.org/COFER
+- BIS — Committee on Payments and Market Infrastructures: https://www.bis.org/cpmi/
+- Federal Reserve — The International Role of the U.S. Dollar: https://www.federalreserve.gov/econres/ifdp/the-international-role-of-the-us-dollar.htm
+- New Development Bank — institutional strategy, annual reports and local-currency finance: https://www.ndb.int/
+- BRICS — declarations and official summit documents through the relevant national presidency: use primary government publication, not secondary summaries alone.
+- CIPS — official system information: https://www.cips.com.cn/en/
+- BIS Innovation Hub — mBridge project material: https://www.bis.org/about/bisih/topics/cbdc/mcbdc_bridge.htm
+- TARGET services — Eurosystem payment and settlement documentation: https://www.ecb.europa.eu/paym/target/html/index.en.html
+- Mojaloop — technical architecture and documentation: https://docs.mojaloop.io/
+- UNCTAD — Trade and Development reports and debt/trade analysis: https://unctad.org/publications
+- World Bank — Global Findex and payment-system evidence: https://www.worldbank.org/en/publication/globalfindex
+- GSMA — State of the Industry Report on Mobile Money: https://www.gsma.com/sotir/
+- Open-source platform governance and digital sovereignty scholarship should be sourced from peer-reviewed publications and primary platform contracts/terms, not only advocacy commentary.
+
+## 21. Revision record
+
+**2026-12-24 — impact and political-economy expansion:** Added a layered comparison of payment, messaging, settlement, reserve and development-finance systems; definitions and evidence discipline for multilateralism, multipolarity, hegemony, imperialism, dependency and strategic autonomy; a petrodollar claim-testing framework; competing technofeudalism hypotheses; transaction-level impact indicators; counterfactual evaluation protocol; unintended-consequence register; and Kenya case-study safeguards. This is a documentation and research-design update, not completed empirical evaluation.
