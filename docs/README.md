@@ -16,6 +16,14 @@
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
 - [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — audience hierarchy and site presentation.
 
+## GNU/MAVERIK historical revival · 24 December 2026
+
+- [GNU/MAVERIK Historical Revival Feasibility Programme](research/WARENA-MAVERIK-HISTORICAL-REVIVAL-FEASIBILITY-2026-12-24.md) — historical-only recovery of GNU/MAVERIK 6.5, source authentication, licence/dependency audit, isolated compatibility prototype, acceptance gates and decision register. SOURCE RECOVERY PENDING; no original source build or runtime claimed.
+- [GNU/MAVERIK Historical Source Audit Plan](research/WARENA-MAVERIK-HISTORICAL-SOURCE-AUDIT-2026-12-24.md) — archive provenance, signatures, source inventory, licence review, dependency extraction and source archaeology.
+- [GNU/MAVERIK Historical Architecture Notes](research/WARENA-MAVERIK-HISTORICAL-ARCHITECTURE-NOTES-2026-12-24.md) — evidence-bounded account of original architecture and questions requiring source inspection.
+- [GNU/MAVERIK Historical Validation and Prototype Plan](research/WARENA-MAVERIK-HISTORICAL-VALIDATION-PLAN-2026-12-24.md) — isolation, build/runtime test matrix, stop conditions and current execution status.
+- [Historical source-audit prototype](../prototypes/maverik-historical/README.md) — metadata-only Python archive inspection helper; synthetic fixture test passed; original archive test pending.
+
 ## XR, OpenUSD and NVIDIA Omniverse research · 24 December 2026
 
 - [Omniverse, OpenUSD and XR Systems Research Addendum](research/WARENA-OMNIVERSE-OPENUSD-AND-XR-SYSTEMS-RESEARCH-2026-12-24.md) — distinguishes OpenUSD from NVIDIA Omniverse; assesses Kit 110.4.2, Isaac Sim 6.3.0, Omniverse Spatial/CloudXR prerequisites, licensing, alternatives and WARENA adoption gates. Clarifies DEVA/DEVA3/GNU-MAVERIK terminology and preserves the 3 and 14 December research records. RESEARCH ONLY; no installation, package qualification, device testing, benchmark, procurement or deployment claimed.
