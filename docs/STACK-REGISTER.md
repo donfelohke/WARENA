@@ -181,3 +181,21 @@ Upstream source references:
 - https://github.com/abcdw/rde
 
 **Evidence rule:** upstream release existence is not a Guix package, successful build, installed host, operational service, graphical acceptance test or deployment. Recheck version and channel state before implementation work.
+
+## Upstream revalidation delta · 24 December 2026
+
+This section supersedes older version observations only where it explicitly names a newer upstream observation. Earlier rows remain as dated history. Guix package availability, WARENA builds and host deployment remain UNKNOWN unless separately evidenced.
+
+| Component | Latest observed upstream evidence in this review | WARENA status |
+|---|---|---|
+| Restic | 0.20.0, released 19 Nov 2026; supersedes 0.19.1 as latest observed upstream version | Guix package, installation and restore test UNKNOWN |
+| Yggdrasil | 0.5.15, released 24 Oct 2026; Go 1.26 required to build this release | Package, peer test and deployment UNKNOWN |
+| XLibre | 25.3.0 beta reported 22 Dec 2026; beta/testing quality, not a stable-production recommendation | Separate evaluation against X.Org; Guix package and WARENA test UNKNOWN |
+| SuperCollider | 3.14.1, released 24 Nov 2026 | Package, audio backend and latency test UNKNOWN |
+| libobjc2 | 2.3 listed as latest in surfaced upstream releases | ABI compatibility with chosen GNUstep/Clang versions UNKNOWN |
+| RTAB-Map | ROS index lists 0.23.14; maintained ROS package record observed | Sensor pipeline and WARENA hardware test UNKNOWN |
+| TidalCycles | GitHub repository archived; project directs active development to Codeberg | Update canonical source reference; revalidate Codeberg releases and dependencies |
+| RDE | GitHub repository is a mirror of SourceHut canonical project | Verify canonical upstream revision and channel introduction before pinning |
+
+Do not promote these observations to PACKAGE AVAILABLE, BUILT, PROTOTYPE or LIVE. See [WARENA-02 Existing Systems and Upstream Audit](WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md) for source references, limitations and the complete next-verification list.
+
