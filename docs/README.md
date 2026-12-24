@@ -20,6 +20,9 @@
 
 - [Omniverse, OpenUSD and XR Systems Research Addendum](research/WARENA-OMNIVERSE-OPENUSD-AND-XR-SYSTEMS-RESEARCH-2026-12-24.md) — distinguishes OpenUSD from NVIDIA Omniverse; assesses Kit 110.4.2, Isaac Sim 6.3.0, Omniverse Spatial/CloudXR prerequisites, licensing, alternatives and WARENA adoption gates. Clarifies DEVA/DEVA3/GNU-MAVERIK terminology and preserves the 3 and 14 December research records. RESEARCH ONLY; no installation, package qualification, device testing, benchmark, procurement or deployment claimed.
 
+## MAVERIK historical revival and VR microkernel feasibility · 24 December 2026
+- [MAVERIK Historical Revival and VR Microkernel Feasibility Programme](research/WARENA-MAVERIK-HISTORICAL-REVIVAL-AND-VR-MICROKERNEL-FEASIBILITY-2026-12-24.md) — historical source recovery, architecture reconstruction, modern microkernel comparison, VR workload requirements and separately gated prototype criteria. HISTORICAL RESEARCH / NO REVIVAL OR IMPLEMENTATION CLAIM.
+
 ## XR and reflective spatial computing · 14 December 2026
 
 ## Portfolio ownership and authority · 21 December 2026
