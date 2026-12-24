@@ -1,5 +1,9 @@
 # WARENA Documentation Index
 
+## GNU Guix research and engineering programme · 24 December 2026
+
+- [WGRP-001 — GNU Guix Baseline, Package Inventory and Platform Qualification](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — programme specification for the pinned Guix baseline, package/service/module inventory, target evidence, reproducibility, and staged Hurd laboratory. Candidate pin and inventory remain unverified; no build or deployment is claimed.
+
 ## Public copy and presentation · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
