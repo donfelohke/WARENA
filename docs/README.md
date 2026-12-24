@@ -251,3 +251,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 
 - [GNU Software Engineering and Maintainer Practice — Reference Map](research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) — maps GNU Coding Standards, GNU maintainer guidance, Guix, GCC, Debian, REUSE, SPDX, OpenChain and OpenSSF to existing WARENA engineering controls. RESEARCH / ADOPT BY REFERENCE; no new universal coding standard and no compliance claim.
 - Shared rights and cultural-practice context: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
+
+
+## Portfolio research reconciliation · 24 December 2026
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, eight-repository authority map, current PR inventory and dependency-ordered integration gates. WARENA owns the technical research and qualification gates for Guix, GNUnet, PAPSS-related infrastructure and XR runtimes. The accompanying upstream status note records source-backed observations and explicit non-qualification boundaries.
