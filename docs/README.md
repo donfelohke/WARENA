@@ -287,3 +287,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [WARP-009 — African Monetary Sovereignty and Digital Political Economy](research/WARP-009-AFRICAN-MONETARY-SOVEREIGNTY-PAPSS-BRICS-PETRODOLLAR-AND-TECHNOFEUDALISM-2026-12-24.md).
 
 These records are research and programme specifications. They do not authorise payment services, network deployments, device procurement, participant data collection or adoption of proposed governance text. Specialist ownership and evidence maturity remain explicit.
+
+
+## Shared portfolio evidence register
+
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, cross-project authority map, PR integration register and maturity boundaries.
