@@ -1,5 +1,10 @@
 # WARENA Documentation Index
 
+## Movement + Compute and KineKit research · 24 December 2026
+
+- [Movement + Compute — Foundations, Research Atlas and Programme Record](research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) — consolidated research map covering Movement Computing, Kinetography Laban and other notation systems, movement data/formats, MIR, mathematical and computational foundations, African Movement Computing, governance, workstreams, experiments and open questions. RESEARCH / PROPOSED PROGRAMME; no implementation claimed.
+- [KineKit — Toolkit and Workbench Architecture](research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md) — proposed modular Observe·Annotate·Notate·Relate·Explore·Preserve workbench, data model, notation subsystem, adapters, governance and staged prototype gates. WORKING TITLE ONLY; name clearance unresolved; no implementation claimed.
+
 ## GNU Guix research and engineering programme · 24 December 2026
 
 - [WGRP-001 — GNU Guix Baseline, Package Inventory and Platform Qualification](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — programme specification for the pinned Guix baseline, package/service/module inventory, target evidence, reproducibility, and staged Hurd laboratory. Candidate pin and inventory remain unverified; no build or deployment is claimed.
