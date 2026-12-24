@@ -22,8 +22,9 @@
 - [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — audience hierarchy and site presentation.
 
 
-- [XR Standards and Omniverse Evidence Update](research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — OpenXR 1.1.65, Monado runtime layering, OVXR 0.1 early access and Kit 110.4; updated qualification gates. RESEARCH ONLY; no device test or deployment.
 ## XR, OpenUSD and NVIDIA Omniverse research · 24 December 2026
+
+- [XR Standards and Omniverse Evidence Update](research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — OpenXR 1.1.65, Monado runtime layering, OVXR 0.1 early access and Kit 110.4; updated qualification gates. RESEARCH ONLY; no device test or deployment.
 
 - [Omniverse, OpenUSD and XR Systems Research Addendum](research/WARENA-OMNIVERSE-OPENUSD-AND-XR-SYSTEMS-RESEARCH-2026-12-24.md) — distinguishes OpenUSD from NVIDIA Omniverse; assesses Kit 110.4.2, Isaac Sim 6.3.0, Omniverse Spatial/CloudXR prerequisites, licensing, alternatives and WARENA adoption gates. Clarifies DEVA/DEVA3/GNU-MAVERIK terminology and preserves the 3 and 14 December research records. RESEARCH ONLY; no installation, package qualification, device testing, benchmark, procurement or deployment claimed.
 
@@ -40,8 +41,9 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 - [XR, Spatial Computing and Reflective Spatial Interface Research Update](research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — reconciles current OpenXR, Monado, WebXR, Godot, Bevy, Blender, Vulkan, glTF, OpenUSD and GNU/MAVERIK evidence; defines RSI as a proposed device abstraction and records GNU/Linux/Guix qualification gaps. RESEARCH / NO BUILD, DEVICE QUALIFICATION OR DEPLOYMENT CLAIM.
 
 
-- [African Payment Infrastructure, GNU Taler and GNUnet: Kenya Research Update](research/WARENA-AFRICAN-PAYMENTS-GNUTALER-GNUNET-RESEARCH-2026-12-24.md) — PAPSS/Pesalink architecture, GNU Taler exchange model, GNUnet boundary, Kenya regulatory and integration questions. RESEARCH ONLY; no payment integration or deployment.
 ## Open AI, networking and payment systems · 12 December 2026
+
+- [African Payment Infrastructure, GNU Taler and GNUnet: Kenya Research Update](research/WARENA-AFRICAN-PAYMENTS-GNUTALER-GNUNET-RESEARCH-2026-12-24.md) — PAPSS/Pesalink architecture, GNU Taler exchange model, GNUnet boundary, Kenya regulatory and integration questions. RESEARCH ONLY; no payment integration or deployment.
 - [Open AI, Decentralised Networking and Digital Payment Systems Research](research/WARENA-OPEN-AI-NETWORK-AND-PAYMENT-SYSTEMS-RESEARCH-2026-12-12.md) — full-system AI freedom, component-level licensing, local-first qualification, GNUnet and adjacent network categories, and GNU Taler/payment-model comparisons. RESEARCH / NOT ADOPTED.
 
 This index is the navigation layer for WARENA's engineering architecture, research, validation and operational runbooks. It does not imply that a research proposal has been implemented or tested.
