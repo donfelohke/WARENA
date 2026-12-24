@@ -183,3 +183,78 @@ Only after source review and separate approval:
 - Kenya Data Protection Commissioner: https://www.odpc.go.ke/
 
 **Conclusion:** payment sovereignty is an institutional and operational capability, not merely an open protocol. WARENA should evaluate how free software can interoperate with existing regulated rails without assuming away settlement, liquidity, licensing or consumer protection.
+
+
+## Evidence refresh — 24 December 2026: PAPSS participant and settlement detail
+
+This section adds a later evidence layer to the February 2026 partnership announcement. It does not replace the source-specific status labels above.
+
+### A. Kenya participants: use the November 2026 coverage sheet, not headline network totals
+
+PAPSS's November 2026 network-coverage PDF has a Kenya page explicitly labelled **PARTICIPANT — SEND & RECEIVE**. It lists ten banks and the access channels shown as available:
+
+| Participant | Channels shown available in the PAPSS sheet |
+|---|---|
+| Access Bank | Branch |
+| African Banking Corporation | Branch |
+| Co-operative Bank | Branch |
+| Credit Bank | Branch |
+| Equity Bank | Mobile, web |
+| I&M Bank Kenya | Branch |
+| KCB | Branch, mobile |
+| Paramount Bank | Branch |
+| Stanbic Bank | Branch |
+| UBA | Branch, web |
+
+This is a dated operator-published participant/channel snapshot. It is stronger than inferring individual bank availability from the February 80+ PesaLink-network and 160+ PAPSS-network headline. The sheet's participant label applies to the banks listed; it does not convert every PesaLink-connected institution into a direct PAPSS participant.
+
+The February 2026 announcement describes PesaLink as a **Technical Connectivity Provider**. A separate PAPSS April 2026 coverage sheet labels PesaLink **payout only via local partners**. A November 2026 PesaLink CEO interview reported that customers could send money into Kenya from other PAPSS-enabled countries through PesaLink. These records indicate a developing inbound termination capability, but do not prove PesaLink is itself a direct PAPSS participant, nor do they establish every downstream partner's product/channel availability.
+
+### B. Central Bank of Kenya's June 2026 snapshot
+
+The CBK *Financial Sector Stability Report 2025* states that, as at June 2026, PAPSS had more than 190 participating financial institutions across 15 African countries, with an extended network reaching more than 250 additional institutions across 31 countries. Its Kenya passage identifies five banks plus 48 banks/SACCOs and one mobile wallet reachable through the extended network.
+
+Keep the report's categories distinct:
+- PAPSS participating financial institutions;
+- additional institutions reachable through extended network arrangements;
+- Kenya-based institutions and wallets;
+- access-channel availability in the November PAPSS sheet;
+- transaction activity, values and customer outcomes.
+
+The first four do not prove the fifth. The report is titled for 2025, but the PAPSS passage uses a June 2026 observation date; cite both the report title and the explicit observation date rather than silently changing one into the other.
+
+### C. Settlement model versus customer experience
+
+PAPSS's current participant-connection documentation describes two settlement models:
+- **SSA-1 Central Bank Settlement Model:** central bank provides settlement funds and sets FX rates; commercial banks fund local-currency accounts; settlement is described as T+1.
+- **SSA-3 Commercial Bank Settlement Model:** participating commercial banks provide settlement funds and set FX rates; liquidity is managed through commercial-bank settlement accounts; settlement is described as T+1.
+
+PAPSS's separate public *How it works* page describes daily net settlement across participating central banks at 11:00 UTC, local-currency net positions, central-bank RTGS instructions and an equivalent hard-currency settlement instruction to Afreximbank.
+
+These descriptions operate at different layers and should not be flattened into a contradiction or a single universal timetable. The T+1 statements describe the participant settlement models; the 11:00 UTC description concerns the net settlement cycle. Before asserting the exact Kenya corridor settlement path, obtain the selected model, participant rules, prefunding arrangements, FX source, liquidity provider, cut-off/holiday rules and finality documentation.
+
+**Key distinction:** a customer-facing payment may be described as instant while inter-participant and net settlement processes operate on separate schedules. Do not treat the customer experience claim as proof of finality at every layer.
+
+### D. Kenya's draft National Payment System Bill, 2026
+
+The CBK's 21 September 2026 notice confirms that the National Treasury and CBK published a **draft** National Payment System Policy and Bill, 2026, proposing to repeal the National Payment System Act, Cap. 491A. Public participation is not enactment. A November 2026 legal update reports that public comments closed on 9 October and that the authorities were considering submissions before the Bill's parliamentary process.
+
+For WARENA's regulatory map, keep the current enacted legal framework separate from the draft proposal. Recheck the Gazette, parliamentary bill status and commencement provisions before any future legal conclusion. GNU Taler exchange operation, PSP services, stored value, settlement and merchant acceptance require separate legal classification; no WARENA or NAKEBUSEN payment service is proposed here.
+
+### E. Evidence and source register
+
+- PAPSS, [November 2026 Payments Network Coverage PDF](https://papss.com/wp-content/uploads/2026/11/PAPSS-PAYMENTS-NETWORK-COVERAGE_NOVEMBER2026.pdf) — Kenya participant list and access-channel indicators.
+- PAPSS, [April 2026 live commercial banks list](https://papss.com/wp-content/uploads/2026/03/PAPSS-LIST-OF-LIVE-COMMERCIAL-BANKS_APRIL2026.pdf) — labels PesaLink as payout only via local partners in that dated snapshot.
+- PAPSS, [Get connected — participant types and settlement models](https://papss.com/get-connected/) — SSA-1/SSA-3 and T+1 descriptions.
+- PAPSS, [How it works — settlement sequence](https://papss.com/how-it-works/) — daily 11:00 UTC net-settlement explanation and Afreximbank hard-currency leg.
+- CBK, [Financial Sector Stability Report 2025](https://www.centralbank.go.ke/wp-content/uploads/post/819597526_Kenya-FInancial-Sector-Stability-Report-2025.pdf#page=74) — PAPSS coverage snapshot and Kenya extended-network description, page 74.
+- CBK, [Draft National Payment System Policy and Bill, 2026](https://centralbank.go.ke/draft-national-payment-system-policy-and-national-payment-system-bill-2026/) — official draft status and public-participation notice, 21 September 2026.
+- PAPSS, [PesaLink partnership announcement](https://papss.com/media/pesalink-and-papss-unlock-cross-border-payments-in-local-currencies-in-kenya/) — 26 February 2026 technical-connectivity announcement.
+- PesaLink CEO interview, [reported 19 November 2026](https://globalnigerianews.com/index.php/2026/11/19/pesalink-wants-cheaper-payments-but-cannot-tell-banks-what-to-charge/) — reported statement that inbound PAPSS remittances were being powered through PesaLink; secondary reporting, not a scheme rulebook.
+- ENSafrica, [Kenya's draft National Payment System Bill, 2026](https://www.ensafrica.com/news/detail/12760/a-new-era-for-payments-kenyas-draft-national-) — 9 November 2026 legal update on the post-consultation draft stage.
+
+### F. Qualification gates remain unchanged
+
+Before any implementation proposal, obtain the current scheme rulebook and Kenya-specific operating procedures; verify participants and access channels; map message, FX, liquidity, prefunding, settlement and finality legs; identify regulated actors and contractual roles; assess AML/CFT, sanctions, data protection, consumer redress and operational resilience; and measure fees, spreads, latency, failure/reversal rates and actual volumes from transaction-level evidence.
+
+No new checkout, exchange, wallet, settlement service or payment integration is authorised or claimed. NAKEBUSEN's existing payment and customer workflow remains unchanged.

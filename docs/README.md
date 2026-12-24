@@ -291,4 +291,7 @@ These records are research and programme specifications. They do not authorise p
 
 ## Shared portfolio evidence register
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/pull/216) — shared evidence update, cross-project authority map, PR integration register and maturity boundaries.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — current cross-repository ownership, source-backed evidence, PR disposition and maturity boundaries.
+- [Kenya payment infrastructure research](research/WARENA-AFRICAN-PAYMENTS-GNUTALER-GNUNET-RESEARCH-2026-12-24.md) — PAPSS November 2026 participant/channel evidence, CBK June 2026 snapshot, SSA-1/SSA-3 settlement models and draft NPS Bill status.
+- [OpenXR/OVXR evidence update](research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — Khronos runtime conformance inventory and Monado platform/driver limits.
+- [WGRP-001 — Guix baseline and inventory](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — 22 December upstream master observation and release-artifact verification boundary.

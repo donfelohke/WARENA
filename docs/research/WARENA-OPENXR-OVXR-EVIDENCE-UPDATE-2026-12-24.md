@@ -88,3 +88,23 @@ The presence of a standard permission string does not itself establish that a us
 Record exact source/tag, licence, operating system, kernel, GPU, driver, firmware, Vulkan implementation, headset, controller, runtime and extension set. Measure motion-to-photon and tracking latency only with a defined instrumented workload, clock source, sample count, p50/p95/p99, maximum, dropped frames and uncertainty. Record build recipe and dependency closure for Guix feasibility.
 
 No performance or compatibility claim should be made from upstream release notes alone.
+
+
+## Evidence refresh — 24 December 2026: runtime and conformance are device-specific
+
+OpenXR 1.1.65 (16 October 2026) ratified additional spatial extensions, including object tracking, mesh tracking, plane semantic labels, entity archetypes, app-consumed swapchain data and the AOSP hand-tracking permission string. The permission extension is specifically an Android Open Source Project (AOSP) permission identifier for detailed hand-joint data. It is not a universal OpenXR consent system, does not apply automatically to every runtime/platform and does not establish informed consent or lawful authority.
+
+The Khronos OpenXR runtime extension inventory adds a critical qualification distinction: for Monado Desktop/Embedded Linux, the inventory's conformance note states that only the **Simulated Device** is officially conformant; vendors building on Monado must follow the normal conformance process for their own devices. The inventory's listed Monado desktop extension set does not establish support for every 1.1.65 extension. Runtime version, extension availability and device conformance must be checked independently.
+
+Monado's developer documentation further distinguishes platforms: most included hardware drivers are Linux-focused; Android's built-in phone IMU supports 3DoF experiences; Windows support is largely simulated HMD/controller drivers, with direct-mode access to existing headsets described as a major blocker. The 22 December 2026 changelog is evidence of active development, not broad hardware qualification.
+
+**Required test record per configuration:** headset and controller model/revision; OS/kernel; GPU and driver; firmware; Vulkan/OpenGL capabilities; OpenXR loader and runtime versions; runtime JSON path; enumerated extensions; enabled extensions; interaction profiles; conformance status; calibration; tracking loss/recovery; timing and latency method; data flows; participant permissions; and exact test results.
+
+Sources:
+- [OpenXR Specification 1.1.65 changelog](https://github.com/KhronosGroup/OpenXR-Docs/blob/main/CHANGELOG.Docs.md)
+- [Khronos OpenXR runtime extension support inventory](https://github.khronos.org/OpenXR-Inventory/runtime_extension_support.html)
+- [Monado developer site and supported hardware](https://monado.freedesktop.org/)
+- [Monado getting started — loader/runtime/driver and graphics prerequisites](https://monado.freedesktop.org/getting-started.html)
+- [Monado changelog, 22 December 2026](https://monado.pages.freedesktop.org/monado/_c_h_a_n_g_e_l_o_g.html)
+
+**Disposition:** OpenXR is an API/extension contract; the loader discovers a runtime; the runtime supplies compositor, device-driver and service functionality; device conformance and actual support are separate. No WARENA/IKAI headset, runtime, sensor, privacy or performance qualification is claimed.
