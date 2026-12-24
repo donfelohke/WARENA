@@ -16,6 +16,10 @@
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
 - [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — audience hierarchy and site presentation.
 
+## XR, OpenUSD and NVIDIA Omniverse research · 24 December 2026
+
+- [Omniverse, OpenUSD and XR Systems Research Addendum](research/WARENA-OMNIVERSE-OPENUSD-AND-XR-SYSTEMS-RESEARCH-2026-12-24.md) — distinguishes OpenUSD from NVIDIA Omniverse; assesses Kit 110.4.2, Isaac Sim 6.3.0, Omniverse Spatial/CloudXR prerequisites, licensing, alternatives and WARENA adoption gates. Clarifies DEVA/DEVA3/GNU-MAVERIK terminology and preserves the 3 and 14 December research records. RESEARCH ONLY; no installation, package qualification, device testing, benchmark, procurement or deployment claimed.
+
 ## XR and reflective spatial computing · 14 December 2026
 
 ## Portfolio ownership and authority · 21 December 2026
