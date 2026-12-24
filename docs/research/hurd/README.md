@@ -24,7 +24,7 @@ This directory records upstream activity and WARENA feasibility. It is not a for
 | Guix/Hurd | Integrated support exists; 32-bit and 64-bit target paths are documented | RESEARCH |
 | x86_64-gnu | Guix 1.5.0 includes 64-bit Hurd support; master has continuing target-specific fixes | RESEARCH |
 | ChildHurd | Guix provides a Shepherd-managed Hurd VM service on GNU/Linux | PRIMARY EXPERIMENT |
-| Package coverage | Published snapshot reports approximately 1.7% for i586-gnu and 0.9% for x86_64-gnu; these are historical figures, not a fresh measurement | NEEDS REFRESH |
+| Hurd package support | Historical guide reports 1.7% / 0.9%; measurement method must be verified. Not a fresh build/runtime result and not interchangeable with substitute coverage. | NEEDS RE-MEASUREMENT |
 | Desktop / X.Org | Do not assume the GNU/Hurd package set can provide WARENA's desktop target; Hurd running guide notes X.Org is unavailable in its Guix/Hurd snapshot | BLOCKED / INVESTIGATE |
 | Hardware | QEMU first; physical hardware compatibility is a separate qualification gate | NOT TESTED |
 
