@@ -53,12 +53,12 @@ This directory records upstream activity and WARENA feasibility. It is not a for
 - Label Guix `master`, topic branches, patch submissions and downstream forks separately.
 - A commit notification is evidence of a repository change, not proof that a target system boots or a package builds.
 - Package definition availability is not a successful build; successful build is not runtime validation; runtime validation is not deployment.
-- Refresh package coverage with `guix weather --system=i586-gnu` and `guix weather --system=x86_64-gnu` on a current Guix checkout. Record date, channel commit and output.
+- Use `guix weather --system=i586-gnu` and `guix weather --system=x86_64-gnu` only to record substitute availability for the configured servers. This is cache coverage, not a package build-success or runtime-compatibility metric. Record server URLs, date, channel commit and raw output. Measure definitions, builds and runtime tests separately.
 - Do not promote any WARENA component to PROTOTYPE or LIVE without reproducible test evidence and recovery notes.
 
 ## Immediate next steps
 
-1. Refresh `guix weather` for both GNU/Hurd systems on current Guix master.
+1. Capture substitute availability with `guix weather` for both GNU/Hurd systems, then design separate definition/build/runtime measurements; do not label weather output as general package coverage.
 2. Build and boot the official 64-bit Guix/Hurd QEMU image in a disposable GNU/Linux + Guix environment.
 3. Evaluate a ChildHurd service from a version-controlled `operating-system` definition; verify Shepherd lifecycle, VNC console, SSH access and ephemeral-state behaviour.
 4. Run a small package matrix: Guile, Shepherd, coreutils, grep, sed, findutils, tar, gzip, openssh, git, SQLite and selected WARENA dependencies. Mark unsupported packages explicitly.
