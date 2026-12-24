@@ -192,3 +192,48 @@ No performance numbers or device-compatibility claims are valid without this rec
 ---
 
 **Decision summary:** Keep the WARENA foundation portable and standards-led. Treat OpenUSD as an independent interoperability candidate; OpenXR/Monado as the native XR path to qualify; Blender as the content pipeline; and Godot/Bevy as competing application-engine candidates. Treat Omniverse, CloudXR and Isaac as optional NVIDIA-specific research and integration targets, not foundational dependencies. Preserve DEVA3/MAVERIK as historical architecture and source-recovery work.
+
+
+## 10. Current upstream delta — 24 December 2026
+
+This dated supplement adds post-14-December upstream evidence to the existing XR research record. It does not replace the 14 December compatibility matrix or imply WARENA device qualification.
+
+### 10.1 OpenXR 1.1.65 and spatial containers
+
+The Khronos OpenXR-Docs release and changelog identify specification 1.1.65 dated 16 October 2026. The release records additional ratified extensions for runtime-to-application swapchain-style data flow, multi-vendor spatial entities and a standardised permission string for detailed hand-tracking data. The 1.1.63 changelog (1 September 2026) records `XR_EXT_spatial_container` and `XR_EXT_spatial_container_self_rendering`, supporting bounded and immersive application containers, multiple simultaneous applications and runtime-controlled container placement. These are specification-level facts; runtime and device implementation must be checked independently.
+
+Sources: https://github.com/KhronosGroup/OpenXR-Docs/releases ; https://github.com/KhronosGroup/OpenXR-Docs/blob/main/CHANGELOG.Docs.md ; https://www.khronos.org/blog/openxr-spatial-containers
+
+### 10.2 Monado development state
+
+The Monado generated changelog identifies a vNEXT entry dated 22 December 2026. Notable changes include device-role reassignment through environment variables, improvements to hand-mask handling, and CMake support for building installable OpenXR runtime libraries from derived runtimes. This is development-branch evidence, not a stable release declaration, conformance result or WARENA build. The exact commit and target hardware must be pinned for any test.
+
+Source: https://monado.pages.freedesktop.org/monado/_c_h_a_n_g_e_l_o_g.html
+
+### 10.3 Runtime conformance boundary
+
+The Khronos runtime extension inventory lists Monado Desktop/Embedded Linux and distinguishes its extension list from the conformance note: only the Simulated Device on Monado Linux is identified as officially conformant in the reviewed inventory snapshot. A runtime's listed extension support does not certify every physical device/driver combination. Derived runtimes must follow the conformance process for their own devices.
+
+Source: https://github.khronos.org/OpenXR-Inventory/runtime_extension_support.html
+
+### 10.4 NVIDIA Kit and Isaac Sim
+
+The current NVIDIA Kit release notes identify Kit 110.4, dated October 2026, with point-cloud streaming, virtual-factory workflows, generative/CUDA meshing, video textures and USD/material improvements. Isaac Sim 6.3.0 release notes identify Kit SDK 110.4.2 and document Ubuntu 24.04/26.04 and Windows 11 x86-64 support; the same notes describe specific ARM64 support on NVIDIA DGX Spark. These facts do not establish Guix packaging, compatibility with WARENA hardware or licence suitability. Isaac Sim's assets and client components may have distinct terms.
+
+Sources: https://docs.omniverse.nvidia.com/dev-guide/latest/release-notes.html ; https://docs.isaacsim.omniverse.nvidia.com/latest/overview/release_notes.html
+
+### 10.5 Omniverse Spatial prerequisites
+
+The Omniverse Spatial documentation describes a server-rendered RTX/CloudXR path, with head and hand tracking returned from clients. Its documented requirements include an RTX 6000 Ada-class server or equivalent, substantial memory/storage, a wired server and high-bandwidth low-latency local network. These are product-specific requirements, not generic XR minimums. This reinforces the disposition of Spatial/CloudXR as an optional high-end streaming comparator rather than WARENA's local-first baseline.
+
+Source: https://docs.omniverse.nvidia.com/xr/omniverse-spatial-docs/index.html
+
+### 10.6 Godot renderer guidance
+
+The current Godot XR setup documentation recommends the Mobile renderer for desktop VR and standalone headsets such as Meta Quest 3, while noting that Forward+ is less optimised for XR in the documented workflow. Treat this as engine guidance to verify against the exact Godot version, target GPU and runtime; it is not a universal benchmark or a WARENA engine selection.
+
+Source: https://github.com/godotengine/godot-docs/blob/master/tutorials/xr/setting_up_xr.rst
+
+### 10.7 Programme-level consequence
+
+The new evidence strengthens the case for a layered, standards-led architecture but does not change the adoption status: OpenXR and Monado remain qualification candidates; OpenUSD and glTF remain complementary data formats; Omniverse/Isaac remain optional NVIDIA-specific comparators. The primary applied workload remains movement-centred spatial computing. Start with the non-headset, local-first Movement Record Workbench before any headset, cloud-streaming or participant-sensing experiment. See [WARENA-XR-01 master programme](WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md).
