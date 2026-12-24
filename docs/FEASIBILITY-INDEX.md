@@ -7,7 +7,10 @@
 | [FEASIBILITY-USSD-TALER-GNUNET-MOBILE-MONEY-2026-10-30.md](./FEASIBILITY-USSD-TALER-GNUNET-MOBILE-MONEY-2026-10-30.md) | USSD access, GNU Taler, GNUnet, M-Pesa/MM vs alternatives | RESEARCH | 2026-10-30 |
 | [DESKTOP-ARCHITECTURE.md](./DESKTOP-ARCHITECTURE.md) | Sway / dwl-guile / Gershwin / WMaker | RESEARCH / policy | 2026-10 |
 | [STACK-REGISTER.md](./STACK-REGISTER.md) | Stack evidence vocabulary | Active doc | 2026-10 |
-| [CAPABILITY-MAP.md](./CAPABILITY-MAP.md) | Commercial vs research boundaries | Active doc | 2026-10 |\n| [GNU/MAVERIK Historical Revival Feasibility Programme](./research/WARENA-MAVERIK-HISTORICAL-REVIVAL-FEASIBILITY-2026-12-24.md) | Historical GNU/MAVERIK 6.5 source recovery and compatibility revival | FEASIBILITY / PROTOTYPE SCAFFOLD; SOURCE RECOVERY PENDING | 2026-12-24 |\n| [GNU/MAVERIK Historical Source Audit Plan](./research/WARENA-MAVERIK-HISTORICAL-SOURCE-AUDIT-2026-12-24.md) | Provenance, signatures, source inventory, licensing and dependencies | PLAN | 2026-12-24 |\n| [GNU/MAVERIK Historical Validation Plan](./research/WARENA-MAVERIK-HISTORICAL-VALIDATION-PLAN-2026-12-24.md) | Isolated build/runtime validation and test matrix | PLAN | 2026-12-24 |
+| [CAPABILITY-MAP.md](./CAPABILITY-MAP.md) | Commercial vs research boundaries | Active doc | 2026-10 |
+| [GNU/MAVERIK Historical Revival Feasibility Programme](./research/WARENA-MAVERIK-HISTORICAL-REVIVAL-FEASIBILITY-2026-12-24.md) | Historical GNU/MAVERIK 6.5 source recovery and compatibility revival | FEASIBILITY / PROTOTYPE SCAFFOLD; SOURCE RECOVERY PENDING | 2026-12-24 |
+| [GNU/MAVERIK Historical Source Audit Plan](./research/WARENA-MAVERIK-HISTORICAL-SOURCE-AUDIT-2026-12-24.md) | Provenance, signatures, source inventory, licensing and dependencies | PLAN | 2026-12-24 |
+| [GNU/MAVERIK Historical Validation Plan](./research/WARENA-MAVERIK-HISTORICAL-VALIDATION-PLAN-2026-12-24.md) | Isolated build/runtime validation and test matrix | PLAN | 2026-12-24 |
 
 Entries are linked only when the referenced file exists at this index location on this branch. Add the RDE and WM-NG studies here after their canonical paths are verified.
 
