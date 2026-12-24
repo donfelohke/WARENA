@@ -48,6 +48,11 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 
 ### Sovereign and community infrastructure
 
+### African digital sovereignty research programme
+
+- [WARP-000 — African Digital Sovereignty Programme](docs/research/WARP-000-AFRICAN-DIGITAL-SOVEREIGNTY-PROGRAMME-CHARTER-AND-REGISTER-2026-12-24.md) — programme charter and work-package register for community connectivity, decentralised networking, community economic coordination, regulated payments, Kenyan regulatory research and market feasibility. Research only; no financial service or network deployment.
+- The programme's specialist research records are indexed in [docs/README.md](docs/README.md).
+
 - [Sovereign Computing & Community Infrastructure — Feasibility and Institutional Design Study](docs/WARENA-SOVEREIGN-COMPUTING-AND-COMMUNITY-INFRASTRUCTURE-FEASIBILITY-AND-INSTITUTIONAL-DESIGN-STUDY-2026-11-29.md) — technical, economic, regulatory and institutional research. It is a feasibility study, not an established cooperative or deployed service.
 
 ### Freedom in machine learning
