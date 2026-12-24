@@ -278,3 +278,17 @@ PR [#107 — PAPSS, GNU Taler, GNUnet and XR evidence updates](https://github.co
 - This roadmap does not validate #107's evidence or claim an XR runtime/device/payment integration.
 
 The active WARENA queue now includes #98–#107. #105 remains a proposed integration roadmap; its own merge is not a prerequisite for reviewing specialist evidence.
+
+
+## 13. Subsequent WARENA engineering-practice reference · 24 December 2026
+
+PR [#108 — GNU engineering and maintainer standards](https://github.com/donfelohke/WARENA/pull/108) adds a reference map for GNU Coding Standards and maintainer guidance, with selective adoption boundaries.
+
+- Treat GNU Coding Standards as an upstream reference for GNU-oriented work, not a universal policy imposed on every dependency or project.
+- Preserve project-specific standards and maintainer instructions for Guix, GCC, Debian and other upstreams.
+- Use REUSE/SPDX and supply-chain references as complementary rights/provenance controls, not substitutes for source review, security assurance or project policy.
+- The official GNU Coding Standards PDF currently surfaced in this review reports a last update of 5 July 2025; check the live GNU source before applying a specific rule. The document itself instructs readers to obtain the current version directly from GNU.
+- Cross-link the FELOH Free Culture/LibreSource map without merging software licensing and cultural-work rights into one policy.
+
+The active WARENA research/documentation queue observed on 24 December 2026 includes PRs #98–108. This is a point-in-time open-PR inventory, not an approval or merge order. #107 now requires a specific PAPSS settlement-model reconciliation: PAPSS's public pages describe SSA-1 and SSA-3 models with T+1, while its How It Works page describes an 11:00 UTC central-bank net-settlement cycle and a hard-currency instruction to Afreximbank. The discrepancy must remain explicit until current rules and Kenya corridor procedures resolve it.
+
