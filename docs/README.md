@@ -29,6 +29,10 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [XR, Spatial Computing and Reflective Spatial Interface Research Update](research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — reconciles current OpenXR, Monado, WebXR, Godot, Bevy, Blender, Vulkan, glTF, OpenUSD and GNU/MAVERIK evidence; defines RSI as a proposed device abstraction and records GNU/Linux/Guix qualification gaps. RESEARCH / NO BUILD, DEVICE QUALIFICATION OR DEPLOYMENT CLAIM.
 
+## African digital sovereignty, GNUnet and GNU Taler · 24 December 2026
+
+- [African Digital Sovereignty: GNUnet, GNU Taler and Alternatives](research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md) — extends the 12 December networking/payment baseline with GNUnet 0.29 maturity correction, function-level alternatives, GNU Taler versus African payment rails, Sarafu and iNethi case studies, Kenya CA/CBK regulatory gates, layered reference architecture, synthetic-data prototype phases, TAM/SAM/SOM methodology and evidence register. RESEARCH ONLY; no adoption, live value issuance, payment service or deployment claimed.
+
 ## Open AI, networking and payment systems · 12 December 2026
 - [Open AI, Decentralised Networking and Digital Payment Systems Research](research/WARENA-OPEN-AI-NETWORK-AND-PAYMENT-SYSTEMS-RESEARCH-2026-12-12.md) — full-system AI freedom, component-level licensing, local-first qualification, GNUnet and adjacent network categories, and GNU Taler/payment-model comparisons. RESEARCH / NOT ADOPTED.
 
