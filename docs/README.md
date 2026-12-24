@@ -251,3 +251,39 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 
 - [GNU Software Engineering and Maintainer Practice — Reference Map](research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) — maps GNU Coding Standards, GNU maintainer guidance, Guix, GCC, Debian, REUSE, SPDX, OpenChain and OpenSSF to existing WARENA engineering controls. RESEARCH / ADOPT BY REFERENCE; no new universal coding standard and no compliance claim.
 - Shared rights and cultural-practice context: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
+
+
+## Research integration from current main · 24 December 2026
+
+### Governance and capability architecture
+- [WARENA-00 — First-Principles Charter](WARENA-00-FIRST-PRINCIPLES-CHARTER-2026-12-24.md) — proposed charter; adoption pending.
+- [WARENA-01 — Requirements and Capability Model](WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md) — initial workload-led requirements framework.
+- [WARENA Documentation Reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — proposed document authority and maturity model.
+- [WARENA-02 — Existing Systems and Upstream Audit](WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md) — research audit; no workstation qualification claimed.
+
+### Upstream and portfolio coordination
+- [Upstream Developments Review](research/WARENA-UPSTREAM-DEVELOPMENTS-REVIEW-2026-12-24.md) — Guix, Guile, Hurd and GNUnet evidence with release/version caveats.
+- [Upstream Status and Qualification Notes](research/WARENA-UPSTREAM-STATUS-AND-QUALIFICATION-NOTES-2026-12-24.md) — current source observations and required evidence gates.
+- [WARENA Portfolio Roadmap and PR Reconciliation](WARENA-PORTFOLIO-ROADMAP-AND-PR-RECONCILIATION-2026-12-24.md) — dependency ordering and specialist ownership; roadmap only.
+
+### GNU/MAVERIK historical revival
+- [Historical Revival Feasibility Programme](research/WARENA-MAVERIK-HISTORICAL-REVIVAL-FEASIBILITY-2026-12-24.md).
+- [Historical Architecture Notes](research/WARENA-MAVERIK-HISTORICAL-ARCHITECTURE-NOTES-2026-12-24.md).
+- [Historical Source Audit Plan](research/WARENA-MAVERIK-HISTORICAL-SOURCE-AUDIT-2026-12-24.md).
+- [Historical Validation Plan](research/WARENA-MAVERIK-HISTORICAL-VALIDATION-PLAN-2026-12-24.md).
+- [Read-only source-audit prototype](../prototypes/maverik-historical/README.md) — synthetic fixtures only; original source archive remains unauthenticated and unbuilt.
+
+### XR and spatial computing
+- [WARENA-XR-01 — Extended Reality and Spatial Computing Master Programme](research/WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md) — master research programme; no device qualification claimed.
+
+### African digital sovereignty and community infrastructure
+- [WARP-000 — Programme Charter and Register](research/WARP-000-AFRICAN-DIGITAL-SOVEREIGNTY-PROGRAMME-CHARTER-AND-REGISTER-2026-12-24.md).
+- [African Digital Sovereignty: GNUnet, Taler and Alternatives](research/WARENA-AFRICAN-DIGITAL-SOVEREIGNTY-GNUNET-TALER-AND-ALTERNATIVES-2026-12-24.md).
+- [WARP-002 — Network Qualification Lab Plan](research/WARP-002-NETWORK-QUALIFICATION-LAB-PLAN-2026-12-24.md).
+- [WARP-003 — Digital Money and Community Economy Comparative Study](research/WARP-003-DIGITAL-MONEY-AND-COMMUNITY-ECONOMY-COMPARATIVE-STUDY-2026-12-24.md).
+- [WARP-004/005 — African Case Studies, Fieldwork and Community Networks](research/WARP-004-005-AFRICAN-CASE-STUDIES-FIELDWORK-AND-COMMUNITY-NETWORKS-2026-12-24.md).
+- [WARP-006 — Local-First Community Infrastructure Architecture and Synthetic Lab](research/WARP-006-LOCAL-FIRST-COMMUNITY-INFRASTRUCTURE-REFERENCE-ARCHITECTURE-AND-SYNTHETIC-LAB-2026-12-24.md).
+- [WARP-007/008 — Kenya Regulatory, Market and Economic Feasibility](research/WARP-007-008-KENYA-REGULATORY-MARKET-AND-ECONOMIC-FEASIBILITY-2026-12-24.md).
+- [WARP-009 — African Monetary Sovereignty and Digital Political Economy](research/WARP-009-AFRICAN-MONETARY-SOVEREIGNTY-PAPSS-BRICS-PETRODOLLAR-AND-TECHNOFEUDALISM-2026-12-24.md).
+
+These records are research and programme specifications. They do not authorise payment services, network deployments, device procurement, participant data collection or adoption of proposed governance text. Specialist ownership and evidence maturity remain explicit.
