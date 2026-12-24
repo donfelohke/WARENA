@@ -132,3 +132,8 @@ See [WARENA systems and infrastructure update](ECOSYSTEM-UPDATE-2026-11-22.md) f
 ## Portfolio technology programme · 6 December 2026
 - [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — candidate categories, decisions, upstream checks and staged qualification for the desktop and packaging stack. Research only.
 - [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capability map and portfolio-wide adoption gates.
+
+## Existing systems and upstream audit · 24 December 2026
+
+- [WARENA-02 — Existing Systems and Upstream Audit](WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md) — cross-check of repository architecture, technology candidates, upstream status observations, integration dependencies and next qualification gates. Desk research; no implementation evidence implied.
+
