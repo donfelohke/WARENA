@@ -43,6 +43,8 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 ## Engineering and research programmes
 
 - [WARENA Technology Qualification Matrix](docs/WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — workload-based comparison, alternatives and qualification gates; research framework only.
+- [Comparative Technology Research and Benchmarking Framework](docs/research/COMPARATIVE-TECHNOLOGY-RESEARCH-AND-BENCHMARKING-FRAMEWORK-2026-12-24.md) — evidence classes, fair benchmark protocol, toolchain candidates and priority comparisons; no benchmark results claimed.
+- [Secure Software Supply Chains: GNU Guix Channel Authentication](docs/research/GUIX-SECURE-SOFTWARE-SUPPLY-CHAIN-COURTES-2023-REVIEW.md) — source authorization, channel trust roots, rollback/freshness limits and build-provenance boundaries; WARENA baseline authentication remains unverified.
 
 ### WARENA COMPUTE
 

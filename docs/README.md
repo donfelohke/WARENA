@@ -74,9 +74,14 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## Software-defined and embedded systems
 - [Software-Defined Vehicles & Software-Defined Everything research dossier (2026-12-02)](research/WARENA-SOFTWARE-DEFINED-VEHICLE-AND-SDX-RESEARCH-DOSSIER-2026-12-02.md) — source-backed comparison of AGL SoDeV, Red Hat In-Vehicle OS, Eclipse S-CORE and Zephyr, with explicit functional-safety and WARENA reuse boundaries.
 
+## Secure software supply chain · 24 December 2026
+
+- [Secure Software Supply Chains: GNU Guix Channel Authentication](research/GUIX-SECURE-SOFTWARE-SUPPLY-CHAIN-COURTES-2023-REVIEW.md) — review of Courtès (2023), Guix channel introductions and `.guix-authorizations`, anti-rollback limits, key lifecycle, source freshness, build provenance, substitute trust and reproducibility. SOURCE REVIEW / WARENA AUTHENTICATION NOT VERIFIED.
+
 ## Technology qualification and decision support
 
 - [WARENA Technology Qualification Matrix](WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — pursuit-based technology choices, alternatives, qualification rubric and dependency-ordered execution gates. RESEARCH / NOT AN ADOPTION OR DEPLOYMENT RECORD.
+- [WARENA Comparative Technology Research and Benchmarking Framework](research/COMPARATIVE-TECHNOLOGY-RESEARCH-AND-BENCHMARKING-FRAMEWORK-2026-12-24.md) — comparison method, benchmark controls, toolchain candidates, priority studies and evidence schema. METHOD / NO BENCHMARKS EXECUTED.
 
 ## GNUstep and Gershwin qualification
 

@@ -151,7 +151,7 @@ Do not run builds for every package × target as the first step. First discover 
 | WGRP-06 — Plan 9 and 9P interoperability | P1 | Existing implementations, clients, servers and integration | Reuse and interoperability report |
 | WGRP-07 — GNU Hurd research | P1 | i586-gnu, x86_64-gnu, services, package/runtime limits | Evidence-based Hurd feasibility record |
 | WGRP-08 — 64-bit Hurd laboratory | P2 / experimental | QEMU, ChildHurd, boot, networking, persistence | Repeatable isolated experiment |
-| WGRP-09 — Security and decentralised networking | P2 | Threat model, network services and trust boundaries | Reviewed architecture and tests |
+| WGRP-09 — Security and decentralised networking | P0/P2 | P0: source authenticity, channel authorization, key lifecycle and supply-chain provenance; P2: network services and decentralised trust boundaries | Authenticated Guix baseline and reviewed security architecture |
 | WGRP-10 — Nix interoperability | P2 | Nix/Nixpkgs/NixOS comparison and artefact boundaries | Explicit interoperability decision |
 | WGRP-11 — WARENA Guix channel | P2 | Only missing, justified packages/services | Separate channel with tests and provenance |
 | WGRP-12 — WARENA integration and deployment | P2 | Workload-specific configuration and operational gates | Approved, reproducible deployment record |
@@ -224,3 +224,23 @@ The starter script is a collection scaffold, not an executed inventory. The cand
 ---
 
 **Governing rule:** Reuse upstream. Package what is missing. Test what is experimental. Keep the system reproducible.
+
+
+## 13. Secure source supply chain — mandatory WGRP-01 gate
+
+The review [Secure Software Supply Chains: GNU Guix Channel Authentication](GUIX-SECURE-SOFTWARE-SUPPLY-CHAIN-COURTES-2023-REVIEW.md) examines Courtès (2023) and cross-checks the current online Guix manual. It establishes the distinction between source authorization, freshness, build provenance, substitute trust, reproducibility and deployment authorization.
+
+**Mandatory rule:** WGRP-01 is not complete merely because the candidate commit exists, a Git signature verifies, or a mirror serves the repository. The selected source history must authenticate from an independently verified channel introduction, and the canonical upstream/freshness relationship must be recorded.
+
+Required evidence before accepting the baseline:
+
+- canonical upstream commit and object ID independently resolved;
+- trusted channel introduction, introductory commit and OpenPGP fingerprint independently sourced and verified;
+- Guix channel history authentication output, without bypassing checks;
+- exact Guix/Git versions, channel description, key material provenance and timestamp;
+- mirror/canonical-head freshness assessment;
+- reproducible record of the authenticated revision.
+
+The paper's historical performance results are not WARENA measurements. The paper's SHA-1 discussion is not a current assessment of WARENA's Git object format. GitHub's December 2026 SHA-256 repository preview is a separate ecosystem development; do not infer that this existing repository has changed hash format.
+
+**Current status remains unchanged:** direct Codeberg pin/authentication verification is NOT RUN; channel introduction authenticity is NOT VERIFIED; the WARENA baseline remains provisional. This section adds a qualification requirement; it does not claim that the gate has passed.
