@@ -1,5 +1,9 @@
 # WARENA Documentation Index
 
+## Upstream developments review · 24 December 2026
+
+- [WARENA Upstream Developments Review — 24 December 2026](research/WARENA-UPSTREAM-DEVELOPMENTS-REVIEW-2026-12-24.md) — current-source reconciliation for GNU Guix 1.6.0 release preparation and source pin, GNU Guile 3.0.12, GNU Hurd AArch64/9P/Rust/Rump work, and GNUnet 0.29 maturity. Research only; no adoption, build, installation or deployment is claimed.
+
 ## GNU Guix research and engineering programme · 24 December 2026
 
 - [WGRP-001 — GNU Guix Baseline, Package Inventory and Platform Qualification](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — programme specification for the pinned Guix baseline, package/service/module inventory, target evidence, reproducibility, and staged Hurd laboratory. Candidate pin and inventory remain unverified; no build or deployment is claimed.
