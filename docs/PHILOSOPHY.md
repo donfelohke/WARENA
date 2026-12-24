@@ -46,3 +46,8 @@ This document must be read subject to the current [WARENA Technology Constitutio
 **NAKEBUSEN · WARENA POWERED** is the current public enterprise lockup. NAKEBUSEN remains the primary customer-facing enterprise and only transaction interface. WARENA remains the distinct GRIT / CAPABILITY practice; the endorsement identifies its technical contribution without making WARENA a parent, subsidiary or separate checkout brand. **GENJE ZA WARENA** remains an authored creative relationship; GENJE is an independent creative practice.
 
 See the [canonical NAKEBUSEN × WARENA Brand Platform](https://github.com/donfelohke/feloh-corpus/blob/main/docs/NAKEBUSEN-WARENA-BRAND-PLATFORM-2026-11-24.md).
+
+## First-principles relationship · 24 December 2026
+
+This philosophy note records the practice's orientation. The proposed [WARENA-00 First-Principles Charter](WARENA-00-FIRST-PRINCIPLES-CHARTER-2026-12-24.md) expands the principles into a system model and decision rules but is not yet adopted. The [Technology Constitution](TECHNOLOGY-CONSTITUTION-2026-11-17.md) remains binding. See [documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) for precedence and status rules.
+
