@@ -64,7 +64,7 @@ The metadata-only helper:
 - flags absolute or parent-traversal member paths;
 - reports top-level names, extension counts, selected documentation/build files and largest members.
 
-The helper was syntax-checked and run against a synthetic tar.gz fixture containing a README and COPYING. The fixture run returned a valid JSON report and identified the expected files. This is a narrow helper smoke test, not a security certification or a MAVERIK test.
+The helper was syntax-checked and run against a synthetic tar.gz fixture containing a README and COPYING; it returned a valid JSON report and identified the expected files. A second synthetic fixture containing a parent-traversal member was flagged and returned exit status 1. These are narrow helper tests, not a security certification or a MAVERIK test.
 
 Known helper limitations:
 - it does not verify signatures;
