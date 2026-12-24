@@ -47,3 +47,7 @@ For each tested artifact record: repository and commit SHA; upstream revision; t
 ## Policy boundary
 
 Remain libre-first, local-first and interoperable. Reuse mature upstream work and honour its creators. Avoid cloud lock-in, telemetry, DRM and unnecessary web runtimes. Document justified exceptions rather than treating preferences as undocumented assumptions.
+
+## Cross-document control · 24 December 2026
+
+Apply the [repository-wide documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) when reviewing claims across research, architecture, qualification plans and runbooks. A documentation check validates document structure or links only; it does not qualify a package, host, service, recovery path or deployment. Preserve the exact evidence level and date for every claim.
