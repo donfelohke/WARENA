@@ -208,9 +208,33 @@ Capture / observation
 
 BVH, C3D, FBX, glTF animation, USD Skel, MotionBuilder/FBX interchange, OpenSim-compatible motion data, biomechanics formats, video with timecode, and native Labanotation digital representations. Each must be evaluated for semantics, licensing, documentation, round-trip fidelity and long-term readability. Do not infer that a file format carries Laban semantics simply because it stores joints or animation.
 
-### Microsoft tools and research leads
+### Microsoft Research LabanotationSuite — concrete comparator
 
-Investigate Microsoft Research's historical and current work on body tracking, Kinect SDK/Azure Kinect, motion capture, HoloLens/Mixed Reality tooling and annotation interfaces. Treat retired SDKs, cloud services, proprietary datasets and current product names separately. A Microsoft tool is a comparator or possible capture source, not the assumed foundation. The programme must identify the exact product, version, support lifecycle, licence, hardware requirement, export format and offline capability before inclusion.
+The Microsoft Research / Applied Robotics Research Library repository [microsoft/LabanotationSuite](https://github.com/microsoft/LabanotationSuite) is a concrete, inspectable reference rather than a general-purpose dance-notation platform. Its README describes a robot-gesture authoring pipeline associated with Baumert et al., *Describing Upper-Body Motions Based on Labanotation for Learning-from-Observation Robots* (International Journal of Computer Vision, 2018; DOI: https://doi.org/10.1007/s11263-018-1123-1).
+
+The repository documents four principal elements:
+
+| Component | Documented function | Architectural implication |
+|---|---|---|
+| KinectReader | Windows capture application; Kinect sensor input; exports human stick-figure joint positions as CSV and can capture synchronised RGB video/audio | A legacy sensor-specific capture adapter, not a neutral movement-data standard |
+| KinectCaptureEditor | Timeline editing of joint-position CSV alongside optional video/audio | Useful precedent for time-aligned multimodal review and human correction |
+| LabanEditor | Python application that extracts candidate keyframes from Kinect joint CSV, permits GUI selection/editing, and exports gesture JSON plus PNG diagrams | Semi-automated transcription aid; algorithmic keyframes must remain editable hypotheses, not authoritative notation |
+| MSRAbot simulation | Browser-hosted JavaScript model that renders JSON gesture files for a humanoid robot | A robotics demonstration/output target, not a required WARENA runtime |
+
+**Critical scope limit:** Microsoft's own FAQ says the capture workflow addresses only the upper human torso. Its published manual documents Windows 10 64-bit, Kinect Sensor v2, Kinect SDK v2.0+, OpenCV 3.4.3 and Visual C++ runtime dependencies. The toolchain is therefore a historically useful, hardware- and platform-constrained reference; it is not evidence of full-body capture, current hardware availability, Linux/Guix compatibility, current maintenance, or suitability for documenting dance as a whole.
+
+**Disposition:** reuse the research questions and inspect the source, data model, keyframe extraction and editorial workflow. Do not adopt the Windows/Kinect stack as the foundation. Before any adaptation, audit the repository's MIT licence and file-level third-party notices, pin a commit, reproduce the documented environment in isolation, inspect CSV/JSON semantics, and test export fidelity. Preserve the distinction between observed joint coordinates, inferred keyframes, human-authored Labanotation, LMA interpretation and choreographic meaning.
+
+Sources:
+- Microsoft repository and README: https://github.com/microsoft/LabanotationSuite
+- Microsoft project documentation: https://microsoft.github.io/LabanotationSuite/
+- KinectReader manual and tested environment: https://microsoft.github.io/LabanotationSuite/GestureAuthoringTools/KinectReader/
+- MSRAbot simulation description: https://microsoft.github.io/LabanotationSuite/MSRAbotSimulation/
+- Baumert et al. (2018): https://doi.org/10.1007/s11263-018-1123-1
+
+### Wider Microsoft ecosystem — separate product families
+
+Continue investigating Kinect SDK v2, Azure Kinect DK, Azure Kinect Sensor SDK, HoloLens/Mixed Reality and newer body-tracking APIs as separate products with distinct lifecycle, hardware, platform and licence constraints. Do not treat Azure Kinect as a drop-in successor to Kinect v2, nor infer support from a Microsoft brand association. Record exact model/version, end-of-support status, driver availability, SDK licence, capture schema, offline behaviour and exportability before considering a connector.
 
 ## 8. IKAI — Reflective Spatial Interface
 
