@@ -35,6 +35,11 @@ WARENA is the FELOH systems-engineering and infrastructure practice. It research
 
 The Technology Constitution is authoritative for detailed policy and exceptions. Browser technologies and JavaScript are not assumed as the systems substrate; any application-runtime decision must be explicit, bounded and justified. Static documentation and publication are separate from application architecture.
 
+## Movement + Compute
+
+- [Movement + Compute research atlas](docs/research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) — foundations, disciplines, notation, movement data, African Movement Computing, governance and research workstreams.
+- [KineKit toolkit architecture](docs/research/WARENA-KINEKIT-TOOLKIT-AND-WORKBENCH-ARCHITECTURE-2026-12-24.md) — proposed local-first research workbench and staged technical specification. Working title only; no implementation claimed.
+
 ## Engineering and research programmes
 
 - [WARENA Technology Qualification Matrix](docs/WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — workload-based comparison, alternatives and qualification gates; research framework only.
