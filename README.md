@@ -42,6 +42,18 @@ The Technology Constitution is authoritative for detailed policy and exceptions.
 
 ## Engineering and research programmes
 
+### Current programme records · 24 December 2026
+
+- [WARENA-00 — First-Principles Charter](docs/WARENA-00-FIRST-PRINCIPLES-CHARTER-2026-12-24.md) — proposed; adoption pending.
+- [WARENA-01 — Requirements and Capability Model](docs/WARENA-01-REQUIREMENTS-AND-CAPABILITY-MODEL-2026-12-24.md) — initial workload-led framework.
+- [WARENA-02 — Existing Systems and Upstream Audit](docs/WARENA-02-EXISTING-SYSTEMS-AND-UPSTREAM-AUDIT-2026-12-24.md) — desk research; no host qualification claimed.
+- [WARENA-XR-01 — Extended Reality and Spatial Computing](docs/research/WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md) — master research programme; no device qualification claimed.
+- [African Digital Sovereignty Programme](docs/research/WARP-000-AFRICAN-DIGITAL-SOVEREIGNTY-PROGRAMME-CHARTER-AND-REGISTER-2026-12-24.md) — community connectivity, decentralised networking, payment-system research and Kenyan regulatory gates; research only.
+- [GNU/MAVERIK Historical Revival](docs/research/WARENA-MAVERIK-HISTORICAL-REVIVAL-FEASIBILITY-2026-12-24.md) — source recovery and isolated validation plan; original source remains unauthenticated and unbuilt.
+
+The complete record and specialist links are in the [documentation index](docs/README.md). Proposed governance, research and feasibility records are not implementation or deployment claims.
+
+
 - [WARENA Technology Qualification Matrix](docs/WARENA-TECHNOLOGY-QUALIFICATION-MATRIX-2026-12-06.md) — workload-based comparison, alternatives and qualification gates; research framework only.
 - [Comparative Technology Research and Benchmarking Framework](docs/research/COMPARATIVE-TECHNOLOGY-RESEARCH-AND-BENCHMARKING-FRAMEWORK-2026-12-24.md) — evidence classes, fair benchmark protocol, toolchain candidates and priority comparisons; no benchmark results claimed.
 - [Secure Software Supply Chains: GNU Guix Channel Authentication](docs/research/GUIX-SECURE-SOFTWARE-SUPPLY-CHAIN-COURTES-2023-REVIEW.md) — source authorization, channel trust roots, rollback/freshness limits and build-provenance boundaries; WARENA baseline authentication remains unverified.
