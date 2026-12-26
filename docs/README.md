@@ -274,6 +274,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Historical Source Audit Plan](research/WARENA-MAVERIK-HISTORICAL-SOURCE-AUDIT-2026-12-24.md).
 - [Historical Validation Plan](research/WARENA-MAVERIK-HISTORICAL-VALIDATION-PLAN-2026-12-24.md).
 - [Read-only source-audit prototype](../prototypes/maverik-historical/README.md) — synthetic fixtures only; original source archive remains unauthenticated and unbuilt.
+- [GNU/MAVERIK Archive Metadata Auditor — Engineering Case Study](case-studies/MAVERIK-ARCHIVE-METADATA-AUDITOR-CASE-STUDY-2026-12-26.md) — problem, constraints, design, implementation, synthetic-fixture verification and limitations; no original archive authenticated or executed.
 
 ### XR and spatial computing
 - [WARENA-XR-01 — Extended Reality and Spatial Computing Master Programme](research/WARENA-XR-01-EXTENDED-REALITY-AND-SPATIAL-COMPUTING-MASTER-PROGRAMME-2026-12-24.md) — master research programme; no device qualification claimed.
