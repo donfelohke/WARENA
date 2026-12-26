@@ -20,6 +20,16 @@ Exit status:
 
 The helper does not verify detached signatures, scan malicious payloads, validate link targets, extract files, or prove that an archive is safe. It is not a replacement for GnuPG verification or a safe extraction policy.
 
+## Regression tests
+
+The standard-library suite in `tests/test_maverik_source_audit.py` exercises safe archive inventory, SHA-256 reporting, symlink and hard-link metadata, parent-traversal detection, structured parse errors and JSON file output.
+
+Run from the repository root:
+
+    python3 -m unittest discover -s tests -v
+
+The suite uses synthetic archives. It does not validate or execute an original GNU/MAVERIK source archive.
+
 ## Current verification
 
 - Python syntax check: PASS.
