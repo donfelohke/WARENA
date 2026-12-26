@@ -303,3 +303,58 @@ WARENA PR [#108 — GNU engineering and maintainer standards](https://github.com
 - Remove #108 from the open WARENA review queue. The remaining open WARENA PR inventory observed at this review is #98–107, with mergeability and draft states varying.
 - The active portfolio roadmap PR #105 remains a proposal and should retain this merge as a completed dependency, not an open item.
 
+
+
+## Execution addendum — 27 December 2026
+
+**Purpose:** reconcile the historical 24 December roadmap against the subsequent GitHub integration record. This addendum does not alter the original point-in-time assessment or imply that proposed policies have been ratified.
+
+### Integrated work
+
+The following WARENA PRs are recorded as merged:
+
+| PR | Contribution | Integration result |
+|---|---|---|
+| #99 | Comparative technology research and benchmarking framework | Merged 24 Dec |
+| #107 | PAPSS, GNU Taler, GNUnet and XR research updates | Merged 24 Dec |
+| #111 | Current-mainline integration of research programmes, WARENA-00/01/02, documentation reconciliation, upstream research, MAVERIK and WARP programme records | Merged 24 Dec |
+| #112 | Guix, PAPSS and OpenXR upstream evidence refresh | Merged 24 Dec |
+| #115 | Pinned GitHub Actions and automated dependency updates | Merged 26 Dec |
+| #117 | Regression coverage for the MAVERIK archive metadata auditor | Merged 26 Dec |
+| #118 | First verified WARENA implementation case study | Merged 26 Dec |
+| #119 | Documentation-index cleanup | Merged 26 Dec |
+| #120 | Link to the canonical FELOH master architecture baseline | Merged 26 Dec |
+
+### Superseded or closed work
+
+- PRs #98, #100, #101, #103, #104 and #106 were closed as superseded after their unique content was ported to current-mainline PR #111. The old branches were not force-pushed or rewritten.
+- PR #110 was closed as superseded by #111; its current-source findings were integrated through the replacement sequence.
+- PR #114 was superseded by #119, which removed the empty documentation-index heading.
+- PR #116 was superseded by #117, which integrated the regression tests.
+- PR #102's evidence-led pull-request template is present at `.github/PULL_REQUEST_TEMPLATE.md` on current `main`; this addendum records the file's presence but does not infer that PR #102 itself merged.
+
+### Current engineering maturity
+
+The repository's documented executable baseline remains the read-only GNU/MAVERIK archive metadata auditor with synthetic-fixture regression tests. This is a bounded implementation and case study, not a revived or qualified GNU/MAVERIK system.
+
+The following remain distinct, unverified or gated:
+- authenticated acquisition, licence review and safe recovery of original GNU/MAVERIK source archives;
+- exact workstation SKU and hardware inventory;
+- authenticated Guix channel pin, package inventory and clean reproducible build;
+- host installation, hardware/device compatibility and workload qualification;
+- backup restoration, rollback and disaster-recovery tests;
+- live network, spatial, XR, payment or community-infrastructure deployment;
+- field validation, procurement and external adoption.
+
+A documentation workflow passing does not establish a package build, host deployment, hardware compatibility, service operation or successful recovery.
+
+### Portfolio control
+
+- WARENA remains the engineering and infrastructure practice.
+- The FELOH Corpus remains the shared identity, governance and evidence register.
+- IKAI owns reflective-computing and participant-authority requirements.
+- GENJE owns creative, movement and embodied-practice intent.
+- NAKEBUSEN remains the sole commercial transaction interface: **ONLY NAKEBUSEN TRANSACTS**.
+- WARENA-00 remains a proposed charter unless separately adopted through the proper authority; the existing Technology Constitution remains the controlling policy where the proposal has not been adopted.
+
+**Change record:** This addendum reconciles the PR integration state as observed on 27 December 2026. It does not certify all upstream research as current or all planned engineering as complete.
