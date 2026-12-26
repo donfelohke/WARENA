@@ -6,7 +6,7 @@
 
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
 
-WARENA is the FELOH systems-engineering and infrastructure practice. It researches, builds and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable.
+WARENA is the FELOH systems-engineering and infrastructure practice. It researches and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable. Its current executable demonstration is a read-only GNU/MAVERIK archive metadata auditor; broader systems builds, host qualification and deployment remain separately gated work.
 
 **Commercial interface: NAKEBUSEN.** WARENA is not a separate commercial checkout. **ONLY NAKEBUSEN TRANSACTS.** Where customer-facing work is offered, its commercial scope and transactions belong to [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN).
 
@@ -34,6 +34,20 @@ WARENA is the FELOH systems-engineering and infrastructure practice. It research
 7. **Honest maturity:** distinguish research, proposal, prototype, implementation, validation and deployment.
 
 The Technology Constitution is authoritative for detailed policy and exceptions. Browser technologies and JavaScript are not assumed as the systems substrate; any application-runtime decision must be explicit, bounded and justified. Static documentation and publication are separate from application architecture.
+
+## Verified implementation
+
+### GNU/MAVERIK archive metadata auditor
+
+**Status: IMPLEMENTED · READ-ONLY TOOL · SYNTHETIC-FIXTURE TESTS PASS.**
+
+The [MAVERIK archive metadata auditor](prototypes/maverik-historical/tools/maverik-source-audit.py) uses the Python standard library to hash a gzip-compressed tar archive and inventory member metadata without extracting or executing archive contents. It reports member types, paths, sizes, extensions, selected documentation paths, links and path-traversal flags as JSON.
+
+- [Regression tests](tests/test_maverik_source_audit.py) use synthetic archives; they cover inventory and SHA-256 reporting, link metadata, parent-traversal detection, malformed archives and JSON file output.
+- [Engineering case study](docs/case-studies/MAVERIK-ARCHIVE-METADATA-AUDITOR-CASE-STUDY-2026-12-26.md) records the problem, constraints, implementation, verification and limitations.
+- The tool does **not** verify signatures, scan payloads for malware, validate link targets, extract files or prove an archive safe. No original GNU/MAVERIK source archive has been authenticated, extracted, built or executed by this tool.
+
+Run the tool and its tests using the instructions in the linked case study. This small utility is an inspectable implementation example, not evidence of a revived MAVERIK system or a qualified WARENA platform.
 
 ## Movement + Compute
 
