@@ -16,14 +16,11 @@
 - [WGRP-003 — GNU Guix Semantic Inventory Architecture](research/WGRP-003-GUIX-SEMANTIC-INVENTORY-ARCHITECTURE.md) — static source discovery plus controlled Guile semantic introspection; package bindings, object identity, System/Home service discovery and exception accounting. IMPLEMENTATION PENDING.
 - [WGRP-004 — GNU Guix Package and Service Inventory Schema](research/WGRP-004-GUIX-PACKAGE-SERVICE-INVENTORY-SCHEMA.md) — normalized provenance-preserving model for package/service objects, relationships, derivations, qualification and substitutes. IMPLEMENTATION PENDING.
 
-## Public copy and presentation · 23 December 2026
+## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; proposed; non-binding until separately ratified.
-- [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — canonical audience hierarchy, page structure, conversion logic and presentation acceptance criteria.
-- [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — proposed guidance for reader-intent documentation, reproducible examples, evidence provenance and case-study records; proposed; non-binding until separately ratified.
-
-
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/docs/communication-design-doctrine-2026-12-27/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [WARENA Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to this repository's purpose, audiences, evidence, local constraints and acceptance checks.
+- Existing dated copy, editorial, design and technical-writing records remain available as source history and specialist guidance; consult their stated status and authority. The shared doctrine does not silently ratify a proposal or replace local source-of-truth documents.
 ## XR, OpenUSD and NVIDIA Omniverse research · 24 December 2026
 
 - [XR Standards and Omniverse Evidence Update](research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — OpenXR 1.1.65, Monado runtime layering, OVXR 0.1 early access and Kit 110.4; updated qualification gates. RESEARCH ONLY; no device test or deployment.
