@@ -296,3 +296,7 @@ These records are research and programme specifications. They do not authorise p
 - [Kenya payment infrastructure research](research/WARENA-AFRICAN-PAYMENTS-GNUTALER-GNUNET-RESEARCH-2026-12-24.md) — PAPSS November 2026 participant/channel evidence, CBK June 2026 snapshot, SSA-1/SSA-3 settlement models and draft NPS Bill status.
 - [OpenXR/OVXR evidence update](research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — Khronos runtime conformance inventory and Monado platform/driver limits.
 - [WGRP-001 — Guix baseline and inventory](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — 22 December upstream master observation and release-artifact verification boundary.
+
+## FELOH master architecture baseline · 26 December 2026
+
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
