@@ -19,7 +19,9 @@
 ## Public copy and presentation · 23 December 2026
 
 - [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) — shared editorial voice, Show Don't Tell, evidence, maturity labels, accessibility and publication review.
-- [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/pull/353) — audience hierarchy and site presentation.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — shared guidance for functional eyecandy, technical proof, web journeys and evidence-based campaigns; proposed; non-binding until separately ratified.
+- [FELOH public website blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) — canonical audience hierarchy, page structure, conversion logic and presentation acceptance criteria.
+- [Proposed FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) — proposed guidance for reader-intent documentation, reproducible examples, evidence provenance and case-study records; proposed; non-binding until separately ratified.
 
 
 ## XR, OpenUSD and NVIDIA Omniverse research · 24 December 2026
