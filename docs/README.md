@@ -33,8 +33,6 @@
 ## MAVERIK historical revival and VR microkernel feasibility · 24 December 2026
 - [MAVERIK Historical Revival and VR Microkernel Feasibility Programme](research/WARENA-MAVERIK-HISTORICAL-REVIVAL-AND-VR-MICROKERNEL-FEASIBILITY-2026-12-24.md) — historical source recovery, architecture reconstruction, modern microkernel comparison, VR workload requirements and separately gated prototype criteria. HISTORICAL RESEARCH / NO REVIVAL OR IMPLEMENTATION CLAIM.
 
-## XR and reflective spatial computing · 14 December 2026
-
 ## Portfolio ownership and authority · 21 December 2026
 
 The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
