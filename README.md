@@ -8,7 +8,7 @@
 
 WARENA is the FELOH systems-engineering and infrastructure practice. It researches and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable. Its current executable demonstration is a read-only GNU/MAVERIK archive metadata auditor; broader systems builds, host qualification and deployment remain separately gated work.
 
-**Commercial interface: NAKEBUSEN.** WARENA is not a separate commercial checkout. **ONLY NAKEBUSEN TRANSACTS.** Where customer-facing work is offered, its commercial scope and transactions belong to [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN).
+**Commercial interface: NAKEBUSEN.** WARENA is not a separate commercial checkout. **ONLY NAKEBUSEN TRANSACTS.** Where customer-facing work is offered, its commercial scope and transactions belong to [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl).
 
 ## Public platform
 
@@ -86,8 +86,8 @@ The complete record and specialist links are in the [documentation index](docs/R
 ### Freedom in machine learning
 
 - [Freedom in Machine-Learning Applications](docs/research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — examines freedom across the application, model, weights, data, training, runtime, service and governance layers. It does not announce a selected model or deployed platform.
-- [Expanded FELOH subject atlas — AI/ML and related domains](https://github.com/donfelohke/feloh-corpus/blob/main/docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — shared discovery map; domain presence is not proof of completed research.
-- [GNU Guix foundation, security and extensibility research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current WARENA systems research; qualification remains separate from installation or deployment.
+- [Expanded FELOH subject atlas — AI/ML and related domains](https://github.com/donfelohke/Black-Afrika/blob/main/docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — shared discovery map; domain presence is not proof of completed research.
+- [GNU Guix foundation, security and extensibility research](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current WARENA systems research; qualification remains separate from installation or deployment.
 
 ### Desktop and native spatial architecture
 
@@ -108,10 +108,10 @@ These repositories are owned by `engstrand-config`, not `donfelohke`. They are e
 
 ## Relationship to the FELOH practice
 
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, governance, terminology, evidence and provenance.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — GRACE / ROOT and the sole commercial transaction interface.
-- [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research integrating NAKEBUSEN and WARENA; R&D, not a released product or separate enterprise.
-- [GENJE](https://github.com/donfelohke/Genje) — GLORY / creative authorship and embodied expression.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity, governance, terminology, evidence and provenance.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT and the sole commercial transaction interface.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research integrating NAKEBUSEN and WARENA; R&D, not a released product or separate enterprise.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — GLORY / creative authorship and embodied expression.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset provenance, rights and approval.
 
 **GRIT → WARENA.** FELOH remains the human author. WARENA is a distinct engineering practice; it does not own or absorb the other practices.
@@ -137,14 +137,19 @@ The canonical cross-repository presentation, ownership map, audience journeys, m
 
 ## Public presentation alignment
 
-The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/feloh-corpus).
+The [public page](https://donfelohke.github.io/) leads with NAKEBUSEN loc-care conversion in Eldoret and provides a secondary, source-linked F3L0H portfolio. The editorial direction is beauty editorial × technical minimalism: expressive serif headings, readable interface sans and monospace project metadata. Show work rather than unsupported claims; use authentic imagery only with channel-specific approval. The website is a presentation surface, not the authority for specialist records. Grace = NAKEBUSEN; Grit = WARENA; Glory = GENJE. Only NAKEBUSEN transacts. WARENA enables; GENJE expresses; IKAI researches; Gallery governs assets; the corpus governs shared records. Distinguish live work, prototypes and research; verify source links and status before publication. See the [public page source](https://github.com/donfelohke/donfelohke.github.io) and [corpus](https://github.com/donfelohke/Black-Afrika).
 
 
 ## Public copy and editorial standard
 
-This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use precise engineering language: workload, system boundary, design decision, dependencies, reproducibility record, validation and operational constraints. Libre-first and local-first are principles, not guarantees. Never promote research or a proposed capability as implemented or deployed. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records. The proposed [FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) provides shared guidance for reproducibility, claim provenance and evidence-led project records.
-- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
+This repository follows the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md). Use precise engineering language: workload, system boundary, design decision, dependencies, reproducibility record, validation and operational constraints. Libre-first and local-first are principles, not guarantees. Never promote research or a proposed capability as implemented or deployed. The [public website page-by-page blueprint](https://github.com/donfelohke/donfelohke.github.io/blob/main/docs/FELOH-PAGE-BY-PAGE-EDITORIAL-BLUEPRINT-2026-12-23.md) governs audience routing; this repository remains authoritative for its specialist records. The proposed [FELOH Technical Documentation & Evidence-Led Case Study Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNICAL-DOCUMENTATION-AND-CASE-STUDY-STANDARD-2026-12-24.md) provides shared guidance for reproducibility, claim provenance and evidence-led project records.
+- [Proposed FELOH Designcopy, Techcopy, Webcopy & Adcopy Playbook](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-DESIGNCOPY-TECHCOPY-WEBCOPY-ADCOPY-PLAYBOOK-2026-12-24.md) — functional eyecandy, evidence-led engineering communication, audience routing and campaign standards; proposed; non-binding until separately ratified.
 
 ## Communication standard
 
-This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and implementation. See the [documentation index](docs/README.md) for current records.
+This repository applies the [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/COMMUNICATION-AND-DESIGN-DOCTRINE.md) through its [local communication application](docs/COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md). Shared principles govern clarity, audience, voice, evidence, maturity and accessibility; this repository remains authoritative for its specialist facts and implementation. See the [documentation index](docs/README.md) for current records.
+
+
+## SHOW, DON'T TELL — evidence in practice
+
+Show source revisions, reproducible procedures, build manifests, test results, threat models, recovery evidence and offline behaviour. Label each capability RESEARCH, PROPOSED, PROTOTYPE, IMPLEMENTED, VALIDATED or DEPLOYED only when its evidence supports that state.
