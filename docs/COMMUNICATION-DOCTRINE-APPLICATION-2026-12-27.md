@@ -27,3 +27,8 @@ This is an owner-approved working application of the 29 December 2026 SHOW, DON'
 Engineering and research records remain owned by WARENA.
 
 The shared doctrine governs communication principles; specialist records govern the underlying truth. Update this application when the local source of truth or approved operating boundary changes.
+
+
+## Six-discipline application
+
+This repository applies the six disciplines with Techcopy as the primary mode: Designcopy makes technical architecture navigable; Techcopy connects workload, mechanism and operational evidence; Webcopy routes engineers to specifications, tests and runbooks; Adcopy is not used to imply an unapproved service or commercial checkout; Brandcopy expresses WARENA through reproducibility, local control and engineering conduct; Creative copy applies only to authored demonstrations or creative collaborations with attribution. Technical communication is mandatory for operation and maintenance; research communication preserves methods, evidence and uncertainty.
