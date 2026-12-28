@@ -18,7 +18,7 @@
 
 ## Communication doctrine and local application · 27 December 2026
 
-- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
+- [FELOH Communication & Design Doctrine](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md) — shared framework for Designcopy, Techcopy, technical communication, Adcopy, UX microcopy and research communication; content/audience/voice, outcome → mechanism → evidence, maturity, accessibility and quality gates. Owner-directed working standard; formal Corpus ratification pending.
 - [WARENA Communication Doctrine Application](COMMUNICATION-DOCTRINE-APPLICATION-2026-12-27.md) — applies the shared standard to this repository's purpose, audiences, evidence, local constraints and acceptance checks.
 - Existing dated copy, editorial, design and technical-writing records remain available as source history and specialist guidance; consult their stated status and authority. The shared doctrine does not silently ratify a proposal or replace local source-of-truth documents.
 ## XR, OpenUSD and NVIDIA Omniverse research · 24 December 2026
@@ -32,7 +32,7 @@
 
 ## Portfolio ownership and authority · 21 December 2026
 
-The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/feloh-corpus/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
+The verified @donfelohke portfolio contains **eight owned repositories**. The two Guile projects under `engstrand-config` are external technical references, not owned repositories. The ten-source research scope means eight owned repositories plus two external references. Shared identity and cross-project governance belong to the FELOH Corpus; each specialist repository remains authoritative for its own work. **ONLY NAKEBUSEN TRANSACTS commercially.** See the [repository ownership and dependency audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-OWNERSHIP-AND-DEPENDENCY-AUDIT-2026-12-21.md).
 
 
 - [XR, Spatial Computing and Reflective Spatial Interface Research Update](research/WARENA-XR-SPATIAL-COMPUTING-AND-RSI-UPDATE-2026-12-14.md) — reconciles current OpenXR, Monado, WebXR, Godot, Bevy, Blender, Vulkan, glTF, OpenUSD and GNU/MAVERIK evidence; defines RSI as a proposed device abstraction and records GNU/Linux/Guix qualification gaps. RESEARCH / NO BUILD, DEVICE QUALIFICATION OR DEPLOYMENT CLAIM.
@@ -47,8 +47,8 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 
 ## Cross-repository research routing · 12 December 2026
 
-- [FELOH Expanded Cross-Disciplinary Subject Atlas](https://github.com/donfelohke/feloh-corpus/blob/main/docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — shared discovery and coverage map for AI/ML, networks, manufacturing, energy, beauty, aesthetics, education and creative industries. Its headings are navigation labels, not claims of completed research.
-- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current comparative research on Guix architecture, substitute trust, configuration, extensibility, Nix/NixOS and conventional alternatives. Research only; no host installation or deployment is claimed.
+- [FELOH Expanded Cross-Disciplinary Subject Atlas](https://github.com/donfelohke/Black-Afrika/blob/main/docs/EXPANDED-CROSS-DISCIPLINARY-SUBJECT-ATLAS-2026-12-12.md) — shared discovery and coverage map for AI/ML, networks, manufacturing, energy, beauty, aesthetics, education and creative industries. Its headings are navigation labels, not claims of completed research.
+- [WARENA GNU Guix Foundation, Security, Configuration and Extensibility Research](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/WARENA-GUIX-FOUNDATION-SECURITY-CONFIGURATION-EXTENSIBILITY-RESEARCH-2026-12-12.md) — current comparative research on Guix architecture, substitute trust, configuration, extensibility, Nix/NixOS and conventional alternatives. Research only; no host installation or deployment is claimed.
 - [Freedom in Machine-Learning Applications](research/WARENA-FREEDOM-IN-MACHINE-LEARNING-RESEARCH-2026-11-27.md) — WARENA's existing specialist track for application, model, weights, data, training, runtime, service and governance freedoms. The FELOH atlas routes discovery; this WARENA dossier remains the specialist research record.
 
 ## Core architecture and policy
@@ -124,7 +124,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Utility Shell, Kernel Boundaries and Composable Systems](research/WARENA-UTILITY-SHELL-KERNEL-AND-COMPOSABLE-SYSTEMS-RESEARCH-2026-11-27.md) — distinguishes shell, kernel, IPC, services and I/O; evaluates mature projects before proposing new components.
 
 ## African technology histories — comparative context
-- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/feloh-corpus/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — historical research on African metallurgy, engineering, materials, infrastructure and knowledge networks. No contemporary technical derivation is implied.
+- [FELOH Corpus — African Civilizations research synthesis](https://github.com/donfelohke/Black-Afrika/blob/main/docs/AFRICAN-CIVILIZATIONS-KNOWLEDGE-SCIENCE-TECHNOLOGY-2026-12-02.md) — historical research on African metallurgy, engineering, materials, infrastructure and knowledge networks. No contemporary technical derivation is implied.
 
 ## Research and comparative studies
 - [Agentic operating environment and GNU Hurd](AGENTIC-OPERATING-ENVIRONMENT-GNU-HURD-RESEARCH-2026-11-20.md).
@@ -133,16 +133,16 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Omarchy, Omaxian and Guix desktop architecture](OMARCHY-OMAXIAN-GUIX-DESKTOP-ARCHITECTURE-RESEARCH-2026-11-22.md).
 
 ## Ecosystem
-- [FELOH Corpus](https://github.com/donfelohke/feloh-corpus) — shared identity, governance and evidence.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN) — ROOT enterprise and sole transaction interface.
-- [IKAI](https://github.com/donfelohke/Ikai) — reflective-computing research.
-- [GENJE](https://github.com/donfelohke/Genje) — creative and embodied practice.
+- [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity, governance and evidence.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT enterprise and sole transaction interface.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — creative and embodied practice.
 
 **Freedom Is a System.** WARENA is capability, not a separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cross-domain systems synthesis — 2026-11-27
 
-- [Cooperative, Federated Computing and Embodied Interaction](https://github.com/donfelohke/feloh-corpus/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — shared Cathedral/Bazaar/Cooperative framing; GNU/Hurd service composition; human-governed agents; federation vs ownership; spatial I/O and GENJE/IKAI interfaces. The Corpus note routes readers to specialist records; WARENA remains authoritative for systems engineering.
+- [Cooperative, Federated Computing and Embodied Interaction](https://github.com/donfelohke/Black-Afrika/blob/main/docs/research/COOPERATIVE-FEDERATED-COMPUTING-AND-EMBODIED-INTERACTION-SYNTHESIS-2026-11-27.md) — shared Cathedral/Bazaar/Cooperative framing; GNU/Hurd service composition; human-governed agents; federation vs ownership; spatial I/O and GENJE/IKAI interfaces. The Corpus note routes readers to specialist records; WARENA remains authoritative for systems engineering.
 
 
 ## Kenya electric mobility and sovereign computing · 2 December 2026
@@ -150,9 +150,9 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [Kenya Electric Mobility & Sovereign Computing](research/KENYA-ELECTRIC-MOBILITY-AND-SOVEREIGN-COMPUTING-RESEARCH-2026-12-02.md) — Kenyan market and policy evidence, EV infrastructure, battery swapping, embedded systems and sovereign-computing work packages.
 
 ## Portfolio-wide quality standard
-- [FELOH Software Freedom, Free Culture and GNU Coding Standards research](https://github.com/donfelohke/feloh-corpus/blob/main/docs/SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md) — shared rights distinctions, FSF campaign map and GNU Coding Standards reference; WARENA remains responsible for component-level software licence and upstream compliance.
+- [FELOH Software Freedom, Free Culture and GNU Coding Standards research](https://github.com/donfelohke/Black-Afrika/blob/main/docs/SOFTWARE-FREEDOM-FSF-GNU-CULTURE-AND-ALGORAVE-2026-12-24.md) — shared rights distinctions, FSF campaign map and GNU Coding Standards reference; WARENA remains responsible for component-level software licence and upstream compliance.
 
-- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
+- [FELOH GitHub Portfolio — Experience, Documentation and Assurance Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-GITHUB-PORTFOLIO-QUALITY-AND-ASSURANCE-STANDARD-2026-12-02.md) — shared expectations for navigation, copy, design, accessibility, working interactions, engagement, security, verification and release evidence.
 
 ## Quality and assurance
 
@@ -162,7 +162,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - **[WARENA Capability & Technology Audit — Reference Workstation and GNU/Linux Foundation](WARENA-CAPABILITY-AND-TECHNOLOGY-AUDIT-2026-12-06.md)** — pursuit-to-capability traceability; EliteBook hardware, firmware, Linux/Linux-Libre profiles, Guix/RDE, graphics, storage, networking, security, desktop and operational requirements; adoption, experiment and risk registers. RESEARCH / NOT EXECUTED.
 
 ## Portfolio technology programme · 6 December 2026
-- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capabilities, tools, ownership, adoption gates and evidence rules.
+- [FELOH Technology & Tooling Execution Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-TECHNOLOGY-AND-TOOLING-EXECUTION-REGISTER-2026-12-06.md) — cross-pursuit capabilities, tools, ownership, adoption gates and evidence rules.
 - [WARENA Desktop and Packaging Candidate Reconciliation](WARENA-DESKTOP-AND-PACKAGING-CANDIDATE-RECONCILIATION-2026-12-06.md) — Guix/Nonguix/RDE, Nix/NixOS, X.Org/XLibre, Gershwin, Guile-WM, Niri and Noctalia dispositions.
 - **[NeXTSTEP, GNUstep, DEVA3, GNU/MAVERIK & Native Spatial Computing](research/WARENA-NEXT-GNUSTEP-DEVA-MAVERIK-DESKTOP-AND-SPATIAL-ARCHITECTURE-RESEARCH-2026-12-03.md)** — NeXT/GNUstep architecture, Gershwin and Nu-Gap source findings, DEVA3/MAVERIK historical research, 3D scene-graph alternatives and Guix qualification gates. Research only; no current maintenance, compatibility or deployment is inferred.
 - [Desktop architecture](DESKTOP-ARCHITECTURE.md).
@@ -176,7 +176,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 ## GNU coding and maintainer standards · 24 December 2026
 
 - [GNU Software Engineering and Maintainer Practice — Reference Map](research/GNU-SOFTWARE-ENGINEERING-AND-MAINTAINER-PRACTICE-REFERENCE-2026-12-24.md) — maps GNU Coding Standards, GNU maintainer guidance, Guix, GCC, Debian, REUSE, SPDX, OpenChain and OpenSSF to existing WARENA engineering controls. RESEARCH / ADOPT BY REFERENCE; no new universal coding standard and no compliance claim.
-- Shared rights and cultural-practice context: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
+- Shared rights and cultural-practice context: [FELOH Free Culture and LibreSource Research Map](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FREE-CULTURE-LIBRESOURCE-AND-OPEN-CREATIVE-PRACTICE-RESEARCH-2026-12-24.md).
 
 
 ## Research integration from current main · 24 December 2026
@@ -218,11 +218,11 @@ These records are research and programme specifications. They do not authorise p
 
 ## Shared portfolio evidence register
 
-- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — current cross-repository ownership, source-backed evidence, PR disposition and maturity boundaries.
+- [FELOH Portfolio — Research and Documentation Reconciliation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RESEARCH-AND-DOCUMENTATION-RECONCILIATION-2026-12-24.md) — current cross-repository ownership, source-backed evidence, PR disposition and maturity boundaries.
 - [Kenya payment infrastructure research](research/WARENA-AFRICAN-PAYMENTS-GNUTALER-GNUNET-RESEARCH-2026-12-24.md) — PAPSS November 2026 participant/channel evidence, CBK June 2026 snapshot, SSA-1/SSA-3 settlement models and draft NPS Bill status.
 - [OpenXR/OVXR evidence update](research/WARENA-OPENXR-OVXR-EVIDENCE-UPDATE-2026-12-24.md) — Khronos runtime conformance inventory and Monado platform/driver limits.
 - [WGRP-001 — Guix baseline and inventory](research/WGRP-001-GUIX-BASELINE-PACKAGE-INVENTORY-2026-12-24.md) — 22 December upstream master observation and release-artifact verification boundary.
 
 ## FELOH master architecture baseline · 26 December 2026
 
-- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+- [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
