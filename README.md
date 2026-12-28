@@ -6,7 +6,7 @@
 
 **ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
 
-WARENA is the FELOH systems-engineering and infrastructure practice. It researches and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable. Its current executable demonstration is a read-only GNU/MAVERIK archive metadata auditor; broader systems builds, host qualification and deployment remain separately gated work.
+WARENA — **Warena Advanced Reproducible Extensible Networked Artefact/s** — is the FELOH systems-engineering and infrastructure practice. It researches and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable. Its current executable demonstration is a read-only GNU/MAVERIK archive metadata auditor; broader systems builds, host qualification and deployment remain separately gated work.
 
 **Commercial interface: NAKEBUSEN.** WARENA is not a separate commercial checkout. **ONLY NAKEBUSEN TRANSACTS.** Where customer-facing work is offered, its commercial scope and transactions belong to [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl).
 
