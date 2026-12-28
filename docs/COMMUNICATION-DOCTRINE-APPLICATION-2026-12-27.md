@@ -1,16 +1,18 @@
 # WARENA — Communication Doctrine Application
 
-**Date:** 27 December 2026  
+**Date:** 29 December 2026  
 **Authority:** FELOH Corpus shared communication doctrine; this repository remains authoritative for its specialist facts, implementation, research, creative records, operations or asset decisions.  
 **Status:** Repository-specific application standard; this document does not itself assert new product maturity, policy ratification, publication approval or deployment.
 
-Canonical standard: [FELOH Communication & Design Doctrine](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-COMMUNICATION-AND-DESIGN-DOCTRINE-2026-12-27.md).
+Canonical standard: [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
 
 ## Position and purpose
 
 WARENA communicates inspectable, reproducible, recoverable, locally controllable and interoperable computing. Explain outcomes without hiding mechanisms, constraints or unfinished qualification. NAKEBUSEN remains the sole commercial transaction interface.
 
 ## Local application
+
+Apply the seven integrated disciplines: **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy.** Build substantive messages around audience → outcome → mechanism → evidence → boundary → next action. The work must demonstrate the claim through inspectable artefacts and real behaviour. Mark every claim with its actual maturity; do not promote research or proposals into implementation, validation or deployment.
 
 For each material technical claim state capability/workload, platform/version/environment, mechanism, upstream provenance, source revision/configuration, test method/result/date, limitations and maturity. Separate tutorials, how-to guides, reference and explanation. State prerequisites, privileges, expected effects and destructive risks. Mark pseudocode and unexecuted examples. Record toolchains, inputs, hashes and validation. Distinguish synthetic fixtures from authentic source or hardware tests. Guix-first and Nix interoperability are preferences, not universal qualification claims. Reuse and credit upstream work; do not imply security, offline operation, reproducibility, recovery or deployment without scoped evidence.
 
@@ -19,6 +21,8 @@ For each material technical claim state capability/workload, platform/version/en
 A passing test proves only tested cases; a build is not runtime suitability; a benchmark requires workload, hardware, method and repeatability; configuration does not prove deployment. Describe the MAVERIK auditor only within its read-only synthetic-fixture scope. Research in Hurd, XR, movement computing, payments and other areas stays research until its gates are met. Commercial enquiries route to NAKEBUSEN.
 
 ## Authority boundary
+
+This is an owner-approved working application of the 29 December 2026 SHOW, DON'T TELL system. It does not change specialist authority, release maturity, legal status, institutional ratification or publication permissions.
 
 Engineering and research records remain owned by WARENA.
 
