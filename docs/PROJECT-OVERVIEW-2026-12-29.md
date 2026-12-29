@@ -43,10 +43,10 @@ NAKEBUSEN owns customer transactions. GENJE owns creative expression. IKAI owns 
 Include problem statement, upstream comparison, architecture, threat and privacy considerations, reproducible setup, tests, hardware assumptions, failure modes and rollback / recovery notes. Label synthetic tests and simulated environments honestly.
 
 ## Start here
-- [Documentation index](docs/README.md)
-- [Architecture](docs/architecture.md)
-- [Evidence status](docs/EVIDENCE-STATUS.md)
-- [Portfolio roadmap and PR reconciliation](docs/WARENA-PORTFOLIO-ROADMAP-AND-PR-RECONCILIATION-2026-12-24.md)
+- [Documentation index](README.md)
+- [Architecture](architecture.md)
+- [Evidence status](EVIDENCE-STATUS.md)
+- [Portfolio roadmap and PR reconciliation](WARENA-PORTFOLIO-ROADMAP-AND-PR-RECONCILIATION-2026-12-24.md)
 
 ## Canonical GitHub discovery metadata
 
