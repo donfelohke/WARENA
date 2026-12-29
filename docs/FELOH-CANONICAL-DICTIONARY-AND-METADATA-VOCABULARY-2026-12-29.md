@@ -10,20 +10,32 @@ This dictionary is the shared lexical and metadata contract for the FELOH ecosys
 
 ## 1. Governing identity
 
-**FELOH** is the connected body of work and public ecosystem. **F3L0H** is the founder's public-facing author identity. The three-practice framework is:
+**FELOH** is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
 
-- **GRACE = NAKEBUSEN** — human loc-care practice and enterprise.
-- **GRIT = WARENA** — systems engineering and technical capability.
-- **GLORY = GENJE / GENJENESS** — creative expression and digital-native practice.
+The five connected identity domains are:
 
-The supporting institutions and research functions are distinct:
+- **FELOH** — human authorship, research direction, intellectual synthesis and cross-project governance.
+- **WARENA** — systems engineering, computing, infrastructure, technical research and qualification.
+- **NAKEBUSEN** — beauty and loc-care enterprise, customer relationships and the sole commercial service transaction authority.
+- **IKAI** — reflective computing, computational mirror, perception and spatial-interface research; research / work in progress, not a released product or diagnostic authority.
+- **GENJE ZA WARENA** — independent creative, computational and embodied practice.
 
-- **IKAI** investigates reflective computing and human-centred technical environments.
-- **Black-Afrika / FELOH Corpus** maintains shared research, terminology, evidence, governance and cross-project knowledge.
-- **Gallery** governs creative-asset provenance, rights, consent, attribution and channel-specific publication approval.
-- **The public website** presents and routes; it does not replace specialist repositories as sources of truth.
+The supporting repository and public-platform roles are distinct:
 
-**ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.** WARENA enables; GENJE creates; IKAI investigates; FELOH Corpus governs shared knowledge; Gallery preserves asset provenance. The founder authors and connects the work.
+- **Black-Afrika / FELOH Corpus** — Afrika-focused research, recovery and documentation, alongside shared identity, terminology, governance, research methods, evidence, provenance and cross-project navigation.
+- **Gallery** — asset provenance, rights, consent, attribution, integrity and publication approval.
+- **F3L0H / donfelohke** — founder authorship identity and portfolio discovery.
+- **FELOH Public Platform / donfelohke.github.io** — primary public front door and audience routing.
+
+**Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.
+
+**GRACE = NAKEBUSEN · GRIT = WARENA · GLORY = GENJE** remains the triadic expression of the three core practices. It is not the complete domain inventory and does not collapse IKAI, the Corpus, Gallery, profile or website into those practices.
+
+**ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.** Voluntary support for independent works, where explicitly owner-approved, is distinct from a service sale, booking or NAKEBUSEN transaction.
+
+**AI suggests. The human decides.** Consent, privacy, dignity, community authority, attribution, evidence and reversibility remain governing requirements.
+
+This is the consolidated discovery baseline / working architecture. It does not ratify the proposed FELOH Corpus Charter, create a legal institution, certify implementation or authorise deployment. Specialist repositories remain authoritative for their own work.
 
 ## 2. Canonical repository dictionary
 
@@ -278,7 +290,7 @@ For every new repository, project, service, research concept, creative work or m
 
 Use this compact block in repository READMEs and project summaries, adapting only where the specialist scope requires:
 
-> **FELOH** connects three distinct practices: **GRACE · NAKEBUSEN** (loc-care enterprise), **GRIT · WARENA** (systems engineering) and **GLORY · GENJE** (creative expression). **IKAI** researches reflective computing; **Black-Afrika / FELOH Corpus** governs shared research and knowledge; **Gallery** governs asset provenance and publication rights. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.** Specialist repositories remain authoritative for their own facts, evidence and release status.
+> **FELOH** is the overarching authorship, research and governance identity. **WARENA** enables systems engineering; **GENJE ZA WARENA** embodies independent creative practice; **NAKEBUSEN** grounds the work in enterprise and is the only commercial transaction authority; **IKAI** reflects through computational and human-centred research. **Black-Afrika / FELOH Corpus** governs shared research, identity and evidence; **Gallery** governs asset rights and publication; the profile and website present and route. **WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects. ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.** Specialist repositories remain authoritative for their own facts, evidence and release status.
 
 ### Change control
 
