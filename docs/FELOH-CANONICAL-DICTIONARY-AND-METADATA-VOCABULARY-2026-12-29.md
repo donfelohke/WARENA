@@ -136,8 +136,11 @@ Topics and homepage values above are canonical proposals; verify the actual GitH
 | Term | Canonical meaning and usage | Do not conflate with |
 |---|---|---|
 | **FELOH** | The connected ecosystem, body of work and public platform identity. | A single repository or one practice |
-| **F3L0H** | Founder / author public identity. Preserve the zero in the stylised form. | FELOH as the entire ecosystem |
-| **#HisGenjeness** | Founder-authored expressive identity marker. Preserve exact spelling and no added punctuation. | A technical project or a separate business |
+| **F3L0H** | The single canonical public identity of the founder, author and practitioner. Preserve the zero; use consistently across profile, repositories and public pages. | A separate alias family or a competing founder brand |
+| **@donfelohke** | Canonical GitHub/public account handle and stable account locator for F3L0H. | A second personal identity or project brand |
+| **#HisGenjeness** | Canonical expressive signature associated with F3L0H. Preserve exact spelling and no added punctuation. | A separate person, technical project or business |
+| **Don Feloh / Feloh Warena / BaddieFahmr** | Retired or historical aliases consolidated under F3L0H. Retain only when required to explain dated provenance or identify an earlier authored record; do not use as current public identity or new branding. | Current parallel identities, brands, profile names or project owners |
+| **Felix Lwova** | Legal / payment-recipient name used only where legal, merchant-verification or transaction records require it. It is not a competing public brand identity. | A public-facing alias or replacement for F3L0H in portfolio and author copy |
 | **GRACE** | Practice principle embodied by NAKEBUSEN. | Generic salon category |
 | **NAKEBUSEN** | The Black Pearl; loc-care practice and enterprise, currently operating in Eldoret. | A second location in Lodwar or a general beauty marketplace |
 | **GRIT** | Practice principle embodied by WARENA. | A promise that every research direction is already implemented |
