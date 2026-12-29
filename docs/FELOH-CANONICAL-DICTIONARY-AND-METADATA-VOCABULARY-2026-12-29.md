@@ -2,7 +2,7 @@
 
 **Canonical date:** 29 December 2026  
 **Status:** Owner-approved working dictionary and cross-repository vocabulary baseline.  
-**Canonical authority:** FELOH Corpus, repository `donfelohke/Black-Afrika`.  
+**Authority:** FELOH Corpus, repository `donfelohke/Black-Afrika`.  
 **Local copy:** Controlled mirror for this repository; the Black-Afrika copy is the master.  
 **Applies to:** All eight canonical repositories, the seven-page FELOH public website, GitHub metadata, README files, documentation, research, interfaces, creative work and future public communications.
 
