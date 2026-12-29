@@ -1,5 +1,8 @@
 # WARENA Documentation Index
 
+- [Project overview](PROJECT-OVERVIEW-2026-12-29.md) — purpose, scope, workstreams, authority boundaries, evidence expectations and current documentation entry points.
+
+
 ## Canonical ecosystem identity and metadata
 
 - [FELOH Repository Metadata Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md) — exact repository descriptions, topic proposals and GitHub metadata boundaries.
