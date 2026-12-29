@@ -1,5 +1,7 @@
 # WARENA — SHOW, DON'T TELL application
 
+**Canonical standard:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
 **Scope:** Engineering narratives, repository front doors, architecture records, technical case studies, CLI/API documentation and operational procedures.  
 **Authority:** WARENA owns its engineering decisions, implementation, qualification, runbooks and technical evidence.
 
@@ -30,3 +32,11 @@ Movement, XR and audiovisual work should be described as research or collaborati
 ## Acceptance
 
 Every showcased capability has a source path or evidence record, maturity label, reproduction/verification route and limitations. Technical examples identify versions and environment; benchmark claims include workload and method.
+
+## Shared production taxonomy
+
+Apply the owner-approved FELOH SHOW, DON'T TELL Communication & Production System as the single cross-project standard: [canonical standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md).
+
+The six production disciplines are **Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creative Copy**. **Copy Research / Researchcopy is the cross-cutting evidence discipline** informing all six; it is not a seventh production channel. Technical Communication, UX Microcopy and Research Communication remain cross-cutting modes with their own specialist methods.
+
+Use **AUDIENCE → OUTCOME → MECHANISM → EVIDENCE → BOUNDARY → NEXT ACTION**. Preserve specialist source authority, evidence maturity, consent, accessibility and the actual channel constraints. This local application explains how the shared standard operates in this repository; it does not replace the canonical standard or claim formal institutional ratification.
