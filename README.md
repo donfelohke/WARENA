@@ -8,6 +8,8 @@
 **Identity boundary:** The repository slug is WARENA-Digital. WARENA is the engineering practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
+
 **GRIT · CAPABILITY**  
 **Authored English interpretation: THE POWERFUL.**  
 **Freedom Is a System.**
