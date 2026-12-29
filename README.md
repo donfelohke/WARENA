@@ -8,7 +8,7 @@
 **Identity boundary:** The repository slug is WARENA-Digital. WARENA is the engineering practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
-**GitHub About (canonical):** Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity.
+**GitHub About (canonical):** Sheng-rooted in fire and collective force. WARENA — Warena Advanced Reproducible Extensible Networked Artefacts — advances technology and systems engineering. Black Excellence. African Ingenuity.
 
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
