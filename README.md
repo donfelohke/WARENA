@@ -1,5 +1,13 @@
 # WARENA
 
+
+<!-- Canonical repository identity -->
+**Canonical repository:** `donfelohke/WARENA-Digital`  
+**Project identity:** WARENA  
+**Repository function:** GRIT · systems engineering, infrastructure and libre-first computing  
+**Identity boundary:** The repository slug is WARENA-Digital. WARENA is the engineering practice identity, not a repository alias.
+<!-- End canonical repository identity -->
+
 **GRIT · CAPABILITY**  
 **Authored English interpretation: THE POWERFUL.**  
 **Freedom Is a System.**
