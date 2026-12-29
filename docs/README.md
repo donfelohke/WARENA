@@ -1,5 +1,10 @@
 # WARENA Documentation Index
 
+## Shared copy research · 29 December 2026
+
+- [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/bdb3733b89913c8fb9f58450b68cad9caca46f10/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md) — shared annotated source library, research methods, evidence standards and project-specific copy-research routing. This index remains authoritative for this repository's specialist documentation.
+
+
 ## Movement + Compute and KineKit research · 24 December 2026
 
 - [Movement + Compute — Foundations, Research Atlas and Programme Record](research/MOVEMENT-AND-COMPUTE-FOUNDATIONS-RESEARCH-ATLAS-2026-12-24.md) — consolidated research map covering Movement Computing, Kinetography Laban and other notation systems, movement data/formats, MIR, mathematical and computational foundations, African Movement Computing, governance, workstreams, experiments and open questions. RESEARCH / PROPOSED PROGRAMME; no implementation claimed.
