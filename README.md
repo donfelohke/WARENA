@@ -188,3 +188,8 @@ The shared eight-repository documentation audit, canonical ownership boundaries,
 ## Live portfolio reconciliation · 29 December 2026
 
 The current eight-repository inventory, source-level website inspection, confirmed release gaps and remaining cross-project acceptance work are recorded in the [FELOH Portfolio Reconciliation — Live Checkpoint](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-RECONCILIATION-LIVE-CHECKPOINT-2026-12-29.md). This is a partially verified checkpoint, not a completion certificate. Specialist repositories remain authoritative for their own facts and evidence. **ONLY NAKEBUSEN TRANSACTS COMMERCIALLY.**
+
+
+## Shared copy, design and technical authority
+
+Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-COPY-DESIGN-AND-TECHNICAL-ALIGNMENT-2026-12-29.md) for cross-project identity, brandcopy, designcopy, techcopy, webcopy, adcopy, creative copy, website presentation and ownership boundaries. This shared standard does not replace this repository's specialist facts, evidence, implementation or release authority.
