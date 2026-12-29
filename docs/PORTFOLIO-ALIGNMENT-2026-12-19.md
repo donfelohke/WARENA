@@ -10,4 +10,4 @@ For each capability, link the existing stack register and evidence status. Recor
 - Resolve contradictions with a linked decision and evidence; do not silently overwrite history.
 - Record checks actually run, their results, and remaining human gates.
 - Preserve licences, provenance and repository boundaries.
-- Link the cross-repository execution register in feloh-corpus.
+- Link the [FELOH ecosystem reconciliation register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-ECOSYSTEM-RECONCILIATION-REGISTER-2026-12-29.md) in FELOH Corpus.
