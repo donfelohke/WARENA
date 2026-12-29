@@ -158,3 +158,8 @@ Show source revisions, reproducible procedures, build manifests, test results, t
 ## SHOW, DON'T TELL — owner-approved communication system
 
 [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) governs the six copy disciplines—Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy and Creativecopy—across the portfolio. Researchcopy is a cross-cutting mode alongside technical communication and UX microcopy. Apply outcome → mechanism → evidence → boundary → next action. Demonstrate real work, interfaces, service terms, source records and validation; label research and proposals honestly. This repository remains authoritative for its specialist facts, evidence and release status.
+
+
+## SHOW, DON'T TELL
+
+- [SHOW, DON'T TELL application](docs/SHOW-DONT-TELL-APPLICATION-2026-12-29.md) — practice-specific Brandcopy, Designcopy, Techcopy, Webcopy, Adcopy, Creativecopy and Researchcopy rules.
