@@ -167,3 +167,7 @@ This repository applies **DESIGNCOPY · TECHCOPY · WEBCOPY · ADCOPY · BRANDCO
 ## Shared communication and copy research
 
 The cross-project source library and method are maintained in the [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md). **Research focus for this repository:** Technical copy research: primary engineering documentation, reproducibility, upstream provenance, architecture, security, validation and capability maturity. Copy research informs BRANDCOPY, DESIGNCOPY, TECHCOPY, WEBCOPY, ADCOPY and CREATIVE COPY; Researchcopy is the cross-cutting evidence discipline. This repository remains authoritative for its own project facts, source evidence, operations and release status.
+
+## Portfolio documentation reconciliation
+
+The shared eight-repository documentation audit, canonical ownership boundaries, open verification work and completion criteria are tracked in the [FELOH Portfolio Documentation Reconciliation · 29 December 2026](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-PORTFOLIO-DOCUMENTATION-RECONCILIATION-2026-12-29.md). This is a coordination record, not a replacement for this repository's specialist documentation or a claim that all audit work is complete.
