@@ -4,15 +4,15 @@
 
 ## 1. Current technical construction
 
-**WARENA = Warena Architecture Re Network/ed Artefact.**
+**WARENA = Warena Advanced Reproducible Extensible Networked Artefact/s.**
 
-Preserve the authored recursive form **Re Network/ed Artefact** and the slash in **Network/ed**. It deliberately accommodates both network architecture and networked artefacts. Do not silently replace this current expansion with earlier formulations.
+This is the current recursive expansion. Preserve the exact sequence **Advanced · Reproducible · Extensible · Networked · Artefact/s**. Use **WARENA** in uppercase for the acronym/system layer and **Warena** in grammatical title case. Do not revive the superseded “Architecture Re Network/ed Artefact” construction.
 
 WARENA is an architecture for creating, connecting, reproducing, maintaining and evolving computational artefacts. It is not merely a Linux distribution, desktop environment or product catalogue.
 
 **Guiding principle:** **Freedom Is a System.**
 
-Earlier expansion: **Advanced Reproducible Extensible Networked Artefacts**. Retain this as historical naming context only; it is superseded as the current expansion.
+The former “Warena Architecture Re Network/ed Artefact” wording is retained only as historical naming context and must not be used in current filenames, metadata, schemas or publication copy.
 
 ## 2. Kenyan Sheng resonance
 
