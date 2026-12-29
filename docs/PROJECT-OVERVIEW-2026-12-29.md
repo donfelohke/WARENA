@@ -1,5 +1,12 @@
 # WARENA — Systems Engineering Overview
 
+## Canonical repository identity (verbatim)
+
+**Engineering & Technology**  
+Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
+
+This statement defines the repository's domain. Detailed scope, workstreams, implementation records and evidence below elaborate this mandate; they do not replace or broaden it.
+
 **Practice:** GRIT  
 **Canonical name:** WARENA  
 **Role:** Systems engineering, GNU/Linux, reproducible computing and infrastructure research / implementation.
