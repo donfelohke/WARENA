@@ -7,9 +7,9 @@
 
 ## 1. WARENA identity
 
-**WARENA — Warena Architecture Re Network/ed Artefact.**
+**WARENA — Warena Advanced Reproducible Extensible Networked Artefact/s.**
 
-This is the canonical project expansion. Preserve the deliberate form **Network/ed**: it accommodates both network architecture and networked artefacts. Do not silently replace it with older expansions or treat it as an ordinary acronym whose components must be forced into a single grammatical phrase.
+This is the canonical recursive expansion. Preserve the exact sequence **Advanced · Reproducible · Extensible · Networked · Artefact/s**. Use **WARENA** in uppercase for the system/acronym and **Warena** in grammatical title case. Do not revive superseded expansions or alter the sequence.
 
 WARENA is an architecture for creating, connecting, reproducing, maintaining and evolving computational artefacts. It is not merely a Linux distribution, desktop environment or product catalogue.
 
@@ -67,7 +67,7 @@ GPL is the binding copyleft baseline for original software authored and controll
 
 This policy does not permit relicensing upstream work, replacing mixed licence files, or assuming that a repository-level LICENSE covers every file. Review component boundaries, source headers, dependency compatibility, notices and corresponding-source obligations before distribution. Documentation, datasets, photographs, music, video, trademarks, hardware designs, participant contributions and personal information require separate rights analysis; the GPL decision does not automatically relicense them.
 
-The shared binding policy and preliminary ten-repository licence inventory are maintained in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/feloh-corpus/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). WARENA must preserve all upstream licences and component-level provenance.
+The shared binding policy and preliminary ten-repository licence inventory are maintained in the [FELOH Corpus Software Freedom and GPL Governance Decision](https://github.com/donfelohke/Black-Afrika/blob/main/docs/decisions/DEC-2026-11-29-002-GPL-SOFTWARE-FREEDOM-GOVERNANCE.md). WARENA must preserve all upstream licences and component-level provenance.
 
 ## 3. Philosophical reference
 
@@ -78,7 +78,7 @@ This essay is a required philosophical reference for the JavaScript prohibition.
 
 ## 4. IKAI identity and scope
 
-**IKAI is a Turkana female name meaning “home.”** This user-confirmed cultural meaning is primary. Do not invent an acronym expansion or substitute an unverified etymology.
+**IKAI naming context:** The founder-provided Turkana explanation connects **Akai**, with reported spelling variants **Ikai / Ekai**, to “house” or “homestead.” Akai is retained as the clearest word-level gloss; the variants are not assumed interchangeable, the attribution remains unverified by independent linguistic or community review, and no gendered naming rule is asserted. Do not invent an acronym expansion or present this attribution as independently validated.
 
 IKAI's technical descriptor may be **Reflective / Embodied Spatial Computing**; “a mirror, not a judge” remains a guiding metaphor, not a translation of the name.
 
@@ -121,4 +121,4 @@ AI inference, model downloads, file indexing, media capture, remote inference an
 
 Guile/Scheme may implement orchestration and policy interfaces; inference engines remain replaceable components. This policy does not select a model, provider, inference engine or agent framework.
 
-See [WARENA's spatial/XR/opt-in intelligence architecture (2026-11-20)](https://github.com/donfelohke/WARENA/blob/main/docs/SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md). This is a policy boundary, not evidence of an implemented AI service.
+See [WARENA's spatial/XR/opt-in intelligence architecture (2026-11-20)](https://github.com/donfelohke/WARENA-Digital/blob/main/docs/SPATIAL-COMPUTING-XR-AI-ARCHITECTURE-2026-11-20.md). This is a policy boundary, not evidence of an implemented AI service.
