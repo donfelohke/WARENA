@@ -196,4 +196,4 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 
 ## Canonical dictionary and metadata vocabulary
 
-Use the [FELOH Canonical Dictionary & Metadata Vocabulary]( https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md ) as the shared authority for canonical names, repository identities, About descriptions, terminology, evidence and maturity labels, copy disciplines and cross-project boundaries. This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
+Use the [FELOH Canonical Dictionary & Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) as the shared authority for canonical names, repository identities, About descriptions, terminology, evidence and maturity labels, copy disciplines and cross-project boundaries. This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
