@@ -155,7 +155,7 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 - [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research, not a fourth practice.
 - [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — **GLORY**; independent creative and embodied practice.
 
-**Freedom Is a System.** WARENA is capability, not a separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.**
+**GRIT · WARENA.** Capability describes WARENA's engineering function, not a replacement identity or separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.** **ONLY NAKEBUSEN TRANSACTS.**
 
 ## Cross-domain systems synthesis — 2026-11-27
 
