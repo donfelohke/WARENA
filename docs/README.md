@@ -2,7 +2,7 @@
 
 ## Shared copy research · 29 December 2026
 
-- [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/da97cb814239c3f870d384fa2ddb82e252edbf16/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md) — shared annotated source library, research methods, evidence standards and project-specific copy-research routing. This index remains authoritative for this repository's specialist documentation.
+- [FELOH Copy Research Master Bibliography](https://github.com/donfelohke/Black-Afrika/blob/9be8c3bb6064761247d45154b88652ed540436f8/research/FELOH-COPY-RESEARCH-MASTER-BIBLIOGRAPHY-2026-12-29.md) — shared annotated source library, research methods, evidence standards and project-specific copy-research routing. This index remains authoritative for this repository's specialist documentation.
 
 
 ## Movement + Compute and KineKit research · 24 December 2026
