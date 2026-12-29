@@ -14,7 +14,7 @@
 
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
-**GRIT · CAPABILITY**  
+**GRIT · WARENA · CAPABILITY**  
 **Authored English interpretation: THE POWERFUL.**  
 **Freedom Is a System.**
 
@@ -123,9 +123,9 @@ These repositories are owned by `engstrand-config`, not `donfelohke`. They are e
 ## Relationship to the FELOH practice
 
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity, governance, terminology, evidence and provenance.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — GRACE / ROOT and the sole commercial transaction interface.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — **GRACE**; loc-care enterprise and sole transaction interface. ROOT is a functional descriptor.
 - [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research integrating NAKEBUSEN and WARENA; R&D, not a released product or separate enterprise.
-- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — GLORY / creative authorship and embodied expression.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — **GLORY**; independent creative authorship and embodied expression.
 - [Gallery](https://github.com/donfelohke/Gallery) — asset provenance, rights and approval.
 
 **GRIT → WARENA.** FELOH remains the human author. WARENA is a distinct engineering practice; it does not own or absorb the other practices.
@@ -138,7 +138,7 @@ Preserve upstream licences and attribution. Prefer focused, reviewable changes a
 
 ---
 
-**WARENA · CAPABILITY · GRIT**  
+**GRIT · WARENA · CAPABILITY**  
 **Freedom Is a System.**
 
 
