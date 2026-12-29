@@ -15,10 +15,11 @@
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
 **GRIT · WARENA**  
+**Engineering function:** CAPABILITY.  
 **Authored English interpretation: THE POWERFUL.**  
 **Freedom Is a System.**
 
-**ONE CORPUS → MANY VIEWS → ONE PRACTICE.**
+**ONE CORPUS · THREE PRACTICES · SHARED AUTHORITY.**
 
 WARENA — **Warena Advanced Reproducible Extensible Networked Artefact/s** — is the FELOH systems-engineering and infrastructure practice. It researches and evaluates computing systems that are inspectable, reproducible, recoverable, locally controllable and interoperable. Its current executable demonstration is a read-only GNU/MAVERIK archive metadata auditor; broader systems builds, host qualification and deployment remain separately gated work.
 
