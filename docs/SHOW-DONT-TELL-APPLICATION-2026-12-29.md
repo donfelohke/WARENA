@@ -1,53 +1,32 @@
-# WARENA — SHOW, DON'T TELL Application
+# WARENA — SHOW, DON'T TELL application
 
-**Date:** 29 December 2026 · **Status:** Owner-approved working application  
-**Canonical standard:** [FELOH SHOW, DON'T TELL Communication & Production System](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md)
+**Scope:** Engineering narratives, repository front doors, architecture records, technical case studies, CLI/API documentation and operational procedures.  
+**Authority:** WARENA owns its engineering decisions, implementation, qualification, runbooks and technical evidence.
 
-## Brandcopy
+## TECHCOPY
 
-**GRIT / CAPABILITY — WARENA**  
-**Freedom Is a System.**
+Lead with the workload or operational outcome, then show the mechanism and evidence. For every material claim identify platform/version, workload, dependencies, upstream provenance, configuration/source revision, test environment, method, result, date, limitations and maturity.
 
-WARENA is libre-first systems engineering and infrastructure research. Its identity is demonstrated by user control, reproducibility, recoverability, interoperability, local operation and upstream contribution—not by broad claims about digital transformation.
+Keep GNU Guix first and Nix interoperable where appropriate. Reuse upstream software; do not recreate wheels. Do not silently add Nonguix to the trusted base. Preserve the local-first, offline-capable and reproducible direction as engineering goals, not blanket guarantees.
 
-## Techcopy
+Distinguish research, design, prototype, implementation, test, deployment and live operation. A package evaluation is not a build; a build is not runtime qualification; a successful test is not universal security or reliability.
 
-Lead with mechanisms and inspectable artefacts:
-- GNU/Linux administration and system engineering;
-- GNU Guix first, Nix interoperability where appropriate;
-- local-first and offline-first operation;
-- reproducible configuration and recovery;
-- networking and infrastructure;
-- user ownership of code, configuration and data;
-- security boundaries, threat models and operational limitations.
+## DESIGNCOPY
 
-For every implementation record, state problem, environment, architecture, dependencies, upstream reuse, configuration, commands, tests, expected result, failure modes and known limitations. Do not recreate mature upstream tools without a documented reason.
+Use architecture diagrams only when they explain real boundaries, data flow, trust, failure or recovery. Prefer legible diagrams and source-linked configurations over decorative topology. CLI labels and controls must describe actual behaviour. State destructive effects and required privileges before commands.
 
-The GNU/MAVERIK archive metadata auditor is an implemented, read-only tool with synthetic-fixture tests. Do not imply that original historical source has been authenticated or executed. Distinguish this implementation from broader host qualification, deployment, platform and infrastructure proposals.
+## WEBCOPY and BRANDCOPY
 
-## Webcopy and Adcopy
+Describe WARENA as the GRIT engineering practice: reproducible systems, libre infrastructure, networks and user control. Avoid “future-proof”, “unbreakable”, “secure by default” or “works offline” unless the exact environment and evidence support the claim. WARENA is not the commercial transaction interface.
 
-Public portfolio language describes practice and evidence, not a second commercial storefront. No service menu, public rate card, payment route, availability promise or sales conversion is implied by this repository or the FELOH website.
+## ADCOPY
 
-Correspondence is non-financial. **ONLY NAKEBUSEN TRANSACTS commercially.**
+Any service or capability proposition must state actual scope, prerequisites, deliverables, price where approved, support boundary and next step. Do not advertise unqualified services or convert research programmes into offers. Commercial transactions route only through NAKEBUSEN.
 
-## Designcopy
+## CREATIVE COPY
 
-Technical pages should privilege legibility, command accuracy, diagrams only where they explain architecture, and source links adjacent to claims. Interfaces must expose state and recovery paths. Avoid decorative dashboards, simulated metrics and effects that suggest unavailable capabilities.
+Movement, XR and audiovisual work should be described as research or collaboration only where the evidence supports it. Credit external authors and upstream projects; do not imply ownership of external references.
 
-## Researchcopy
+## Acceptance
 
-Label work as IMPLEMENTED, TESTED, VALIDATED, DEPLOYED, RESEARCH, PROPOSED or UNKNOWN. A passing test does not prove deployment. A reproducible build does not prove runtime correctness. A proposal does not establish product availability. Cite upstream documentation and record version/date for volatile facts.
-
-## Creativecopy
-
-When WARENA supports creative systems, describe the actual protocol, runtime, interface or infrastructure role. Do not appropriate GENJE's authorship or imply that WARENA owns the creative output.
-
-## Acceptance gate
-
-- [ ] Every capability claim links to source, configuration, test or dated research.
-- [ ] Guix-first and Nix-interoperability language is accurate.
-- [ ] Upstream authors and licences are credited.
-- [ ] Local/offline/reproducible claims state their tested scope.
-- [ ] Implementation, research and proposal states are separate.
-- [ ] No commercial payment or booking path is introduced.
+Every showcased capability has a source path or evidence record, maturity label, reproduction/verification route and limitations. Technical examples identify versions and environment; benchmark claims include workload and method.
