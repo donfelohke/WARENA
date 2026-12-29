@@ -2,8 +2,8 @@
 
 ## Scope and authority
 - Read `README.md`, `GOVERNANCE.md`, `CONTRIBUTING.md`, `SECURITY.md`, and the relevant architecture/runbook before proposing changes.
-- Shared ecosystem terminology and decisions belong to the [FELOH Corpus](https://github.com/donfelohke/feloh-corpus); WARENA owns its systems implementation and operational evidence.
-- Consult the [WARENA Systems Engineer skill](https://github.com/donfelohke/feloh-corpus/blob/main/skills/warena-systems-engineer/SKILL.md) as guidance, not proof of access or capability.
+- Shared ecosystem terminology and decisions belong to the [FELOH Corpus](https://github.com/donfelohke/Black-Afrika); WARENA owns its systems implementation and operational evidence.
+- Consult the [WARENA Systems Engineer skill](https://github.com/donfelohke/Black-Afrika/blob/main/skills/warena-systems-engineer/SKILL.md) as guidance, not proof of access or capability.
 
 ## Engineering safeguards
 - Prefer reproducible, inspectable, local-first and repairable approaches.
@@ -21,7 +21,7 @@
 
 
 ## Public copy and editorial standard
-- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/feloh-corpus/blob/main/docs/FELOH-PUBLIC-COPY-AND-EDITORIAL-STANDARD-2026-12-23.md) to public summaries, repository descriptions and project updates.
+- Apply the [FELOH Public Copy & Editorial Standard](https://github.com/donfelohke/Black-Afrika/blob/main/standards/communication/SHOW-DONT-TELL-COMMUNICATION-AND-PRODUCTION-SYSTEM-2026-12-29.md) to public summaries, repository descriptions and project updates.
 - Keep this repository's specialist facts, evidence and maturity authoritative here; link to the shared standard rather than duplicating it.
 - Use the WARENA / GRIT register: Use precise engineering language: workload, system boundary, design decision, dependencies, reproducibility record, validation and operational constraints. Libre-first and local-first are principles, not guarantees. Never promote research or a proposed capability as implemented or deployed.
 - Do not invent outcomes, metrics, credits, capabilities, permissions, releases or deployment status.
