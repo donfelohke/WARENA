@@ -150,9 +150,10 @@ This index is the navigation layer for WARENA's engineering architecture, resear
 
 ## Ecosystem
 - [FELOH Corpus](https://github.com/donfelohke/Black-Afrika) — shared identity, governance and evidence.
-- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — ROOT enterprise and sole transaction interface.
-- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research.
-- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — creative and embodied practice.
+- [NAKEBUSEN](https://github.com/donfelohke/NAKEBUSEN-The-Black-Pearl) — **GRACE**; loc-care enterprise and sole transaction interface. ROOT is a functional descriptor.
+- [WARENA](https://github.com/donfelohke/WARENA-Digital) — **GRIT**; systems engineering and infrastructure. CAPABILITY is a functional descriptor.
+- [IKAI](https://github.com/donfelohke/IKAI-Reflective-Computing) — reflective-computing research, not a fourth practice.
+- [GENJE](https://github.com/donfelohke/GENJE-Digital-Natives) — **GLORY**; independent creative and embodied practice.
 
 **Freedom Is a System.** WARENA is capability, not a separate checkout brand. **ONLY NAKEBUSEN TRANSACTS.**
 
