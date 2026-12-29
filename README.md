@@ -10,7 +10,7 @@
 
 **Project overview:** [Purpose, scope, workstreams, evidence and repository boundaries](docs/PROJECT-OVERVIEW-2026-12-29.md).
 
-**GitHub About (canonical):** Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity.
+**Canonical domain statement (verbatim):** Engineering & Technology. Reproducible systems, digital infrastructure, software engineering, computing, networking and technological sovereignty.
 
 Cross-repository naming and link authority: [Canonical Repository Identity & Reference Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/REPOSITORY-IDENTITY-AND-CANONICAL-REFERENCE-POLICY-2026-12-29.md).
 
