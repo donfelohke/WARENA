@@ -47,3 +47,12 @@ Include problem statement, upstream comparison, architecture, threat and privacy
 - [Architecture](docs/architecture.md)
 - [Evidence status](docs/EVIDENCE-STATUS.md)
 - [Portfolio roadmap and PR reconciliation](docs/WARENA-PORTFOLIO-ROADMAP-AND-PR-RECONCILIATION-2026-12-24.md)
+
+## Canonical GitHub discovery metadata
+
+**Canonical repository slug:** `WARENA-Digital` (retain this exact slug; project identity is a display identity, not a replacement repository name).  
+**GitHub About description (canonical):** Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity.  
+**Recommended homepage:** https://donfelohke.github.io/  
+**Recommended GitHub topics:** `systems-engineering` · `gnu-linux` · `guix` · `free-software` · `reproducible-builds` · `local-first` · `offline-first` · `digital-sovereignty` · `infrastructure`
+
+These values are the repository's discovery metadata baseline. The description and topics must be applied in GitHub repository Settings → General; recording them here does not itself change those settings. Keep this block aligned with the canonical metadata standard in [FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-REPOSITORY-METADATA-STANDARD-2026-12-29.md). The public website is the shared homepage and discovery front door; this repository remains authoritative for the specialist scope defined above.
