@@ -199,3 +199,12 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 ## Canonical dictionary and metadata vocabulary
 
 Use this repository's [local FELOH Canonical Dictionary & Metadata Vocabulary](docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) as its maintained reference copy. The canonical master is maintained in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/WARENA-Digital`  
+**Public identity:** Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This identity block is the current public-facing description for this repository. Older dated planning and audit documents remain historical records; they must not be treated as alternate current names, descriptions or repository roles.
