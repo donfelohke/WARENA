@@ -242,3 +242,12 @@ These records are research and programme specifications. They do not authorise p
 ## FELOH master architecture baseline · 26 December 2026
 
 - [FELOH 347-Question Architecture Consolidation](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-347-QUESTION-CONSOLIDATION-2026-12-26.md) — shared discovery baseline for FELOH identity and domain boundaries, research scope, technical foundations, sovereignty, evidence, ethics, rights and the GitHub transformation sequence. This is a working architecture and discovery consolidation, not a ratified charter or proof of implementation. Each repository remains authoritative for its specialist work.
+
+## Canonical repository identity and public description
+
+**Repository:** `donfelohke/WARENA-Digital`  
+**Public identity:** Sheng-rooted in fire and collective force. WARENA Advances Reproducible, Extensible, Networked Artefacts through Technology & Systems Engineering. Black Excellence. African Ingenuity.  
+**Canonical public platform:** https://donfelohke.github.io/  
+**Cross-repository authority:** [FELOH Canonical Dictionary and Metadata Vocabulary](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md).
+
+This is the current public-facing repository identity. Older dated planning and audit documents remain historical records and must not be treated as alternate current names, descriptions or repository roles.
