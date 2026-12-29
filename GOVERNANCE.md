@@ -2,7 +2,7 @@
 
 ## Purpose
 
-WARENA develops and documents reproducible, maintainable, local-first computing systems and infrastructure. Shared ecosystem terminology and high-level decisions are governed by the [FELOH Corpus](https://github.com/donfelohke/feloh-corpus).
+WARENA develops and documents reproducible, maintainable, local-first computing systems and infrastructure. Shared ecosystem terminology and high-level decisions are governed by the [FELOH Corpus](https://github.com/donfelohke/Black-Afrika).
 
 ## Principles
 
