@@ -11,7 +11,8 @@ FELOH is an independently authored, African-centred body of work, intellectual i
 | **GENJE ZA WARENA** | Creative, computational and embodied practice | Independent creative authorship; not a WARENA subsidiary |
 | **NAKEBUSEN** | Beauty and loc-care enterprise, customer relationships and service transactions | Sole commercial service transaction authority |
 | **IKAI** | Reflective computing, computational mirror, perception and spatial-interface research | Research / work in progress; not a released product, diagnostic authority or surveillance system |
-| **FELOH Corpus** | Shared identity, terminology, governance records, evidence, provenance and cross-project navigation | Shared source of record; does not replace specialist authorities |
+| **Black-Afrika** | Afrika research, recovery, preservation and documentation | Specialist research practice; hosts the canonical FELOH Corpus governance documentation |
+| **FELOH Corpus** | Shared identity, terminology, governance records, evidence, provenance and cross-project navigation | Cross-ecosystem governance framework; not a separate repository or practice; does not replace specialist authorities |
 | **Gallery** | Asset provenance, rights, consent and publication approval | Asset governance; asset presence does not grant publication rights |
 
 **Operating relationship:** WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.
