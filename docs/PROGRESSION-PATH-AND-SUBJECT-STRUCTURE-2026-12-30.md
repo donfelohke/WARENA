@@ -49,3 +49,15 @@ This is a structural progression surface, not a claim that all WARENA subjects a
 ## Japanese industrial & iconic design
 
 [Japanese Industrial & Iconic Design — Case-Study Dossier](case-studies/JAPANESE-INDUSTRIAL-AND-ICONIC-DESIGN-CASE-STUDIES-2026-12-30.md) adds four initial source-linked cases: Toyota Production System, Kikkoman tabletop dispenser, Sony Walkman TPS-L2 and Naoto Fukasawa's “Without Thought” approach. This is a research dossier, not a completed design qualification or a claim of product implementation. Broader Japanese and comparative design coverage remains a research queue.
+
+## Cross-programme application — preservation infrastructure
+
+The [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) is a potential requirements source for WARENA research into durable, reproducible and offline-first knowledge preservation. Relevant engineering subjects include:
+
+- portable text and metadata formats for manuscripts, oral-history records and bibliographies;
+- integrity checks, version history, backups and recovery tests;
+- local search and indexing that work without a foreign cloud dependency;
+- provenance, rights and access-control metadata;
+- reproducible research environments and documented migration paths.
+
+**Boundary:** these are contribution areas and engineering requirements, not a claim that a dedicated archive system has been built or deployed. WARENA does not validate the historical content stored in such a system.
