@@ -34,3 +34,22 @@ Apply language-appropriate standards: Python PEP 8/257 with Ruff and tests; Rust
 An engineering change is accepted only when scope, assumptions, source provenance, licence, tests, security implications, rollback/recovery and known limitations are documented. A build is not called reproducible until independently repeated and compared.
 
 **Boundary:** This file sets programme intent. It does not certify any hardware, energy installation, network, model or deployment.
+
+
+## Programme-wide alignment · 30 December 2026
+
+The integrated programme now has a 16-pillar architecture and linked work-package, governance, MEL, risk and standards registers in [Black-Afrika](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/energy-data-self-determination). WARENA's specialist authority remains engineering and qualification.
+
+### Required engineering work
+- Model grid resilience and distributed generation as complementary options; do not presume grid replacement.
+- Develop measured household, institutional and industrial critical-load profiles. Treat 48-hour autonomy as a defined critical-load design objective, not a universal battery size.
+- Compare storage on usable energy, power, efficiency, degradation, safety, replacement, recycling and lifecycle cost.
+- Integrate cooperative connectivity, lawful spectrum/backhaul, local services, offline continuity and operator economics.
+- Evaluate local compute against energy, cooling, water, network, recovery, repairability and supply-chain constraints.
+- Record manufacturing, repair, spares, workforce and vendor-exit requirements.
+
+### Licence correction
+For first-party software whose rights are controlled by the contributor, the canonical FELOH baseline is **GPL-3.0-only**. Preserve the repository's existing LICENSE and historical rights. AGPL/LGPL or other choices require a documented work-level decision; documentation, data, models, hardware and third-party dependencies remain separately licensed. This supersedes the earlier proposed GPL-3.0-or-later default in this adoption profile.
+
+### Validation
+Use the programme standards register. Report commands, tool versions, CI run URLs, observed results and limitations. A design, build or passing unit test does not validate field safety, grid compliance or operational reliability.
