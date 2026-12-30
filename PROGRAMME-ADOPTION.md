@@ -76,3 +76,13 @@ Black-Afrika retains programme-wide research, institutional and country-evidence
 Before designing duplicate data infrastructure, ground facilities, training centres or incubation systems, review AfSA's existing surveys, the Africa–EU Space Partnership Programme, the Africa Business Innovation Lab and other documented initiatives. Reuse upstream tools and standards where appropriate; document gaps before proposing new engineering.
 
 The programme is civilian and peaceful. Weapons engineering, missile systems, targeting, combat autonomy, weapon delivery and military drone operations are outside scope. Civilian safety, cybersecurity, privacy and authorised emergency applications remain subject to their own safety and legal reviews.
+
+
+### Current programme evidence and coordination register
+
+Use Black-Afrika's updated research records as the programme-wide evidence authority before proposing new engineering work:
+- [AfSA institutional, programme and non-duplication audit](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/AFSA-INSTITUTIONAL-AND-CONTINENTAL-REPORT-AUDIT-2026-12-30.md)
+- [National space law and regulatory register](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/INITIAL-NATIONAL-SPACE-LAW-AND-REGULATORY-REGISTER-2026-12-30.md)
+- [Supplementary country profiles and governance findings](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/SUPPLEMENTARY-COUNTRY-PROFILES-AND-GOVERNANCE-FINDINGS-2026-12-30.md)
+
+WARENA engineering proposals must state which existing AfSA/AESPP/JPO, national or regional assets and services they reuse or interoperate with; identify the verified gap; and record technical, regulatory, data-rights, lifecycle and maintenance dependencies. The existence of an agency, programme or policy is not evidence that a facility or service is operational. Do not design a replacement continental GNSS, EO registry, incubator, early-warning facility or ground network without a documented gap analysis and authority review.
