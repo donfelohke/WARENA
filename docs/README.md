@@ -9,6 +9,8 @@ The shared standard applies to substantive subject programmes within this reposi
 
 **Applied practicum:** [Local-First Reproducible Systems Practicum](learning/LOCAL-FIRST-REPRODUCIBLE-SYSTEMS-PRACTICUM-2026-12-30.md) — workload definition, Guix baseline/provenance, clean reproduction, offline/recovery tests and independent handover. Execution evidence and qualification remain required.
 
+**African digital sovereignty and GNU philosophy:** [Black-Afrika research dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md) · [Local-First Reproducible Systems Practicum](learning/LOCAL-FIRST-REPRODUCIBLE-SYSTEMS-PRACTICUM-2026-12-30.md). The dossier owns shared research framing; WARENA owns the technical exercises, test evidence and engineering qualification.
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
