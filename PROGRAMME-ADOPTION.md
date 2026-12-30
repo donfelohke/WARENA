@@ -6,6 +6,12 @@
 
 WARENA owns engineering research and implementation qualification for energy systems, cooperative communications, data infrastructure, distributed compute, federated intelligence, security and reproducible operations.
 
+## GNU philosophy and digital sovereignty
+
+WARENA applies the GNU four freedoms as an engineering capability test, not as a claim of GNU/FSF affiliation or a blanket rejection of every proprietary component. Evaluate whether users can run, study, modify and share software, then document the additional capabilities required for actual independence: source provenance, buildability, hardware/firmware access, energy, connectivity, repair, security, maintenance, migration, funding and accountable governance. The Black-Afrika [GNU Philosophy & African Digital Sovereignty Research Dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md) is the shared research authority; WARENA retains engineering authority.
+
+**Applied pathway:** [Local-First Reproducible Systems Practicum](docs/learning/LOCAL-FIRST-REPRODUCIBLE-SYSTEMS-PRACTICUM-2026-12-30.md) includes a GNU freedom and dependency pre-lab. No reproducibility, security, sovereignty or deployment claim is accepted without recorded tests and evidence.
+
 ## Engineering requirements
 
 - GNU Guix first; Nix interoperability where required.
