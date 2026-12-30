@@ -68,3 +68,20 @@ Civilian purpose only. Exclude weapons, missile systems, weapon delivery, target
 6. Publish commands, versions, datasets, licences, measured results and limitations.
 
 **Current status:** research backlog only. No WARENA aerospace prototype, certification, flight activity or deployment is claimed.
+
+## 8. Existing continental initiatives to map before duplication
+
+Black-Afrika's baseline records several active AfSA and Africa–EU initiatives that WARENA must assess before proposing parallel infrastructure:
+
+- AfSA's 2026 baseline studies covering astronomy/space science, Earth observation, satellite communications and aerospace engineering.
+- The AfSA / SatNav Africa Joint Programme Office survey of satellite-navigation and positioning infrastructure.
+- The Africa–EU Space Partnership Programme (AESPP), including its Continental Innovation activity.
+- The Africa Business Innovation Lab (ABIL), described by AfSA as a Kenya-based Earth-observation innovation and incubation initiative involving ESA and KSA.
+- AfSA's December 2026 memorandum with RASCOM on satellite-communications cooperation.
+
+Reference: [Black-Afrika initial research baseline and source register](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md).
+
+For each initiative, record operator, funder, mandate, geographic coverage, programme dates, actual open calls, eligibility, delivered services, facilities, selected beneficiaries where public, funding commitments versus disbursements, technical outputs and independent evaluation. A published budget or announced hub is not proof of funds spent or a facility operating.
+
+**Engineering decision rule:** do not build another data platform, incubation hub, training centre, satellite-navigation project or ground facility until the existing provision is mapped and a documented gap remains.
+
