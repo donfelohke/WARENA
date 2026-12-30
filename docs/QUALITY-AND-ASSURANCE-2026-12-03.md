@@ -51,3 +51,11 @@ Remain libre-first, local-first and interoperable. Reuse mature upstream work an
 ## Cross-document control · 24 December 2026
 
 Apply the [repository-wide documentation reconciliation](WARENA-DOCUMENTATION-RECONCILIATION-2026-12-24.md) when reviewing claims across research, architecture, qualification plans and runbooks. A documentation check validates document structure or links only; it does not qualify a package, host, service, recovery path or deployment. Preserve the exact evidence level and date for every claim.
+
+## Subject design and capability progression · 30 December 2026
+
+Apply the [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) to substantive WARENA research programmes, architecture learning materials, implementation guides and technical training. Each subject must connect concepts, materials, tools, practice, assessment, real-world application and further references, and identify progression from curiosity to competence, independent work and maintainable institutional capability.
+
+For each workload, retain the WARENA requirements chain: stakeholder/activity → workload → requirement → capability → system boundary → candidate component → acceptance test → evidence. Assessment must use declared acceptance criteria, actual test records, failure cases and recovery evidence. Do not substitute a tool list, architecture proposal or successful build for demonstrated operational competence. Thresholds must come from real workload and stakeholder requirements, not invented universal targets.
+
+The Corpus portfolio audit records sampled findings; WARENA remains authoritative for engineering evidence and qualification. **ONLY NAKEBUSEN TRANSACTS.**
