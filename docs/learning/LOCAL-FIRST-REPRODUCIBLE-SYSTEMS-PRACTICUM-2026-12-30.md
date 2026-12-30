@@ -9,7 +9,15 @@
 
 ## Purpose
 
+This practicum is the engineering application pathway for the Black-Afrika [GNU Philosophy & African Digital Sovereignty Research Dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md). It treats the GNU four freedoms as a capability test: can the learner run, study, modify and share the software, and can they actually build, operate, recover and maintain the resulting system?
+
 Build the ability to specify, reproduce, inspect, operate and recover a bounded local-first computing workload. This pathway uses GNU Guix as the preferred reproducibility environment where appropriate, with Nix interoperability treated as a separate comparison rather than a second mandatory stack. Reuse upstream packages and documentation; do not recreate established tools.
+
+## GNU freedom and dependency pre-lab
+
+Before selecting the workload, choose one software component and determine whether it is free software under the [GNU definition](https://www.gnu.org/philosophy/free-sw.html). Record the exact licence, version, source availability, upstream, modification route, redistribution conditions, build inputs, firmware/hardware dependencies and external services. Distinguish a free-software licence from zero price, public availability, open standards and digital public goods qualification. Do not infer a project's licence from its name or from a repository-level licence alone.
+
+**Output:** a four-freedom checklist, source/provenance record, dependency boundary and unresolved-rights list. This is a learning exercise, not legal advice or a certification.
 
 ## Learning outcomes
 
