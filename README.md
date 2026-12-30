@@ -8,6 +8,18 @@
 **Identity boundary:** The repository slug is WARENA-Digital. WARENA is the engineering practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · African Civilian Aerospace & Space
+
+WARENA contributes engineering methods, computing, electronics, embedded systems, reproducible data workflows, systems assurance and maintainability. Black-Afrika retains programme-wide research and country-evidence authority.
+
+- [Engineering contribution and safeguards](docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-CONTRIBUTION-2026-12-30.md)
+- [Engineering research backlog](docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-RESEARCH-BACKLOG-2026-12-30.md)
+- [Canonical programme and evidence baseline](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilian-aerospace-space-autonomous-systems)
+
+**Status:** Research backlog only; no aerospace prototype, certification, flight activity or deployment is claimed.
+
+
+
 ## Cross-programme contribution · African Civilisational Knowledge
 
 WARENA's bounded engineering contribution covers reproducible preservation, local-first search, multilingual data tooling, consent-aware language technology and evaluation infrastructure. Black-Afrika retains cultural and historical research authority.
