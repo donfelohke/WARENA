@@ -9,6 +9,8 @@
 
 ## Purpose
 
+This practicum is the engineering application pathway for the Black-Afrika [GNU Philosophy & African Digital Sovereignty Research Dossier](https://github.com/donfelohke/Black-Afrika/blob/main/docs/GNU-PHILOSOPHY-AND-AFRICAN-DIGITAL-SOVEREIGNTY-RESEARCH-DOSSIER-2026-12-30.md). It treats the GNU four freedoms as a capability test: can the learner run, study, modify and share the software, and can they actually build, operate, recover and maintain the resulting system?
+
 Build the ability to specify, reproduce, inspect, operate and recover a bounded local-first computing workload. This pathway uses GNU Guix as the preferred reproducibility environment where appropriate, with Nix interoperability treated as a separate comparison rather than a second mandatory stack. Reuse upstream packages and documentation; do not recreate established tools.
 
 ## Learning outcomes
