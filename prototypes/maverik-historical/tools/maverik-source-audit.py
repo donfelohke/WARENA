@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Read-only metadata audit for historical GNU/MAVERIK source archives.
 
 Does not extract or execute archive members. Uses only Python's standard library.
