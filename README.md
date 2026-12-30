@@ -256,7 +256,7 @@ Apply the [FELOH Ecosystem Copy, Design & Technical Alignment · 29 December 202
 
 ## Canonical dictionary and metadata vocabulary
 
-Use this repository's [local FELOH Canonical Dictionary & Metadata Vocabulary](docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) as its maintained reference copy. The canonical master is maintained in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). This README remains authoritative for this repository's specialist facts, evidence, implementation and release status.
+Use the local [FELOH dictionary authority pointer](docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md) to reach the single shared master maintained in [Black-Afrika / FELOH Corpus](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-DICTIONARY-AND-METADATA-VOCABULARY-2026-12-29.md). This repository remains authoritative for its specialist facts, evidence, implementation and release status; shared identity and terminology are not maintained in a local duplicate.
 
 ## Canonical repository identity and public description
 
