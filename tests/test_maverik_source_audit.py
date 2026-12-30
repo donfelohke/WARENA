@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: GPL-3.0-only
 """Regression tests for the read-only MAVERIK archive metadata audit."""
 import hashlib
 import io
