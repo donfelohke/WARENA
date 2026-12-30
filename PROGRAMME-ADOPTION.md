@@ -59,3 +59,20 @@ For first-party software whose rights are controlled by the contributor, the can
 
 ### Validation
 Use the programme standards register. Report commands, tool versions, CI run URLs, observed results and limitations. A design, build or passing unit test does not validate field safety, grid compliance or operational reliability.
+
+
+## Additional programme alignment · African Civilian Aerospace, Space & Autonomous Systems
+
+WARENA's contribution to the [Black-Afrika civilian programme](https://github.com/donfelohke/Black-Afrika/tree/main/programmes/african-civilian-aerospace-space-autonomous-systems) is bounded to engineering methods, computing, electronics, embedded systems, reproducible data workflows, systems assurance, testing and maintainability.
+
+- [Engineering contribution and safeguards](docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-CONTRIBUTION-2026-12-30.md)
+- [Civilian aerospace engineering research backlog](docs/AFRICAN-CIVILIAN-AEROSPACE-ENGINEERING-RESEARCH-BACKLOG-2026-12-30.md)
+- [Black-Afrika research baseline and country evidence](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-civilian-aerospace-space-autonomous-systems/RESEARCH-BASELINE-AND-SOURCE-REGISTER-2026-12-30.md)
+
+### Engineering boundary
+
+Black-Afrika retains programme-wide research, institutional and country-evidence authority. WARENA does not represent a government, regulator, aerospace manufacturer or flight operator. No aerospace prototype, qualification, flight activity, production capability or deployment is claimed by this adoption profile.
+
+Before designing duplicate data infrastructure, ground facilities, training centres or incubation systems, review AfSA's existing surveys, the Africa–EU Space Partnership Programme, the Africa Business Innovation Lab and other documented initiatives. Reuse upstream tools and standards where appropriate; document gaps before proposing new engineering.
+
+The programme is civilian and peaceful. Weapons engineering, missile systems, targeting, combat autonomy, weapon delivery and military drone operations are outside scope. Civilian safety, cybersecurity, privacy and authorised emergency applications remain subject to their own safety and legal reviews.
