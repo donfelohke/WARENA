@@ -269,3 +269,7 @@ This is a programme responsibility, not a claim that beauty-specific tools, prod
 ## Licensing and copyleft
 
 See [LICENSING.md](LICENSING.md) for this repository's work-class boundaries and the [shared FELOH Libre-Source and Copyleft Policy](https://github.com/donfelohke/Black-Afrika/blob/main/docs/policies/FELOH-LIBRE-SOURCE-AND-COPYLEFT-POLICY-2026-12-30.md). Do not infer that the root `LICENSE` covers every file, asset, dataset or contribution.
+
+## Kenya–Africa–World research programme
+
+[Local responsibility pointer](docs/KENYA-AFRICA-WORLD-PROGRAMME-POINTER-2026-12-30.md) · [Canonical programme in Black-Afrika](https://github.com/donfelohke/Black-Afrika/blob/main/docs/programmes/KENYA-AFRICA-WORLD-RESEARCH-PROGRAMME-2026-12-30.md). This repository contributes only within its specialist remit; Black-Afrika remains the canonical research and programme authority.
