@@ -8,6 +8,11 @@
 **Identity boundary:** The repository slug is WARENA-Digital. WARENA is the engineering practice identity, not a repository alias.
 <!-- End canonical repository identity -->
 
+## Cross-programme contribution · African knowledge preservation
+
+WARENA's bounded contribution to the [African Spiritual & Intellectual Inheritance Programme](https://github.com/donfelohke/Black-Afrika/blob/main/programmes/african-spiritual-intellectual-inheritance/README.md) is engineering support for reproducible, offline-first research and preservation workflows: durable formats, checksums, metadata, version control, backup/restore and searchable local collections. WARENA does not determine historical, religious or linguistic claims; Black-Afrika and relevant subject specialists retain research authority. No new archive platform or deployed capability is implied by this pointer.
+
+
 **Shared subject-design standard:** [FELOH Subject Design & Knowledge Progression Standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) · [Portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md). Specialist authority and applicability boundaries remain local.
 
  
