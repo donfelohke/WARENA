@@ -106,4 +106,8 @@ Do not equate “open source” with “free for users” without checking the c
 - **NAKEBUSEN:** no ML capability is a public customer service until separately scoped and approved; **ONLY NAKEBUSEN TRANSACTS**.
 - **FELOH Corpus:** shared research provenance, governance and cross-domain navigation.
 
+## 9. Relationship to intelligence industrialisation
+
+This specialist freedom assessment is one technical workstream within [Industrialisation of Intelligence in the Agentic Age](WARENA-INDUSTRIALISATION-OF-INTELLIGENCE-2026-12-30.md). The broader dossier examines how African institutions build productive and governable capability across energy, connectivity, compute, data, models, software, agents, hardware, skills and industrial value chains. This document remains authoritative for the component-level freedom questions; the broader dossier does not replace its artefact-by-artefact licence and reproducibility checks.
+
 **Freedom Is a System.**
