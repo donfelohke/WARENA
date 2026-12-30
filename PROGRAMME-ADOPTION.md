@@ -1,0 +1,36 @@
+# Programme adoption: WARENA
+
+**Status:** Proposed engineering adoption profile. The authoritative programme charter is [Energy & Data Self-Determination Programme](https://github.com/donfelohke/Black-Afrika/blob/main/ENERGY-DATA-SELF-DETERMINATION-PROGRAMME.md).
+
+## Scope
+
+WARENA owns engineering research and implementation qualification for energy systems, cooperative communications, data infrastructure, distributed compute, federated intelligence, security and reproducible operations.
+
+## Engineering requirements
+
+- GNU Guix first; Nix interoperability where required.
+- Reuse upstream projects and documented standards; do not recreate functioning tools without evidence of need.
+- Record hardware, operating-system, package, network and power assumptions.
+- Prefer local-first and offline-capable services; document unavoidable external dependencies.
+- Design for least privilege, recovery, degraded connectivity and maintainability.
+- Measure energy, compute, storage and bandwidth costs.
+- Separate research, proposal, prototype, implementation, validation and deployment claims.
+- Never test disruptive power, storage, boot, network or encryption changes on production systems without authorisation and a recovery plan.
+
+## Programme workstreams
+
+P01 Energy; P03 Communications; P04 Data infrastructure; P05 Compute; P06 Federated intelligence. WARENA may provide engineering support to P02 Nuclear and P07 Territory research but does not replace competent regulators or legal authorities.
+
+## Licensing
+
+Preserve this repository's existing GPL-3.0 LICENSE. Apply GPL-3.0-or-later to new original software where the author has the rights to do so. Use separate, explicit licences for manuals, hardware design files, datasets, model artefacts and third-party components. Do not assume the repository LICENSE covers third-party materials. Record SPDX identifiers and provenance; adopt REUSE only when file-level coverage can be validated.
+
+## Coding and validation
+
+Apply language-appropriate standards: Python PEP 8/257 with Ruff and tests; Rust rustfmt, Clippy and Cargo tests; ShellCheck and shfmt for shell; semantic and accessible web standards where relevant. Pin and review dependencies, validate configuration, keep secrets out of Git, and document exact test commands and observed results. Use CI checks proportionate to each component.
+
+## Acceptance
+
+An engineering change is accepted only when scope, assumptions, source provenance, licence, tests, security implications, rollback/recovery and known limitations are documented. A build is not called reproducible until independently repeated and compared.
+
+**Boundary:** This file sets programme intent. It does not certify any hardware, energy installation, network, model or deployment.
