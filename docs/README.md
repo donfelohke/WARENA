@@ -99,6 +99,7 @@ The verified @donfelohke portfolio contains **eight owned repositories**. The tw
 
 - [African Payment Infrastructure, GNU Taler and GNUnet: Kenya Research Update](research/WARENA-AFRICAN-PAYMENTS-GNUTALER-GNUNET-RESEARCH-2026-12-24.md) — PAPSS/Pesalink architecture, GNU Taler exchange model, GNUnet boundary, Kenya regulatory and integration questions. RESEARCH ONLY; no payment integration or deployment.
 - [Open AI, Decentralised Networking and Digital Payment Systems Research](research/WARENA-OPEN-AI-NETWORK-AND-PAYMENT-SYSTEMS-RESEARCH-2026-12-12.md) — full-system AI freedom, component-level licensing, local-first qualification, GNUnet and adjacent network categories, and GNU Taler/payment-model comparisons. RESEARCH / NOT ADOPTED.
+- [Industrialisation of Intelligence in the Agentic Age](research/WARENA-INDUSTRIALISATION-OF-INTELLIGENCE-2026-12-30.md) — African AI adoption versus industrial capability; the intelligence stack; African language models; compute, energy, data-centre and communications sovereignty; agentic systems; GPL-3.0 and artefact-level rights; industrial policy and evidence-led work packages. RESEARCH BASELINE / PROGRAMME PROPOSAL; no implementation or deployment claimed.
 
 This index is the navigation layer for WARENA's engineering architecture, research, validation and operational runbooks. It does not imply that a research proposal has been implemented or tested.
 
