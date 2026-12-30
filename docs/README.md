@@ -1,5 +1,12 @@
 # WARENA Documentation Index
 
+
+## Subject design and knowledge progression · 30 December 2026
+
+[Local subject-design applicability pointer](SUBJECT-DESIGN-POINTER-2026-12-30.md) · [Canonical FELOH standard](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-AND-KNOWLEDGE-PROGRESSION-STANDARD-2026-12-30.md) · [Portfolio application audit](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-SUBJECT-DESIGN-PORTFOLIO-APPLICATION-AND-COMPLETENESS-AUDIT-2026-12-30.md)
+
+The shared standard applies to substantive subject programmes within this repository. This index preserves the local domain authority and applicability boundary; it does not certify every indexed document.
+
 ## Q347 canonical identity baseline · 26 December 2026
 
 FELOH is an independently authored, African-centred body of work, intellectual identity and evolving framework connecting disciplines, people, knowledge, technologies, institutions and productive capabilities. It is not reducible to a software portfolio, startup, commercial company, research institute or collection of unrelated repositories.
