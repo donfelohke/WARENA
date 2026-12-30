@@ -45,3 +45,7 @@ This is a structural progression surface, not a claim that all WARENA subjects a
 
 **GRIT · WARENA · CAPABILITY**  
 **Freedom Is a System.**
+
+## Japanese industrial & iconic design
+
+[Japanese Industrial & Iconic Design — Case-Study Dossier](case-studies/JAPANESE-INDUSTRIAL-AND-ICONIC-DESIGN-CASE-STUDIES-2026-12-30.md) adds four initial source-linked cases: Toyota Production System, Kikkoman tabletop dispenser, Sony Walkman TPS-L2 and Naoto Fukasawa's “Without Thought” approach. This is a research dossier, not a completed design qualification or a claim of product implementation. Broader Japanese and comparative design coverage remains a research queue.
