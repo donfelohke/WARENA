@@ -7,6 +7,9 @@
 **Repository function:** GRIT · systems engineering, infrastructure and libre-first computing  
 **Identity boundary:** The repository slug is WARENA-Digital. WARENA is the engineering practice identity, not a repository alias.
 <!-- End canonical repository identity -->
+ 
+**Current shared authority:** [FELOH Canonical Authority & Supersession Register](https://github.com/donfelohke/Black-Afrika/blob/main/docs/FELOH-CANONICAL-AUTHORITY-REGISTER-2026-12-30.md) · [Licensing & Rights Matrix](https://github.com/donfelohke/Black-Afrika/blob/main/docs/LICENSING-AND-RIGHTS-MATRIX.md). This specialist repository remains authoritative for its own domain facts and implementation records.
+
 
 ## Q347 canonical identity baseline · 26 December 2026
 
