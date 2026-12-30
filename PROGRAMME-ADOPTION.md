@@ -23,7 +23,7 @@ P01 Energy; P03 Communications; P04 Data infrastructure; P05 Compute; P06 Federa
 
 ## Licensing
 
-Preserve this repository's existing GPL-3.0 LICENSE. Apply GPL-3.0-or-later to new original software where the author has the rights to do so. Use separate, explicit licences for manuals, hardware design files, datasets, model artefacts and third-party components. Do not assume the repository LICENSE covers third-party materials. Record SPDX identifiers and provenance; adopt REUSE only when file-level coverage can be validated.
+Preserve this repository's existing GPL-3.0 LICENSE. Apply GPL-3.0-only to new first-party software where the contributor controls the relevant rights. Use separate, explicit licences for manuals, hardware design files, datasets, model artefacts and third-party components. Do not assume the repository LICENSE covers third-party materials. Record SPDX identifiers and provenance; adopt REUSE only when file-level coverage can be validated.
 
 ## Coding and validation
 
