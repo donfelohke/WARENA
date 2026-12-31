@@ -24,7 +24,7 @@ WARENA is an engineering practice—not a parallel commercial checkout. **ONLY N
 
 ### MAVERIK archive metadata auditor
 
-<badge>IMPLEMENTED · READ-ONLY</badge>
+**IMPLEMENTED · READ-ONLY TOOL · SYNTHETIC-FIXTURE TESTS PASS**
 
 The [auditor](prototypes/maverik-historical/tools/maverik-source-audit.py) hashes a gzip-compressed tar archive and inventories member metadata without extracting or executing archive contents. It reports member types, paths, sizes, extensions, selected documentation paths, links and path-traversal flags as JSON.
 
