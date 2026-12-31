@@ -10,6 +10,10 @@ I use WARENA to research, engineer and qualify reproducible systems and networke
 
 WARENA is an engineering practice—not a parallel commercial checkout. **ONLY NAKEBUSEN TRANSACTS.**
 
+## Q347 canonical identity baseline
+
+The retained Q347 relationship shorthand is: **WARENA enables. GENJE embodies. NAKEBUSEN grounds. FELOH generates. IKAI reflects.** The **Commercial interface is NAKEBUSEN**; WARENA is not a separate commercial checkout. This shorthand does not replace the specialist remits below.
+
 ## Engineering principles
 
 1. **Human authority:** people retain decision rights; automation stays within explicit, reviewable permissions.
