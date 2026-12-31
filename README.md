@@ -3,6 +3,7 @@
 **Warena Advanced Reproducible Extensible Networked Artefact/s**
 
 **Canonical repository:** `donfelohke/WARENA-Digital`  
+**Repository function:** Systems engineering, computing, infrastructure and libre-first technology  
 **Practice:** Systems engineering, computing, infrastructure and libre-first technology  
 **Founder:** F3L0H · [@donfelohke](https://github.com/donfelohke)
 
